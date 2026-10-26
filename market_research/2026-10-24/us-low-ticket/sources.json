@@ -1,0 +1,587 @@
+{
+  "client_reference_date": "2026-10-24",
+  "timezone": "America/Sao_Paulo",
+  "materials_used": 15,
+  "records": [
+    {
+      "id": "dm_tripwire",
+      "url": "https://www.digitalmarketer.com/blog/tripwire/",
+      "resolved_url": "https://www.digitalmarketer.com/digital-marketing-dictionary/tripwire/",
+      "title": "Tripwire - DigitalMarketer",
+      "status": 200,
+      "text_chars": 1122,
+      "retrieved_at": "2026-10-25T00:26:19.215040+00:00",
+      "sha256": "bc3c491e2e90f99e2cd5b5f1fd4423613b79dbaa5e6717b0dcd6f34f21696cac",
+      "extraction": "body excluding scripts/styles/navigation/header/footer",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/dm_tripwire.html",
+        ".data/research/us-low-ticket-2026-10-24/dm_tripwire.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "dm_cvo",
+      "url": "https://www.digitalmarketer.com/blog/customer-value-optimization/",
+      "resolved_url": "https://www.digitalmarketer.com/blog/customer-value-optimization/",
+      "title": "Customer Value Optimization: How to Build an Unstoppable Business",
+      "status": 200,
+      "text_chars": 26939,
+      "retrieved_at": "2026-10-25T00:26:19.144086+00:00",
+      "sha256": "83ecda7afcb3b50c273f6da198afb60b3f1468e446ce6bca8c160a34fdbee08c",
+      "extraction": "body excluding scripts/styles/navigation/header/footer",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/dm_cvo.txt",
+        ".data/research/us-low-ticket-2026-10-24/dm_cvo.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "cf_tripwire",
+      "url": "https://www.clickfunnels.com/blog/tripwire-funnel/",
+      "error": "HTTP Error 404: Not Found",
+      "private_captures": [],
+      "used_in_playbook": false,
+      "review_scope": "Unavailable; not used as evidence."
+    },
+    {
+      "id": "cf_value_ladder",
+      "url": "https://www.clickfunnels.com/blog/value-ladder/",
+      "resolved_url": "https://www.clickfunnels.com/blog/value-ladder/",
+      "title": "What Is a Value Ladder? Ultimate Step-By-Step Guide",
+      "status": 200,
+      "text_chars": 20371,
+      "retrieved_at": "2026-10-25T00:26:18.615896+00:00",
+      "sha256": "859acaed9385f58fbf9d039b1068a5a1a11627e30546e3d64ed32a6f45c74c00",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/cf_value_ladder.html",
+        ".data/research/us-low-ticket-2026-10-24/cf_value_ladder.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "cf_bump_upsell",
+      "url": "https://www.clickfunnels.com/blog/order-bump-vs-upsell/",
+      "error": "HTTP Error 404: Not Found",
+      "private_captures": [],
+      "used_in_playbook": false,
+      "review_scope": "Unavailable; not used as evidence."
+    },
+    {
+      "id": "acq_offers",
+      "url": "https://www.acquisition.com/training/offers",
+      "resolved_url": "https://www.acquisition.com/training/offers",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 309,
+      "retrieved_at": "2026-10-25T00:26:19.107950+00:00",
+      "sha256": "27866f530bd24af49c36f7446e52025f1031017459bbead77c97164fd35db077",
+      "extraction": "body excluding scripts/styles/navigation/header/footer",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_offers.html",
+        ".data/research/us-low-ticket-2026-10-24/acq_offers.txt"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "acq_leads",
+      "url": "https://www.acquisition.com/training/leads",
+      "resolved_url": "https://www.acquisition.com/training/leads",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 460,
+      "retrieved_at": "2026-10-25T00:26:19.032283+00:00",
+      "sha256": "edf3b9bd263260c0d7b36c9e958e5de79bd93c28073504c2c460952177226a65",
+      "extraction": "body excluding scripts/styles/navigation/header/footer",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_leads.html",
+        ".data/research/us-low-ticket-2026-10-24/acq_leads.txt"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "cxl_upselling",
+      "url": "https://cxl.com/blog/upselling/",
+      "resolved_url": "https://cxl.com/blog/upselling-examples/",
+      "title": "6 Upselling Examples from B2B and B2C Companies | CXL",
+      "status": 200,
+      "text_chars": 13766,
+      "retrieved_at": "2026-10-25T00:26:19.653960+00:00",
+      "sha256": "698306a8f1f24344ff9b250ee6483d5cf921bfabc0bbd48c29a43806c7945ecc",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/cxl_upselling.html",
+        ".data/research/us-low-ticket-2026-10-24/cxl_upselling.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "cxl_message_match",
+      "url": "https://cxl.com/blog/message-match/",
+      "error": "HTTP Error 404: Not Found",
+      "private_captures": [],
+      "used_in_playbook": false,
+      "review_scope": "Unavailable; not used as evidence."
+    },
+    {
+      "id": "google_roi",
+      "url": "https://support.google.com/google-ads/answer/1722066?hl=en",
+      "resolved_url": "https://support.google.com/google-ads/answer/1722066?hl=en",
+      "title": "About return on investment (ROI) - Google Ads Help",
+      "status": 200,
+      "text_chars": 3446,
+      "retrieved_at": "2026-10-25T00:26:19.829399+00:00",
+      "sha256": "09de6d54e977b62c054f0f4e38972ce6da6e7400e1373471710d0236bf6fba52",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/google_roi.txt",
+        ".data/research/us-low-ticket-2026-10-24/google_roi.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "google_conversion",
+      "url": "https://support.google.com/google-ads/answer/1722022?hl=en",
+      "resolved_url": "https://support.google.com/google-ads/answer/1722022?hl=en",
+      "title": "About conversion measurement - Google Ads Help",
+      "status": 200,
+      "text_chars": 11545,
+      "retrieved_at": "2026-10-25T00:26:20.026449+00:00",
+      "sha256": "88d8538b123bc66a7859e4e78b211d8c67f1edb6f85562728f3c53528a8ddd26",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/google_conversion.txt",
+        ".data/research/us-low-ticket-2026-10-24/google_conversion.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "google_budget",
+      "url": "https://support.google.com/google-ads/answer/2375454?hl=en",
+      "resolved_url": "https://support.google.com/google-ads/answer/2375454?hl=en",
+      "title": "Choose your bid and budget - Google Ads Help",
+      "status": 200,
+      "text_chars": 7187,
+      "retrieved_at": "2026-10-25T00:26:19.913942+00:00",
+      "sha256": "bea2fc2a528cd5d2bd677225a151cb2d1f4b44a7e33af0429e732aed2d9f69d8",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/google_budget.html",
+        ".data/research/us-low-ticket-2026-10-24/google_budget.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "google_smart_bidding",
+      "url": "https://support.google.com/google-ads/answer/7065882?hl=en",
+      "resolved_url": "https://support.google.com/google-ads/answer/7065882?hl=en",
+      "title": "About Smart Bidding - Google Ads Help",
+      "status": 200,
+      "text_chars": 17231,
+      "retrieved_at": "2026-10-25T00:26:20.246356+00:00",
+      "sha256": "9039d79b0bf323955a981f7ca7b1435d2b4339c3703d9d0a2cd6dfcb37b4d371",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/google_smart_bidding.txt",
+        ".data/research/us-low-ticket-2026-10-24/google_smart_bidding.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "ftc_endorsements",
+      "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "resolved_url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "title": "FTC's Endorsement Guides: What People Are Asking | Federal Trade Commission",
+      "status": 200,
+      "text_chars": 88402,
+      "retrieved_at": "2026-10-25T00:26:21.940033+00:00",
+      "sha256": "94cb8424ba15195be46a6d2fe50b5b6cc780262774b5d2bce593012fe5edd2ca",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/ftc_endorsements.html",
+        ".data/research/us-low-ticket-2026-10-24/ftc_endorsements.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "meta_performance",
+      "url": "https://www.facebook.com/business/ads/performance-marketing",
+      "resolved_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fbusiness%2Fads%2Fperformance-marketing",
+      "title": "Facebook",
+      "status": 200,
+      "text_chars": 542,
+      "retrieved_at": "2026-10-25T00:26:21.051616+00:00",
+      "sha256": "69af580c4e83cabaf63f94cfb333a3ba4ee66ff820f9fe2e0397bebb4274c601",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/meta_performance.txt",
+        ".data/research/us-low-ticket-2026-10-24/meta_performance.html"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Redirected to login; not used as reviewed Meta guidance."
+    },
+    {
+      "id": "acq_value_equation",
+      "url": "https://www.acquisition.com/training/offers4",
+      "resolved_url": "https://www.acquisition.com/training/offers4",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 357,
+      "retrieved_at": "2026-10-25T00:27:20.272293+00:00",
+      "sha256": "6f8f86ea611a4fa443196919d0239e3d395181ff88eaa69ca2fc8b6b142c2e97",
+      "resources": [
+        {
+          "label": "Pricing & Value Checklist",
+          "url": "/files/pricing-value-checklist.pdf"
+        }
+      ],
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_value_equation.txt",
+        ".data/research/us-low-ticket-2026-10-24/acq_value_equation.html"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "acq_offer_creation",
+      "url": "https://www.acquisition.com/training/offers5",
+      "resolved_url": "https://www.acquisition.com/training/offers5",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 363,
+      "retrieved_at": "2026-10-25T00:27:20.383995+00:00",
+      "sha256": "b0ca002120615c7c317f6272e8f219e0768ce0b1cbafb0c2c2ffa0ae60ad7c65",
+      "resources": [
+        {
+          "label": "Offer Creation Checklist",
+          "url": "/files/offer-creation-checklist.pdf"
+        }
+      ],
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_offer_creation.html",
+        ".data/research/us-low-ticket-2026-10-24/acq_offer_creation.txt"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "acq_paid_ads_1",
+      "url": "https://www.acquisition.com/training/leads8",
+      "resolved_url": "https://www.acquisition.com/training/leads8",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 475,
+      "retrieved_at": "2026-10-25T00:27:20.258577+00:00",
+      "sha256": "0be4b10cff17e574848402f6fbd10b7fe8ae56e5694a57a8f40166425f6c49f9",
+      "resources": [],
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_paid_ads_1.txt",
+        ".data/research/us-low-ticket-2026-10-24/acq_paid_ads_1.html"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "acq_paid_ads_2",
+      "url": "https://www.acquisition.com/training/leads9",
+      "resolved_url": "https://www.acquisition.com/training/leads9",
+      "title": "Start Here",
+      "status": 200,
+      "text_chars": 476,
+      "retrieved_at": "2026-10-25T00:27:20.244695+00:00",
+      "sha256": "00885afbf7f09290b0b83c261224f457b8135e3bc2a06f9b8f3c101e4612fb10",
+      "resources": [],
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_paid_ads_2.html",
+        ".data/research/us-low-ticket-2026-10-24/acq_paid_ads_2.txt"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Course navigation/resource links only; videos not reviewed."
+    },
+    {
+      "id": "cf_order_bump_search",
+      "url": "https://www.clickfunnels.com/blog/wp-json/wp/v2/search?search=order%20bump&per_page=5",
+      "error": "HTTP Error 403: Forbidden",
+      "private_captures": [],
+      "used_in_playbook": false,
+      "review_scope": "Discovery metadata only, or inaccessible search endpoint."
+    },
+    {
+      "id": "jon_learning_search",
+      "url": "https://www.jonloomer.com/wp-json/wp/v2/search?search=learning%20phase&per_page=5",
+      "resolved_url": "https://www.jonloomer.com/wp-json/wp/v2/search?search=learning%20phase&per_page=5",
+      "title": "",
+      "status": 200,
+      "text_chars": 2267,
+      "retrieved_at": "2026-10-25T00:27:22.187195+00:00",
+      "sha256": "11eb92aa40792bd952d03437cefb5364bc9cf2be2aa2d363566326a57343d7d7",
+      "results": [
+        {
+          "id": 50798,
+          "title": "New Ads and the Learning Phase",
+          "url": "https://www.jonloomer.com/qvt/new-ads-learning-phase/",
+          "type": "post",
+          "subtype": "qvt",
+          "_links": {
+            "self": [
+              {
+                "embeddable": true,
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/qvt/50798",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "about": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/types/qvt"
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/search"
+              }
+            ]
+          }
+        },
+        {
+          "id": 45779,
+          "title": "Is the Learning Phase 10 or 50 Events?",
+          "url": "https://www.jonloomer.com/qvt/learning-phase-10-or-50-events/",
+          "type": "post",
+          "subtype": "qvt",
+          "_links": {
+            "self": [
+              {
+                "embeddable": true,
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/qvt/45779",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "about": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/types/qvt"
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/search"
+              }
+            ]
+          }
+        },
+        {
+          "id": 45223,
+          "title": "Is the Learning Phase Changing?",
+          "url": "https://www.jonloomer.com/qvt/is-the-learning-phase-changing/",
+          "type": "post",
+          "subtype": "qvt",
+          "_links": {
+            "self": [
+              {
+                "embeddable": true,
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/qvt/45223",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "about": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/types/qvt"
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/search"
+              }
+            ]
+          }
+        },
+        {
+          "id": 43926,
+          "title": "Stuck in the Learning Phase",
+          "url": "https://www.jonloomer.com/qvt/stuck-in-the-learning-phase/",
+          "type": "post",
+          "subtype": "qvt",
+          "_links": {
+            "self": [
+              {
+                "embeddable": true,
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/qvt/43926",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "about": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/types/qvt"
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/search"
+              }
+            ]
+          }
+        },
+        {
+          "id": 29846,
+          "title": "Facebook Ads and the Learning Phase",
+          "url": "https://www.jonloomer.com/facebook-ads-learning-phase/",
+          "type": "post",
+          "subtype": "post",
+          "_links": {
+            "self": [
+              {
+                "embeddable": true,
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/posts/29846",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "about": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/types/post"
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://www.jonloomer.com/wp-json/wp/v2/search"
+              }
+            ]
+          }
+        }
+      ],
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_search.txt",
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_search.html"
+      ],
+      "used_in_playbook": false,
+      "review_scope": "Discovery metadata only, or inaccessible search endpoint."
+    },
+    {
+      "id": "google_landing",
+      "url": "https://support.google.com/google-ads/answer/2404197?hl=en",
+      "resolved_url": "https://support.google.com/google-ads/answer/6167118?hl=en&visit_id=639284848404827065-213287123&rd=1",
+      "title": "About Quality Score for Search campaigns - Google Ads Help",
+      "status": 200,
+      "text_chars": 4630,
+      "retrieved_at": "2026-10-25T00:27:21.131721+00:00",
+      "sha256": "7980a1445297d486543675ee872fc3b8d1cec0620795685fd75c48d8a35e8254",
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/google_landing.html",
+        ".data/research/us-low-ticket-2026-10-24/google_landing.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "acq_pricing_pdf",
+      "url": "https://www.acquisition.com/files/pricing-value-checklist.pdf",
+      "resolved_url": "https://www.acquisition.com/files/pricing-value-checklist.pdf",
+      "status": 200,
+      "retrieved_at": "2026-10-25T00:28:28.491677+00:00",
+      "sha256": "620bb75832de1772410361be4f3761a390558722de7bf4277fd007e2aa63c19c",
+      "pdf_pages": 1,
+      "title": "Offers Course Checklist",
+      "text_chars": 749,
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_pricing_pdf.txt",
+        ".data/research/us-low-ticket-2026-10-24/acq_pricing_pdf.pdf"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "acq_offer_pdf",
+      "url": "https://www.acquisition.com/files/offer-creation-checklist.pdf",
+      "resolved_url": "https://www.acquisition.com/files/offer-creation-checklist.pdf",
+      "status": 200,
+      "retrieved_at": "2026-10-25T00:28:28.599900+00:00",
+      "sha256": "eecaa18569151245bb4f1d089eae3f122981705e7d35f3a8a4e1973a2858c057",
+      "pdf_pages": 3,
+      "title": "Offers Course Checklist",
+      "text_chars": 2592,
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/acq_offer_pdf.pdf",
+        ".data/research/us-low-ticket-2026-10-24/acq_offer_pdf.txt"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "jon_new_ads",
+      "url": "https://www.jonloomer.com/qvt/new-ads-learning-phase/",
+      "resolved_url": "https://www.jonloomer.com/qvt/new-ads-learning-phase/",
+      "status": 200,
+      "retrieved_at": "2026-10-25T00:28:28.303530+00:00",
+      "sha256": "436cffadf0034da47d1aebc3fb8331d35632a472e0ae81e71913e791d293ae56",
+      "title": "New Ads and the Learning Phase - Jon Loomer Digital",
+      "text_chars": 2095,
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/jon_new_ads.txt",
+        ".data/research/us-low-ticket-2026-10-24/jon_new_ads.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "jon_learning_events",
+      "url": "https://www.jonloomer.com/qvt/learning-phase-10-or-50-events/",
+      "resolved_url": "https://www.jonloomer.com/qvt/learning-phase-10-or-50-events/",
+      "status": 200,
+      "retrieved_at": "2026-10-25T00:28:28.334600+00:00",
+      "sha256": "66835b3bd1cfed992111a9b3bbcdbc10f753c66d5e0503ecf42d218bf5ddb7f9",
+      "title": "Is the Learning Phase 10 or 50 Events? - Jon Loomer Digital",
+      "text_chars": 1350,
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_events.txt",
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_events.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "jon_learning_basics",
+      "url": "https://www.jonloomer.com/facebook-ads-learning-phase/",
+      "resolved_url": "https://www.jonloomer.com/facebook-ads-learning-phase/",
+      "status": 200,
+      "retrieved_at": "2026-10-25T00:28:28.561164+00:00",
+      "sha256": "c5b17cdf43a971ed7da214977e089d69dc44807624da627a7681ce2a4e73cccf",
+      "title": "Facebook Ads and the Learning Phase - Jon Loomer Digital",
+      "text_chars": 6968,
+      "private_captures": [
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_basics.txt",
+        ".data/research/us-low-ticket-2026-10-24/jon_learning_basics.html"
+      ],
+      "used_in_playbook": true,
+      "review_scope": "Relevant text sections consulted; no claim of full course/video/book completion."
+    },
+    {
+      "id": "cf_downsell",
+      "url": "https://www.clickfunnels.com/blog/downsell/",
+      "error": "HTTP Error 404: Not Found",
+      "private_captures": [],
+      "used_in_playbook": false,
+      "review_scope": "Unavailable; not used as evidence."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "repository": "paperclipai/paperclip",
+      "commit": "00818634632779cb717bb7539f88c05da699b2dc",
+      "archive_url": "https://codeload.github.com/paperclipai/paperclip/tar.gz/00818634632779cb717bb7539f88c05da699b2dc",
+      "source_path": ".data/vendor/paperclipai--paperclip-00818634632779cb717bb7539f88c05da699b2dc",
+      "archive_path": ".data/vendor/paperclipai--paperclip-00818634632779cb717bb7539f88c05da699b2dc.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "33ae42a2be102dd9b7a2e4f46efffc3cde74f207c9e4d6e68c1018450ed667a7",
+      "archive_bytes": 50437390,
+      "file_count": 11341,
+      "downloaded_at": "2026-10-21T23:22:01.389197+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "commit": "89097b912d714e1324691be46e1ff513bf597f25",
+      "archive_url": "https://codeload.github.com/pbakaus/impeccable/tar.gz/89097b912d714e1324691be46e1ff513bf597f25",
+      "source_path": ".data/vendor/pbakaus--impeccable-89097b912d714e1324691be46e1ff513bf597f25",
+      "archive_path": ".data/vendor/pbakaus--impeccable-89097b912d714e1324691be46e1ff513bf597f25.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "cc9c839ff81860f1597525f4ef4f5e2560b44fe638ea376ddf6c69a29bcca474",
+      "archive_bytes": 26062673,
+      "file_count": 4109,
+      "downloaded_at": "2026-10-21T23:21:58.717879+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "623a9a9037d006ea727f8213f084d02a6b6f11b5",
+      "archive_url": "https://codeload.github.com/nextlevelbuilder/ui-ux-pro-max-skill/tar.gz/623a9a9037d006ea727f8213f084d02a6b6f11b5",
+      "source_path": ".data/vendor/nextlevelbuilder--ui-ux-pro-max-skill-623a9a9037d006ea727f8213f084d02a6b6f11b5",
+      "archive_path": ".data/vendor/nextlevelbuilder--ui-ux-pro-max-skill-623a9a9037d006ea727f8213f084d02a6b6f11b5.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "6a26beb2f39c8bab7827a8d244c5c8fcfdc5d810095e714323536fdbfbbf52fd",
+      "archive_bytes": 8197171,
+      "file_count": 693,
+      "downloaded_at": "2026-10-21T23:21:54.232047+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "penpot/penpot-mcp",
+      "commit": "73e0cd21853dd03103f7ac675042b1277ee0b736",
+      "archive_url": "https://codeload.github.com/penpot/penpot-mcp/tar.gz/73e0cd21853dd03103f7ac675042b1277ee0b736",
+      "source_path": ".data/vendor/penpot--penpot-mcp-73e0cd21853dd03103f7ac675042b1277ee0b736",
+      "archive_path": ".data/vendor/penpot--penpot-mcp-73e0cd21853dd03103f7ac675042b1277ee0b736.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "6299bceede744448823a1256f7504823725d215cfdc87efa91de98730ea8fb83",
+      "archive_bytes": 213809,
+      "file_count": 68,
+      "downloaded_at": "2026-10-21T23:21:53.377545+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "commit": "10455b7820b777a084569a0e25a477ccac84dd6c",
+      "archive_url": "https://codeload.github.com/ChromeDevTools/chrome-devtools-mcp/tar.gz/10455b7820b777a084569a0e25a477ccac84dd6c",
+      "source_path": ".data/vendor/ChromeDevTools--chrome-devtools-mcp-10455b7820b777a084569a0e25a477ccac84dd6c",
+      "archive_path": ".data/vendor/ChromeDevTools--chrome-devtools-mcp-10455b7820b777a084569a0e25a477ccac84dd6c.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "fb5f6a72ccf03dd50ad1fb98392c5f066d41c5cb02daae5f49b6be86aaeb672f",
+      "archive_bytes": 3738769,
+      "file_count": 369,
+      "downloaded_at": "2026-10-21T23:21:54.429880+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "undercasetype/Fraunces",
+      "commit": "7ccdec31c6028118dce3e47fe864e3744460371d",
+      "archive_url": "https://codeload.github.com/undercasetype/Fraunces/tar.gz/7ccdec31c6028118dce3e47fe864e3744460371d",
+      "source_path": ".data/vendor/undercasetype--Fraunces-7ccdec31c6028118dce3e47fe864e3744460371d",
+      "archive_path": ".data/vendor/undercasetype--Fraunces-7ccdec31c6028118dce3e47fe864e3744460371d.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "8c97b0622f7a125ee89b2f4982dcd96218306ee824d6f9126abf2a6075432548",
+      "archive_bytes": 239832652,
+      "file_count": 24111,
+      "downloaded_at": "2026-10-21T23:22:16.207518+00:00",
+      "status": "downloaded"
+    }
+  ]
+}

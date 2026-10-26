@@ -1,0 +1,17 @@
+{
+  "extension_repo": "ferdous-nahid/adlens-extension",
+  "commit": "c246bb2ccc5cefc25f9cf1fe1d3ff28ffb737466",
+  "files_sha256": {
+    "manifest.json": "ef0b599c19044fd9b5c30073e81f8f49a6550a5ef3a0e27d4fb5c27f9a841c10",
+    "content.js": "75a6464ec30cbed169ee6ed1204e0c25a988fa02304d006e43ad957a264e8e8c",
+    "background.js": "34bb93776b9eff4f361edd140341e14efdd987d23fa7081f9df9e04794139a22",
+    "icons/icon16.png": "fc972bb571dc7eb48edc3b89b189486990c573ea90890ed50f0df8d3600c6a51",
+    "icons/icon32.png": "9d7b0f73c7736a884fe63c50e09b7a7d328b8a8731f441107d3e5c87548a95ed",
+    "icons/icon48.png": "2f4c9048ca7d9486ded47b8093b6937e68a3604dc3a28d210376de26c745b634",
+    "icons/icon128.png": "2fe67d0cbf567c1ca041c78a639b0cc8121099a99280dcf7ece512252e3ff253"
+  },
+  "profile": "isolated cloud research profile",
+  "media_downloads_triggered": false,
+  "http_status": 403,
+  "service_workers": []
+}

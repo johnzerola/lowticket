@@ -1,0 +1,206 @@
+[
+  {
+    "query": "penpot MCP",
+    "url": "https://api.github.com/search/repositories?q=penpot+MCP&per_page=4&sort=stars",
+    "items": [
+      {
+        "full_name": "penpot/penpot-mcp",
+        "description": "Penpot's official MCP Server",
+        "license": {
+          "key": "mpl-2.0",
+          "name": "Mozilla Public License 2.0",
+          "spdx_id": "MPL-2.0",
+          "url": "https://api.github.com/licenses/mpl-2.0",
+          "node_id": "MDc6TGljZW5zZTE0"
+        },
+        "stargazers_count": 530
+      },
+      {
+        "full_name": "montevive/penpot-mcp",
+        "description": "Penpot MCP server",
+        "license": null,
+        "stargazers_count": 241
+      },
+      {
+        "full_name": "ar27111994/penpot-mcp",
+        "description": "AI-agent skill for creating, auditing, and maintaining Penpot design systems, prototypes, tokens, and design-to-code workflows via the official Penpot MCP Server.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 30
+      },
+      {
+        "full_name": "zcube/penpot-mcp-server",
+        "description": "MCP server for Penpot - Connect AI assistants to Penpot design platform via Model Context Protocol",
+        "license": null,
+        "stargazers_count": 20
+      }
+    ]
+  },
+  {
+    "query": "design skills impeccable",
+    "url": "https://api.github.com/search/repositories?q=design+skills+impeccable&per_page=4&sort=stars",
+    "items": [
+      {
+        "full_name": "h3nryprod01/design-taste",
+        "description": "Elite frontend design taste for Claude Code / Cowork — a merged synthesis of emilkowalski/skill, pbakaus/impeccable, and leonxlnx/taste-skill. Typography, color, motion, components, anti-slop.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 78
+      },
+      {
+        "full_name": "peterhadorn/webdesign-agency-skills",
+        "description": "Audit any website for a client-ready sales brief, or run a targeted improvement loop that   diagnoses, recommends, and fixes design issues. Two Claude Code skills built on Impeccable.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "stargazers_count": 42
+      },
+      {
+        "full_name": "lucaboca82/Portfolio",
+        "description": "This is a fully advanced, professional single-page portfolio template designed to help you showcase your skills, projects, and experience. It combines modern web technologies and best practices to deliver an impeccable user experience.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 15
+      },
+      {
+        "full_name": "DevvGwardo/impeccable",
+        "description": "pbakaus/impeccable frontend design skill, packaged for Hermes Agent and auto-synced to upstream releases",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "stargazers_count": 14
+      }
+    ]
+  },
+  {
+    "query": "frontend design skill typography",
+    "url": "https://api.github.com/search/repositories?q=frontend+design+skill+typography&per_page=4&sort=stars",
+    "items": [
+      {
+        "full_name": "arvindrk/extract-design-system",
+        "description": "Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 249
+      },
+      {
+        "full_name": "Ilm-Alan/frontend-design",
+        "description": "Frontend design skill for Claude Code, Codex, and Gemini CLI. Eight aesthetic anchors, each locking palette, typography, and texture to specific CSS tokens. Pick one per brief.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 147
+      },
+      {
+        "full_name": "dembrandt/dembrandt-skills",
+        "description": "Senior-level UX and design-system knowledge, packaged so your AI agent applies it automatically.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 144
+      },
+      {
+        "full_name": "h3nryprod01/design-taste",
+        "description": "Elite frontend design taste for Claude Code / Cowork — a merged synthesis of emilkowalski/skill, pbakaus/impeccable, and leonxlnx/taste-skill. Typography, color, motion, components, anti-slop.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 78
+      }
+    ]
+  },
+  {
+    "query": "paperclipai orchestrator",
+    "url": "https://api.github.com/search/repositories?q=paperclipai+orchestrator&per_page=4&sort=stars",
+    "items": [
+      {
+        "full_name": "Made-By-Adem/paperclipai-docker",
+        "description": "Self-hosted Docker setup for Paperclip — the open-source AI company orchestration platform. Built from source, reverse-proxy ready.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 16
+      },
+      {
+        "full_name": "sodam-ai/Paperclip_One-Click_Kit",
+        "description": "One-click Windows kit (.bat) to install, run, and manage Paperclip - the open-source AI agent orchestration app. Beginner-friendly bilingual (KR/EN) menu.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "stargazers_count": 1
+      },
+      {
+        "full_name": "travelinman1013/royclip",
+        "description": "Fork of paperclipai/paperclip — AI agent orchestration platform",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "sdeture/myco-orchestrator",
+        "description": "Build-team orchestrator for Myco. Forked from paperclipai/paperclip @ 685ee84. Welfare-respecting defaults; values-aligned to cooperative alignment paradigm.",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "stargazers_count": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "BrandOSProductContext01",
+  "name": "BrandOS — Ler contexto de produto (manual)",
+  "active": false,
+  "nodes": [
+    {"id":"manual","name":"Iniciar manualmente","type":"n8n-nodes-base.manualTrigger","typeVersion":1,"position":[0,0],"parameters":{}},
+    {"id":"context","name":"Ler contexto local Rotina Blindada","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[260,0],"parameters":{"url":"http://127.0.0.1:8300/api/products/rotina21","options":{}}}
+  ],
+  "connections": {"Iniciar manualmente":{"main":[[{"node":"Ler contexto local Rotina Blindada","type":"main","index":0}]]}},
+  "settings": {"executionOrder":"v1"},
+  "pinData": {},
+  "tags": []
+}

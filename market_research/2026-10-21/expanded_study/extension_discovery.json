@@ -1,0 +1,28 @@
+[
+  {
+    "query": "facebook ad library extension sort date",
+    "url": "https://api.github.com/search/repositories?q=facebook+ad+library+extension+sort+date&per_page=5",
+    "total_count": 0,
+    "items": []
+  },
+  {
+    "query": "ad library chrome extension active days",
+    "url": "https://api.github.com/search/repositories?q=ad+library+chrome+extension+active+days&per_page=5",
+    "total_count": 0,
+    "items": []
+  },
+  {
+    "query": "facebook ad library filter chrome extension",
+    "url": "https://api.github.com/search/repositories?q=facebook+ad+library+filter+chrome+extension&per_page=5",
+    "total_count": 1,
+    "items": [
+      {
+        "full_name": "VARUN-KUSH/facebook-ads-library-chrome-extension",
+        "html_url": "https://github.com/VARUN-KUSH/facebook-ads-library-chrome-extension",
+        "description": "chrome extension for facebook ads library for filtering duplicated ads",
+        "updated_at": "2024-07-22T21:50:11Z",
+        "stargazers_count": 1
+      }
+    ]
+  }
+]

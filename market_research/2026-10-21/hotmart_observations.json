@@ -1,0 +1,290 @@
+[
+  {
+    "hypothesis": "pets",
+    "query": "filhote",
+    "search_url": "https://hotmart.com/pt-br/marketplace/produtos?q=filhote",
+    "checked_at": "2026-10-21T17:38:38.521050+00:00",
+    "selection": "Amostra intencional entre a primeira página; índices registrados, sem estimar tamanho do mercado.",
+    "indexes": [
+      0,
+      2,
+      5
+    ],
+    "offers": [
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/adestrar-filhotes/W47328956G",
+        "title": "Passo a Passo para um Filhote Obediente e Feliz",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": 5,
+        "listing_reviews": 6,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_SERVICES_ONLINE",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": {
+          "lastUpdate": "2023-03-24T02:40:21.818+00:00",
+          "rating": 5,
+          "totalReviews": 6
+        },
+        "checkout_url": "https://pay.hotmart.com/W47328956G",
+        "checked_at": "2026-10-21T17:38:39.272427+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/shibainu-guia-pra-receber-e-adaptar-seu-filhote/Q99597652Y",
+        "title": "Shiba Inu: O Guia pra Receber e Adaptar Seu Filhote nas primeiras semanas",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": 5,
+        "listing_reviews": 7,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": 71,
+        "warranty_days_claimed": 7,
+        "review_summary": {
+          "lastUpdate": "2025-05-18T15:23:16.796+00:00",
+          "rating": 5,
+          "totalReviews": 7
+        },
+        "checkout_url": "https://pay.hotmart.com/Q99597652Y",
+        "checked_at": "2026-10-21T17:38:39.533738+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/laco-inquebravel-guia-completo-para-receber-cuidar-e-amar-seu-filhote/U92268492J",
+        "title": "Laço Inquebrável - Guia Completo para Receber, Cuidar e Amar seu Filhote + 8 eBooks",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": 5,
+        "listing_reviews": 8,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": 60,
+        "warranty_days_claimed": 7,
+        "review_summary": {
+          "lastUpdate": "2024-07-07T13:41:27.353+00:00",
+          "rating": 5,
+          "totalReviews": 8
+        },
+        "checkout_url": "https://pay.hotmart.com/U92268492J",
+        "checked_at": "2026-10-21T17:38:39.889239+00:00"
+      }
+    ]
+  },
+  {
+    "hypothesis": "familia",
+    "query": "organização familiar",
+    "search_url": "https://hotmart.com/pt-br/marketplace/produtos?q=organiza%C3%A7%C3%A3o+familiar",
+    "checked_at": "2026-10-21T17:38:38.521675+00:00",
+    "selection": "Amostra intencional entre a primeira página; índices registrados, sem estimar tamanho do mercado.",
+    "indexes": [
+      5,
+      11
+    ],
+    "offers": [
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/aulao-de-planejamento-e-organizacao-familiar/D94294406K",
+        "title": "Aulão de Planejamento e Organização Familiar",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_SERVICES_ONLINE",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/D94294406K",
+        "checked_at": "2026-10-21T17:38:39.174750+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/guia-de-organizacao-familiar-para-maes-solteiras/U89264570F",
+        "title": "Guia de Organização Familiar para Mães Solteiras",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/U89264570F",
+        "checked_at": "2026-10-21T17:38:39.590524+00:00"
+      }
+    ]
+  },
+  {
+    "hypothesis": "casais",
+    "query": "perguntas para casais",
+    "search_url": "https://hotmart.com/pt-br/marketplace/produtos?q=perguntas+para+casais",
+    "checked_at": "2026-10-21T17:38:38.522184+00:00",
+    "selection": "Amostra intencional entre a primeira página; índices registrados, sem estimar tamanho do mercado.",
+    "indexes": [
+      4,
+      5,
+      7
+    ],
+    "offers": [
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/baralho-120-perguntas-para-casais/U108073400A",
+        "title": "Baralho 120 Perguntas para Casais",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/U108073400A",
+        "checked_at": "2026-10-21T17:38:39.246263+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/do-conflito-a-conexao-perguntas-para-casais/Q105999236P",
+        "title": "Do Conflito à Conexão - Perguntas para Casais",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/Q105999236P",
+        "checked_at": "2026-10-21T17:38:39.629104+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/cartoes-de-perguntas-poderosas-para-casais/W99223309T",
+        "title": "Cartões de Perguntas Poderosas para Casais",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/W99223309T",
+        "checked_at": "2026-10-21T17:38:39.968488+00:00"
+      }
+    ]
+  },
+  {
+    "hypothesis": "rotina",
+    "query": "rotina visual",
+    "search_url": "https://hotmart.com/pt-br/marketplace/produtos?q=rotina+visual",
+    "checked_at": "2026-10-21T17:38:39.591239+00:00",
+    "selection": "Amostra intencional entre a primeira página; índices registrados, sem estimar tamanho do mercado.",
+    "indexes": [
+      2,
+      10
+    ],
+    "offers": [
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/rotina-visual/E64835997F",
+        "title": "Rotina Visual",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_TEMPLATES",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/E64835997F",
+        "checked_at": "2026-10-21T17:38:40.220368+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/order-bump-rotina-visual/P108057012T",
+        "title": "Rotina Visual em Família",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/P108057012T",
+        "checked_at": "2026-10-21T17:38:40.385396+00:00"
+      }
+    ]
+  },
+  {
+    "hypothesis": "devocional",
+    "query": "devocional casal",
+    "search_url": "https://hotmart.com/pt-br/marketplace/produtos?q=devocional+casal",
+    "checked_at": "2026-10-21T17:38:39.890017+00:00",
+    "selection": "Amostra intencional entre a primeira página; índices registrados, sem estimar tamanho do mercado.",
+    "indexes": [
+      0,
+      1,
+      5
+    ],
+    "offers": [
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/alianca-devocional-do-casal/P107852965C",
+        "title": "Aliança — Devocional do Casal",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_SERVICES_ONLINE",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/P107852965C",
+        "checked_at": "2026-10-21T17:38:40.392226+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/devocional-aproxima-casal/Y102279733N",
+        "title": "Devocional Aproxima Casal",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": null,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/Y102279733N",
+        "checked_at": "2026-10-21T17:38:40.559275+00:00"
+      },
+      {
+        "url": "https://hotmart.com/pt-br/marketplace/produtos/devocional-de-casal-20-dias-com-deus-e-com-o-coracao-um-do-outro/E99695009Y",
+        "title": "Devocional de Casal: 20 Dias com Deus e com o Coração um do Outro",
+        "price": null,
+        "price_status": "Não fornecido no HTML público coletado; não estimar.",
+        "listing_rating": null,
+        "listing_reviews": null,
+        "country": "Brasil",
+        "language": "PT_BR",
+        "format": "CATEGORY_EBOOKS",
+        "page_count": 23,
+        "warranty_days_claimed": 7,
+        "review_summary": null,
+        "checkout_url": "https://pay.hotmart.com/E99695009Y",
+        "checked_at": "2026-10-21T17:38:40.896646+00:00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "bin": {
+    "penpot-mcp": "bin/mcp-local.js"
+  },
+  "bugs": {
+    "url": "https://github.com/penpot/penpot/issues"
+  },
+  "dist": {
+    "shasum": "450345db8aa74d546c9be54eb0d413fb47962753",
+    "tarball": "https://registry.npmjs.org/@penpot/mcp/-/mcp-2.15.4.tgz",
+    "fileCount": 71,
+    "integrity": "sha512-BjqqLNGd4diFgBNOkEofDlDavCHptsNthH88ANy/69LrSAuoeg08DJgfqZMrjnyIsrbI7Sc2MDJPVLzCQbpdoQ==",
+    "signatures": [
+      {
+        "sig": "MEUCIQDuLKQabjkkgmYdsPs9Szb5YI2m1lq8Kzmb/K+2sZhDUwIgQoQyzu9LV+PyGd8uwTDTFuKPFUq37mclKlDtHVTeR40=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 944577
+  },
+  "name": "@penpot/mcp",
+  "_from": "file:penpot-mcp-2.15.4.tgz",
+  "scripts": {
+    "fmt": "prettier --write packages/",
+    "build": "pnpm -r run build",
+    "start": "pnpm -r --parallel run start",
+    "bootstrap": "pnpm -r install && pnpm run build && pnpm run start",
+    "fmt:check": "prettier --check packages/",
+    "build:types": "bash ./scripts/build-types",
+    "build:multi-user": "pnpm -r run build:multi-user",
+    "start:multi-user": "pnpm -r --parallel run start:multi-user",
+    "bootstrap:multi-user": "pnpm -r install && pnpm run build && pnpm run start:multi-user"
+  },
+  "_npmUser": {
+    "name": "alotor",
+    "email": "alonso.javier.torres@gmail.com"
+  },
+  "homepage": "https://github.com/penpot/penpot#readme",
+  "_resolved": "/tmp/34cc7c919440449d12b3a386ed3a0eae/penpot-mcp-2.15.4.tgz",
+  "_integrity": "sha512-BjqqLNGd4diFgBNOkEofDlDavCHptsNthH88ANy/69LrSAuoeg08DJgfqZMrjnyIsrbI7Sc2MDJPVLzCQbpdoQ==",
+  "repository": {
+    "url": "git+https://github.com/penpot/penpot.git",
+    "type": "git"
+  },
+  "_npmVersion": "11.11.1",
+  "description": "MCP server for Penpot integration",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "xaviju",
+      "email": "xaviju@proton.me"
+    },
+    {
+      "name": "cocotime",
+      "email": "marina.lopez.yap@gmail.com"
+    },
+    {
+      "name": "andrey.antukh",
+      "email": "andrei.antoukh@kaleidos.net"
+    },
+    {
+      "name": "juanfran.kaleidos",
+      "email": "juanfran.alcantara@kaleidos.net"
+    },
+    {
+      "name": "alejandro.alonso.fernandez",
+      "email": "alejandro.alonso@kaleidos.net"
+    },
+    {
+      "name": "penpot-sys",
+      "email": "sysadmin@penpot.app"
+    },
+    {
+      "name": "mavalroot",
+      "email": "mavalroot@gmail.com"
+    },
+    {
+      "name": "alotor",
+      "email": "alonso.javier.torres@gmail.com"
+    }
+  ],
+  "_nodeVersion": "25.8.2",
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "concurrently": "^9.2.1"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/mcp_2.15.4_1780388656301_0.9658026291542512",
+    "host": "s3://npm-registry-packages-npm-production"
+  },
+  "_id": "@penpot/mcp@2.15.4",
+  "version": "2.15.4"
+}

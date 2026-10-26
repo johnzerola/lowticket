@@ -1,0 +1,166 @@
+[
+  {
+    "query": "genjutsu skill",
+    "results": [
+      {
+        "repository": "AThevon/genjutsu",
+        "description": "Creative coding skills for Claude Code, claude.ai and Cowork. Motion, micro-interactions and design systems across Web (GSAP, Motion, Three.js, CSS), Android (Jetpack Compose) and Apple (SwiftUI). Proposes an interaction thesis you approve before it writes any code. Anti-AI-slop.",
+        "url": "https://github.com/AThevon/genjutsu",
+        "archived": false
+      },
+      {
+        "repository": "SaeedAngiz1/Genjutsu-Skill",
+        "description": "AI video character replacement for Claude Code and Codex. Depth/face mesh guidance, resumable drafts, and original audio export. MIT code; paid APIs required.",
+        "url": "https://github.com/SaeedAngiz1/Genjutsu-Skill",
+        "archived": false
+      },
+      {
+        "repository": "jmesparteroup/genjutsu-os-skill",
+        "description": "Genjutsu video workflow skill for Claude Managed Agents using FAL and Seedance 2.5 at 480p, with manual mask review.",
+        "url": "https://github.com/jmesparteroup/genjutsu-os-skill",
+        "archived": false
+      },
+      {
+        "repository": "jack01011op/genjutsu-swap-influencer",
+        "description": "Claude Code skill: credit-safe Higgsfield Genjutsu swap / motion-transfer flow",
+        "url": "https://github.com/jack01011op/genjutsu-swap-influencer",
+        "archived": false
+      }
+    ]
+  },
+  {
+    "query": "scrollcraft",
+    "results": [
+      {
+        "repository": "singhharsh1708/scrollcraft",
+        "description": "Cinematic scroll websites, exported as plain HTML. Free templates, runs in your browser, no account.",
+        "url": "https://github.com/singhharsh1708/scrollcraft",
+        "archived": false
+      },
+      {
+        "repository": "sankam-nikolya/ScrollCraft.js",
+        "description": "A JavaScript helper class to help you create parallax and other scrolling behaviours.",
+        "url": "https://github.com/sankam-nikolya/ScrollCraft.js",
+        "archived": false
+      },
+      {
+        "repository": "openuji/scrollcraft",
+        "description": "Programmable Scroll Engine",
+        "url": "https://github.com/openuji/scrollcraft",
+        "archived": false
+      },
+      {
+        "repository": "ProXEQ/scrollcrafter-legacy",
+        "description": "Say goodbye to messy JavaScript snippets and \"spaghetti code\" in your Elementor widgets. ScrollCrafter gives you IDE-like superpowers directly inside the builder.",
+        "url": "https://github.com/ProXEQ/scrollcrafter-legacy",
+        "archived": false
+      }
+    ]
+  },
+  {
+    "query": "microkit UI",
+    "results": []
+  },
+  {
+    "query": "kitbitz",
+    "results": [
+      {
+        "repository": "Cherepnya-Yaroslav/goodys-svg-drop",
+        "description": "Goodys — browser SVG world editor with reusable Kitbitz elements",
+        "url": "https://github.com/Cherepnya-Yaroslav/goodys-svg-drop",
+        "archived": false
+      }
+    ]
+  },
+  {
+    "query": "OpenMAIC",
+    "results": [
+      {
+        "repository": "THU-MAIC/OpenMAIC",
+        "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+        "url": "https://github.com/THU-MAIC/OpenMAIC",
+        "archived": false
+      },
+      {
+        "repository": "THU-MAIC/dsh-openmaic",
+        "description": "OpenMAIC for DeepSeek Harness: classrooms, slides, interactive widgets, and Socratic teaching",
+        "url": "https://github.com/THU-MAIC/dsh-openmaic",
+        "archived": false
+      },
+      {
+        "repository": "KoRyou/open-tools",
+        "description": "openMAIC Windows 一键部署工具",
+        "url": "https://github.com/KoRyou/open-tools",
+        "archived": false
+      },
+      {
+        "repository": "kolbyzhu5/OpenMAIC",
+        "description": "OpenMAIC - 清华大学AI agents开源项目",
+        "url": "https://github.com/kolbyzhu5/OpenMAIC",
+        "archived": false
+      }
+    ]
+  },
+  {
+    "query": "jiro design skill",
+    "results": []
+  },
+  {
+    "query": "design dna skill",
+    "results": [
+      {
+        "repository": "ItsssssJack/power-design",
+        "description": "A Claude skill for slides that don't look like AI made them. Brand DNA × 20 codified design principles.",
+        "url": "https://github.com/ItsssssJack/power-design",
+        "archived": false
+      },
+      {
+        "repository": "dakjdakd/PPT-Design-DNA",
+        "description": "PPT-Design-DNA is a Design-DNA-driven HTML presentation skill that turns reference images into reusable visual systems, saves them as Design Profiles, and applies those styles to high-quality presentation decks. Not a template filler, but an AI visual system designer for PPTs.",
+        "url": "https://github.com/dakjdakd/PPT-Design-DNA",
+        "archived": false
+      },
+      {
+        "repository": "opitaru-sys/deck-dna",
+        "description": "A Claude skill that builds PPTX decks matching your real designer decks: extracted design DNA, measured word budget, render-QA loop.",
+        "url": "https://github.com/opitaru-sys/deck-dna",
+        "archived": false
+      },
+      {
+        "repository": "aievolutionpl/agent-design-taste",
+        "description": "Design Taste skill for AI agents — 15 style DNA folders, decision engine, anti-slop rules, taste scoring. Teaches agents to analyze product first, then design.",
+        "url": "https://github.com/aievolutionpl/agent-design-taste",
+        "archived": false
+      }
+    ]
+  },
+  {
+    "query": "open seo agent",
+    "results": [
+      {
+        "repository": "nowork-studio/notfair-plugin",
+        "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
+        "url": "https://github.com/nowork-studio/notfair-plugin",
+        "archived": false
+      },
+      {
+        "repository": "davidpc007/openclaw-marketing-skills",
+        "description": "openclaw marketing skills which ships 38 agent skills covering CRO, copywriting, SEO, paid ads, growth, and GTM",
+        "url": "https://github.com/davidpc007/openclaw-marketing-skills",
+        "archived": false
+      },
+      {
+        "repository": "LeoYeAI/openclaw-marketing-skills",
+        "description": "33 battle-tested marketing skills for OpenClaw agents — Powered by MyClaw.ai",
+        "url": "https://github.com/LeoYeAI/openclaw-marketing-skills",
+        "archived": false
+      },
+      {
+        "repository": "darkzOGx/youtube-automation-agent",
+        "description": "🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.",
+        "url": "https://github.com/darkzOGx/youtube-automation-agent",
+        "archived": false
+      }
+    ]
+  }
+]

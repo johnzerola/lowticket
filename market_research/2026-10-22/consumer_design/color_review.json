@@ -1,0 +1,784 @@
+{
+  "version": "6.9",
+  "hitCount": 5,
+  "nextCursorMark": "AoIIPzAKTigzMTM1NDI4MQ==",
+  "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Color+and+psychological+functioning%22&cursorMark=AoIIPzAKTigzMTM1NDI4MQ%3D%3D&resultType=core&pageSize=4&format=json",
+  "request": {
+    "queryString": "TITLE:\"Color and psychological functioning\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 4,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "30210407",
+        "source": "MED",
+        "pmid": "30210407",
+        "pmcid": "PMC6120989",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC6120989"
+          ]
+        },
+        "doi": "10.3389/fpsyg.2018.01580",
+        "title": "Interior Color and Psychological Functioning in a University Residence Hall.",
+        "authorString": "Costa M, Frumento S, Nese M, Predieri I.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Costa M",
+              "lastName": "Costa",
+              "firstName": "Marco",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5288-4838"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of Bologna, Bologna, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Frumento S",
+              "lastName": "Frumento",
+              "firstName": "Sergio",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6787-8542"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Surgery, Medical, Molecular, and Critical Area Pathology, University of Pisa, Pisa, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nese M",
+              "lastName": "Nese",
+              "firstName": "Mattia",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of Bologna, Bologna, Italy."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Predieri I",
+              "lastName": "Predieri",
+              "firstName": "Iacopo",
+              "initials": "I",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Psychology, University of Bologna, Bologna, Italy."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5288-4838"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6787-8542"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics"
+          ]
+        },
+        "journalInfo": {
+          "volume": "9",
+          "journalIssueId": 2645273,
+          "dateOfPublication": "2018 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2018,
+          "journal": {
+            "medlineAbbreviation": "Front Psychol",
+            "title": "Frontiers in psychology",
+            "essn": "1664-1078",
+            "issn": "1664-1078",
+            "isoabbreviation": "Front Psychol",
+            "nlmid": "101550902"
+          },
+          "printPublicationDate": "2018-01-01"
+        },
+        "pubYear": "2018",
+        "pageInfo": "1580",
+        "abstractText": "The research exploited a unique architectural setting of a university residence hall composed by six separate buildings that matched for every architectural detail and differed only for the interior color (violet, blue, green, yellow, orange, and red). Four hundred and forty-three students living in the six buildings for an average of 13.33 months participated in a study that assessed color preference (hue and lightness), lightness preference, and the effects of color on studying and mood. The results showed a preference for blue interiors, followed by green, violet, orange, yellow, and red. A preference bias was found for the specific color in which the student lived. Gender differences emerged for the preference of blue and violet. Room-lightness was significantly affected by the interior color. Room ceiling was preferred white. Blue as interior color was considered to facilitate studying activity. The use of differentiated colors in the six buildings was evaluated to significantly facilitate orienting and wayfinding. A significant relation was found between a calm mood and preference for blue.",
+        "affiliation": "Department of Psychology, University of Bologna, Bologna, Italy.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Architecture",
+            "Color",
+            "Interior Design",
+            "Chromatic Preference",
+            "Lightness Preference"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3389/fpsyg.2018.01580"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6120989"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC6120989?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 16,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2018-09-14",
+        "dateOfRevision": "2020-09-30",
+        "electronicPublicationDate": "2018-08-28",
+        "firstPublicationDate": "2018-08-28",
+        "firstIndexDate": "2018-09-13",
+        "fullTextReceivedDate": "2025-02-03",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "27819435",
+        "source": "MED",
+        "pmid": "27819435",
+        "doi": "10.1037/cdp0000128",
+        "title": "Far from fairness: Prejudice, skin color, and psychological functioning in Asian Americans.",
+        "authorString": "Tran AGTT, Cheng HL, Netland JD, Miyake ER.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Tran AGTT",
+              "lastName": "Tran",
+              "firstName": "Alisia G T T",
+              "initials": "AGTT",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Counseling and Counseling Psychology, College of Integrative Sciences and Arts, Arizona State University."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cheng HL",
+              "lastName": "Cheng",
+              "firstName": "Hsiu-Lan",
+              "initials": "HL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Counseling Psychology, University of San Francisco."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Netland JD",
+              "lastName": "Netland",
+              "firstName": "Jason D",
+              "initials": "JD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Phoenix VA Health Care System."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Miyake ER",
+              "lastName": "Miyake",
+              "firstName": "Elisa R",
+              "initials": "ER",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Counseling and Counseling Psychology, College of Integrative Sciences and Arts, Arizona State University."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "3",
+          "volume": "23",
+          "journalIssueId": 2571612,
+          "dateOfPublication": "2017 Jul",
+          "monthOfPublication": 7,
+          "yearOfPublication": 2017,
+          "journal": {
+            "medlineAbbreviation": "Cultur Divers Ethnic Minor Psychol",
+            "title": "Cultural diversity & ethnic minority psychology",
+            "issn": "1099-9809",
+            "isoabbreviation": "Cultur Divers Ethnic Minor Psychol",
+            "nlmid": "100956435"
+          },
+          "printPublicationDate": "2017-07-01"
+        },
+        "pubYear": "2017",
+        "pageInfo": "407-415",
+        "abstractText": "<h4>Objectives</h4>We explored the moderating role of observed skin color in the association between prejudice and concurrent and lagged psychological functioning (i.e., depression, ingroup/outgroup psychological connectedness). We further aimed to understand gender differences in these processes.<h4>Method</h4>Data from 821 Asian American undergraduate students (57.5% female and 42.5% male) were drawn from the National Longitudinal Survey of Freshman. Cross-sectional and longitudinal regression-based moderation models were conducted with PROCESS 2.13 for SPSS.<h4>Results</h4>Lighter skin color nullified the association between prejudice and recent depression for Asian American females. This moderating effect did not hold over time with regards to depression symptoms 1 year later. Additionally, prejudice predicted psychological distance to other Asian students 1 year later among females rated as lighter in skin color, whereas prejudice was tied to psychological closeness for females with darker skin ratings.<h4>Conclusions</h4>Results highlight skin color as a pertinent factor relevant to the short-term and long-term mental health and social experiences of Asian American women in particular. (PsycINFO Database Record",
+        "affiliation": "Department of Counseling and Counseling Psychology, College of Integrative Sciences and Arts, Arizona State University.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Skin Pigmentation"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Longitudinal Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Prejudice",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Depressive Disorder",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Sex Factors"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Students",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  },
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "United States",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Male"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Young Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Asian",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PX",
+                    "qualifierName": "psychology"
+                  },
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1037/cdp0000128"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 5,
+        "hasReferences": "N",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "N",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2018-07-27",
+        "dateOfCreation": "2016-11-08",
+        "dateOfRevision": "2026-01-27",
+        "electronicPublicationDate": "2016-11-07",
+        "firstPublicationDate": "2016-11-07",
+        "firstIndexDate": "2016-11-10",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "25883578",
+        "source": "MED",
+        "pmid": "25883578",
+        "pmcid": "PMC4383146",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC4383146"
+          ]
+        },
+        "doi": "10.3389/fpsyg.2015.00368",
+        "title": "Color and psychological functioning: a review of theoretical and empirical work.",
+        "authorString": "Elliot AJ.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Elliot AJ",
+              "lastName": "Elliot",
+              "firstName": "Andrew J",
+              "initials": "AJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1664-6426"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical and Social Sciences in Psychology, University of Rochester, Rochester, NY USA."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1664-6426"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "wikipedia",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "volume": "6",
+          "journalIssueId": 2249761,
+          "dateOfPublication": "2015 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2015,
+          "journal": {
+            "medlineAbbreviation": "Front Psychol",
+            "title": "Frontiers in psychology",
+            "essn": "1664-1078",
+            "issn": "1664-1078",
+            "isoabbreviation": "Front Psychol",
+            "nlmid": "101550902"
+          },
+          "printPublicationDate": "2015-01-01"
+        },
+        "pubYear": "2015",
+        "pageInfo": "368",
+        "abstractText": "In the past decade there has been increased interest in research on color and psychological functioning. Important advances have been made in theoretical work and empirical work, but there are also important weaknesses in both areas that must be addressed for the literature to continue to develop apace. In this article, I provide brief theoretical and empirical reviews of research in this area, in each instance beginning with a historical background and recent advancements, and proceeding to an evaluation focused on weaknesses that provide guidelines for future research. I conclude by reiterating that the literature on color and psychological functioning is at a nascent stage of development, and by recommending patience and prudence regarding conclusions about theory, findings, and real-world application.",
+        "affiliation": "Department of Clinical and Social Sciences in Psychology, University of Rochester, Rochester, NY USA.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Color",
+            "Hue",
+            "Lightness",
+            "Chroma",
+            "Psychological Functioning"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.3389/fpsyg.2015.00368"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4383146"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC4383146?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 81,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "license": "cc by",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2015-04-17",
+        "dateOfCreation": "2015-04-18",
+        "dateOfRevision": "2020-09-29",
+        "electronicPublicationDate": "2015-04-02",
+        "firstPublicationDate": "2015-04-02",
+        "firstIndexDate": "2015-04-18",
+        "fullTextReceivedDate": "2020-07-09",
+        "hasEvaluations": "N"
+      },
+      {
+        "id": "23808916",
+        "source": "MED",
+        "pmid": "23808916",
+        "doi": "10.1146/annurev-psych-010213-115035",
+        "title": "Color psychology: effects of perceiving color on psychological functioning in humans.",
+        "authorString": "Elliot AJ, Maier MA.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Elliot AJ",
+              "lastName": "Elliot",
+              "firstName": "Andrew J",
+              "initials": "AJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1664-6426"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical and Social Sciences in Psychology, University of Rochester, Rochester, New York 14627; email: andye@psych.rochester.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Maier MA",
+              "lastName": "Maier",
+              "firstName": "Markus A",
+              "initials": "MA"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1664-6426"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "volume": "65",
+          "journalIssueId": 2131608,
+          "dateOfPublication": "2014 ",
+          "monthOfPublication": 0,
+          "yearOfPublication": 2014,
+          "journal": {
+            "medlineAbbreviation": "Annu Rev Psychol",
+            "title": "Annual review of psychology",
+            "essn": "1545-2085",
+            "issn": "0066-4308",
+            "isoabbreviation": "Annu Rev Psychol",
+            "nlmid": "0372374"
+          },
+          "printPublicationDate": "2014-01-01"
+        },
+        "pubYear": "2014",
+        "pageInfo": "95-120",
+        "abstractText": "Color is a ubiquitous perceptual stimulus that is often considered in terms of aesthetics. Here we review theoretical and empirical work that looks beyond color aesthetics to the link between color and psychological functioning in humans. We begin by setting a historical context for research in this area, particularly highlighting methodological issues that hampered earlier empirical work. We proceed to overview theoretical and methodological advances during the past decade and conduct a review of emerging empirical findings. Our empirical review focuses especially on color in achievement and affiliation/attraction contexts, but it also covers work on consumer behavior as well as food and beverage evaluation and consumption. The review clearly shows that color can carry important meaning and can have an important impact on people's affect, cognition, and behavior. The literature remains at a nascent stage of development, however, and we note that considerable work on boundary conditions, moderators, and real-world generalizability is needed before strong conceptual statements and recommendations for application are warranted. We provide suggestions for future research and conclude by emphasizing the broad promise of research in this area.",
+        "affiliation": "Department of Clinical and Social Sciences in Psychology, University of Rochester, Rochester, New York 14627; email: andye@psych.rochester.edu.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Behavior"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Achievement"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Mental Health"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cognition",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Color Perception",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Esthetics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Food"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1146/annurev-psych-010213-115035"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "citedByCount": 200,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "hasLabsLinks": "Y",
+        "hasData": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2014-09-19",
+        "dateOfCreation": "2013-07-02",
+        "dateOfRevision": "2022-03-11",
+        "electronicPublicationDate": "2013-06-26",
+        "firstPublicationDate": "2013-06-26",
+        "firstIndexDate": "2013-07-04",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

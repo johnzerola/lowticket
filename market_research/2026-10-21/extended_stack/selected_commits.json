@@ -1,0 +1,242 @@
+[
+  {
+    "repository": "anthropics/skills",
+    "observed_at": "2026-10-21T23:49:38.855435+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/README.md",
+        "content": "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).\n\n[![skills.sh](https://skills.sh/b/anthropics/skills)](https://skills.sh/anthropics/skills)\n\n# Skills\nSkills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks.\n\nFor more information, check out:\n- [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)\n- [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)\n- [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)\n- [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)\n\n# About This Repository\n\nThis repository contains skills that demonstrate what's possible with Claude's skills system. These skills range from creative applications (art, music, design) to technical tasks (testing web apps, MCP server generation) to enterprise workflows (communications, branding, etc.).\n\nEach skill is self-contained in its own folder with a `SKILL.md` file containing the instructions and metadata that Claude uses. Browse through these skills to get inspiration for your own skills or to understand different patterns and approaches.\n\nMany skills in this repo are open source (Apache 2.0). We've also included the document creation & editing skills that power [Claude's document capabilities](https://www.anthropic.com/news/create-files) under the hood in the [`skills/docx`](./skills/docx), [`skills/pdf`](./skills/pdf), [`skills/pptx`](./skills/pptx), and [`skills/xlsx`](./skills/xlsx) subfolders. These are source-available, not open source, but we wanted to share these with developers as a reference for more complex skills that are actively used in a production AI application.\n\n## Disclaimer\n\n**These skills are provided for demonstration and educational purposes only.** While some of these capabilities may be available in Claude, the implementations and behaviors you receive from Claude may differ from what is shown in these skills. These skills are meant to illustrate patterns and possibilities. Always test skills thoroughly in your own environment before relying on them for critical tasks.\n\n# Skill Sets\n- [./skills](./skills): Skill examples for Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills\n- [./spec](./spec): The Agent Skills specification\n- [./template](./template): Skill template\n\n# Try in Claude Code, Claude.ai, and the API\n\n## Claude Code\nYou can register this repository as a Claude Code Plugin marketplace by running the following command in Claude Code:\n```\n/plugin marketplace add anthropics/skills\n```\n\nThen, to install a specific set of skills:\n1. Select `Browse and install plugins`\n2. Select `anthropic-agent-skills`\n3. Select `document-skills` or `example-skills`\n4. Select `Install now`\n\nAlternatively, directly install either Plugin via:\n```\n/plugin install document-skills@anthropic-agent-skills\n/plugin install example-skills@anthropic-agent-skills\n```\n\nAfter installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `document-skills` plugin from the marketplace, you can ask Claude Code to do something like: \"Use the PDF skill to extract the form fields from `path/to/some-file.pdf`\"\n\n## Claude.ai\n\nThese example skills are all already available to paid plans in Claude.ai. \n\nTo use any skill from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).\n\n## Claude API\n\nYou can use Anthropic's pre-built skills, and upload custom skills, via the Claude API. See the [Skills API Quickstart](https://docs.claude.com/en/api/skills-guide#creating-a-skill) for more.\n\n# Creating a Basic Skill\n\nSkills are simple to create - just a folder with a `SKILL.md` file containing YAML frontmatter and instructions. You can use the **template-skill** in this repository as a starting point:\n\n```markdown\n---\nname: my-skill-name\ndescription: A clear description of what this skill does and when to use it\n---\n\n# My Skill Name\n\n[Add your instructions here that Claude will follow when this skill is active]\n\n## Examples\n- Example usage 1\n- Example usage 2\n\n## Guidelines\n- Guideline 1\n- Guideline 2\n```\n\nThe frontmatter requires only two fields:\n- `name` - A unique identifier for your skill (lowercase, hyphens for spaces)\n- `description` - A complete description of what the skill does and when to use it\n\nThe markdown content below contains the instructions, examples, and guidelines that Claude will follow. For more details, see [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills).\n\n# Partner Skills\n\nSkills are a great way to teach Claude how to get better at using specific pieces of software. As we see awesome example skills from partners, we may highlight some of them here:\n\n- **Notion** - [Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE.md",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/pyproject.toml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+  },
+  {
+    "repository": "upstash/context7",
+    "observed_at": "2026-10-21T23:49:38.859187+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/README.md",
+        "content": "![Cover](https://github.com/upstash/context7/blob/master/public/cover.png?raw=true)\n\n[![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=context7&config=eyJ1cmwiOiJodHRwczovL21jcC5jb250ZXh0Ny5jb20vbWNwIn0%3D)\n\n# Context7 - Up-to-date Docs for AI Agents\n\n[![Website](https://img.shields.io/badge/Website-context7.com-blue)](https://context7.com) [![NPM Version](https://img.shields.io/npm/v/%40upstash%2Fcontext7-mcp?color=red)](https://www.npmjs.com/package/@upstash/context7-mcp) [![MIT licensed](https://img.shields.io/npm/l/%40upstash%2Fcontext7-mcp)](./LICENSE)\n\n[![繁體中文](https://img.shields.io/badge/docs-繁體中文-yellow)](./i18n/README.zh-TW.md) [![简体中文](https://img.shields.io/badge/docs-简体中文-yellow)](./i18n/README.zh-CN.md) [![日本語](https://img.shields.io/badge/docs-日本語-b7003a)](./i18n/README.ja.md) [![한국어 문서](https://img.shields.io/badge/docs-한국어-green)](./i18n/README.ko.md) [![Documentación en Español](https://img.shields.io/badge/docs-Español-orange)](./i18n/README.es.md) [![Documentation en Français](https://img.shields.io/badge/docs-Français-blue)](./i18n/README.fr.md) [![Documentação em Português (Brasil)](<https://img.shields.io/badge/docs-Português%20(Brasil)-purple>)](./i18n/README.pt-BR.md) [![Documentazione in italiano](https://img.shields.io/badge/docs-Italian-red)](./i18n/README.it.md) [![Dokumentasi Bahasa Indonesia](https://img.shields.io/badge/docs-Bahasa%20Indonesia-pink)](./i18n/README.id-ID.md) [![Dokumentation auf Deutsch](https://img.shields.io/badge/docs-Deutsch-darkgreen)](./i18n/README.de.md) [![Документация на русском языке](https://img.shields.io/badge/docs-Русский-darkblue)](./i18n/README.ru.md) [![Українська документація](https://img.shields.io/badge/docs-Українська-lightblue)](./i18n/README.uk.md) [![Türkçe Doküman](https://img.shields.io/badge/docs-Türkçe-blue)](./i18n/README.tr.md) [![Arabic Documentation](https://img.shields.io/badge/docs-Arabic-white)](./i18n/README.ar.md) [![Tiếng Việt](https://img.shields.io/badge/docs-Tiếng%20Việt-red)](./i18n/README.vi.md)\n\n## ❌ Without Context7\n\nLLMs rely on outdated or generic information about the libraries you use. You get:\n\n- ❌ Code examples are outdated and based on year-old training data\n- ❌ Hallucinated APIs that don't even exist\n- ❌ Generic answers for old package versions\n\n## ✅ With Context7\n\nContext7 pulls up-to-date, version-specific documentation and code examples straight from the source — and gives them to your coding agent.\n\n```txt\nCreate a Next.js proxy that checks for a valid JWT in cookies\nand redirects unauthenticated users to `/login`. use context7\n```\n\n```txt\nConfigure a Cloudflare Worker script to cache\nJSON API responses for five minutes. use context7\n```\n\n```txt\nShow me the Supabase auth API for email/password sign-up.\n```\n\nContext7 fetches up-to-date code examples and documentation right into your coding agent's context. No tab-switching, no hallucinated APIs that don't exist, no outdated code generation.\n\nWorks in two modes:\n\n- **CLI + Skills** — installs a skill that guides your agent to fetch docs using `ctx7` CLI commands (no MCP required)\n- **MCP** — registers a Context7 MCP server so your agent can call documentation tools natively\n\n## Installation\n\n> [!NOTE]\n> **API Key Recommended**: Get a free API key at [context7.com/dashboard](https://context7.com/dashboard) for higher rate limits.\n\nSet up Context7 for your coding agents with a single command. The `ctx7` CLI requires Node.js 22.13 or newer.\n\n```bash\nnpx ctx7 setup\n```\n\nAuthenticates via OAuth, generates an API key, and installs the appropriate skill. You can choose between CLI + Skills or MCP mode. Use `--cursor`, `--claude`, or `--opencode` to target a specific agent.\n\nTo remove the generated setup later, run `npx ctx7 remove`. If you globally installed the CLI with `npm install -g ctx7`, remove that package separately with `npm uninstall -g ctx7`.\n\nTo configure manually, use the Context7 server URL `https://mcp.context7.com/mcp` with your MCP client and pass your API key via the `Authorization: Bearer YOUR_API_KEY` header. See the link below for client-specific setup instructions.\n\n**[Manual Installation / Other Clients →](https://context7.com/docs/resources/all-clients)**\n\n## Important Tips\n\n### Use Library Id\n\nIf you already know exactly which library you want to use, add its Context7 ID to your prompt. That way, Context7 can skip the library-matching step and directly retrieve docs.\n\n```txt\nImplement basic authentication with Supabase. use library /supabase/supabase for API and docs.\n```\n\nThe slash syntax tells Context7 exactly which library to load docs for.\n\n### Specify a Version\n\nTo get documentation for a specific library version, just mention the version in your prompt:\n\n```txt\nHow do I set up a Next.js 16 proxy? use context7\n```\n\nContext7 will automatically match the appropriate version.\n\n### Add a Rule\n\nIf you installed via `ctx7 setup`, a skill is configured automatically that triggers Context7 for library-related questions. To set up a rule manually instead, add one to your coding agent:\n\n- **Cursor**: `Cursor Settings > Rules`\n- **Claude Code**: `CLAUDE.md`\n- Or the equivalent in your coding agent\n\n**Example rule:**\n\n```txt\nAlways use Context7 when I need library/API documentation, code generation, setup or configuration steps without me having to explicitly ask.\n```\n\n## Available Tools\n\n### CLI Commands\n\n- `ctx7 library <name> <query>`: Searches the Context7 index by library name and returns matching libraries with their IDs.\n- `ctx7 docs <libraryId> <query>`: Retrieves documentation for a library using a Context7-compatible library ID (e.g., `/mongodb/docs`, `/vercel/next.js`).\n\n### MCP Tools\n\n- `resolve-library-id`: Resolves a general library name into a Context7-compatible library ID.\n  - `query` (required): The user's question or task (used to rank results by relevance)\n  - `libraryName` (required): The name of the library to search for\n- `query-docs`: Retrieves documentation for a library using a Context7-compatible library ID.\n  - `libraryId` (required): Exact Context7-compatible library ID (e.g., `/mongodb/docs`, `/vercel/next.js`)\n  - `query` (required): The question or task to get relevant documentation for\n  - `language` (optional): The programming language you write in, used to rank code examples in that language first\n\n## More Documentation\n\n- [CLI Reference](https://context7.com/docs/clients/cli) - Full CLI documentation\n- [MCP Clients](https://context7.com/docs/resources/all-clients) - Manual MCP installation for 30+ clients\n- [Adding Libraries](https://context7.com/docs/adding-libraries) - Submit your library to Context7\n- [Troubleshooting](https://context7.com/docs/resources/troubleshooting) - Common issues and solutions\n- [API Reference](https://context7.com/docs/api-guide) - REST API documentation\n- [Developer Guide](https://context7.com/docs/resources/developer) - Run Context7 MCP locally\n\n## Packages\n\n- [`@upstash/context7-mcp`](https://www.npmjs.com/package/@upstash/context7-mcp) - MCP server\n- [`ctx7`](https://www.npmjs.com/package/ctx7) - CLI\n- [`@upstash/context7-sdk`](https://www.npmjs.com/package/@upstash/context7-sdk) - TypeScript SDK\n- [`@upstash/context7-tools-ai-sdk`](https://www.npmjs.com/package/@upstash/context7-tools-ai-sdk) - Vercel AI SDK tools\n- [`@upstash/context7-pi`](https://www.npmjs.com/package/@upstash/context7-pi) - pi.dev extension\n\n## Disclaimer\n\n1- Context7 projects are community-contributed and while we strive to maintain high quality, we cannot guarantee the accuracy, completeness, or security of all library documentation. Projects listed in Context7 are developed and maintained by their respective owners, not by Context7. If you encounter any suspicious, inappropriate, or potentially harmful content, please use the \"Report\" button on the project page to notify us immediately. We take all reports seriously and will review flagged content promptly to maintain the integrity and safety of our platform. By using Context7, you acknowledge that you do so at your own discretion and risk.\n\n2- This repository hosts the MCP server’s source code. The supporting components — API backend, parsing engine, and crawling engine — are private and not part of this repository.\n\n## 🤝 Connect with Us\n\nStay updated and join our community:\n\n- 📢 Follow us on [X](https://x.com/context7ai) for the latest news and updates\n- 🌐 Visit our [Website](https://context7.com)\n- 💬 Join our [Discord Community](https://upstash.com/discord)\n\n## 📺 Context7 In Media\n\n- [Better Stack: \"Free Tool Makes Cursor 10x Smarter\"](https://youtu.be/52FC3qObp9E)\n- [Cole Medin: \"This is Hands Down the BEST MCP Server for AI Coding Assistants\"](https://www.youtube.com/watch?v=G7gK8H6u7Rs)\n- [Income Stream Surfers: \"Context7 + SequentialThinking MCPs: Is This AGI?\"](https://www.youtube.com/watch?v=-ggvzyLpK6o)\n- [Julian Goldie SEO: \"Context7: New MCP AI Agent Update\"](https://www.youtube.com/watch?v=CTZm6fBYisc)\n- [JeredBlu: \"Context 7 MCP: Get Documentation Instantly + VS Code Setup\"](https://www.youtube.com/watch?v=-ls0D-rtET4)\n- [Income Stream Surfers: \"Context7: The New MCP Server That Will CHANGE AI Coding\"](https://www.youtube.com/watch?v=PS-2Azb-C3M)\n- [AICodeKing: \"Context7 + Cline & RooCode: This MCP Server Makes CLINE 100X MORE EFFECTIVE!\"](https://www.youtube.com/watch?v=qZfENAPMnyo)\n- [Sean Kochel: \"5 MCP Servers For Vibe Coding Glory (Just Plug-In & Go)\"](https://www.youtube.com/watch?v=LqTQi8qexJM)\n\n## 📄 License\n\nMIT\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/package.json",
+        "content": "{\n  \"name\": \"@upstash/context7\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"description\": \"Context7 monorepo - Documentation tools and SDKs\",\n  \"workspaces\": [\n    \"packages/*\"\n  ],\n  \"scripts\": {\n    \"build\": \"pnpm -r run build\",\n    \"build:sdk\": \"pnpm --filter @upstash/context7-sdk build\",\n    \"build:mcp\": \"pnpm --filter @upstash/context7-mcp build\",\n    \"build:ai-sdk\": \"pnpm --filter @upstash/context7-tools-ai-sdk build\",\n    \"typecheck\": \"pnpm -r run typecheck\",\n    \"test\": \"pnpm -r run test\",\n    \"test:sdk\": \"pnpm --filter @upstash/context7-sdk test\",\n    \"test:tools-ai-sdk\": \"pnpm --filter @upstash/context7-tools-ai-sdk test\",\n    \"clean\": \"pnpm -r run clean && rm -rf node_modules\",\n    \"lint\": \"pnpm -r run lint\",\n    \"lint:check\": \"pnpm -r run lint:check\",\n    \"format\": \"pnpm -r run format\",\n    \"format:check\": \"pnpm -r run format:check\",\n    \"release\": \"pnpm build && changeset publish\",\n    \"release:snapshot\": \"changeset version --snapshot canary && pnpm build && changeset publish --tag canary --no-git-tag\"\n  },\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"git+https://github.com/upstash/context7.git\"\n  },\n  \"keywords\": [\n    \"modelcontextprotocol\",\n    \"mcp\",\n    \"context7\",\n    \"vibe-coding\",\n    \"developer tools\",\n    \"documentation\",\n    \"context\"\n  ],\n  \"author\": \"abdush\",\n  \"license\": \"MIT\",\n  \"bugs\": {\n    \"url\": \"https://github.com/upstash/context7/issues\"\n  },\n  \"homepage\": \"https://github.com/upstash/context7#readme\",\n  \"devDependencies\": {\n    \"@changesets/cli\": \"^3.0.3\",\n    \"@types/node\": \"catalog:\",\n    \"@typescript-eslint/eslint-plugin\": \"catalog:\",\n    \"@typescript-eslint/parser\": \"catalog:\",\n    \"eslint\": \"catalog:\",\n    \"eslint-config-prettier\": \"^10.1.1\",\n    \"eslint-plugin-prettier\": \"catalog:\",\n    \"prettier\": \"catalog:\",\n    \"typescript\": \"catalog:\",\n    \"typescript-eslint\": \"catalog:\"\n  },\n  \"dependencies\": {\n    \"@inquirer/core\": \"^12.0.3\",\n    \"@inquirer/type\": \"^4.0.7\"\n  }\n}\n"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8"
+  },
+  {
+    "repository": "oraios/serena",
+    "observed_at": "2026-10-21T23:49:38.859667+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE.txt",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "abb0a0f01b94bc8050086f0fb860077d17730324"
+  },
+  {
+    "repository": "juliangarnier/anime",
+    "observed_at": "2026-10-21T23:49:38.862836+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md",
+        "content": "# Anime.js\n\n<p align=\"center\">\n  <picture align=\"center\">\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/images/animejs-v4-logo-animation-dark.gif\">\n    <img align=\"center\" alt=\"Anime.js V4 logo animation\" src=\"./assets/images/animejs-v4-logo-animation.gif\" width=\"560\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <em>Anime.js</em> is a fast, multipurpose and lightweight JavaScript animation library with a simple, yet powerful API.<br>\n  It works with CSS properties, SVG, DOM attributes and JavaScript Objects.\n  </strong>\n</p>\n\n\n<p align=\"center\">\n  <img alt=\"NPM Downloads\" src=\"https://img.shields.io/npm/dm/animejs?style=flat-square&logo=npm\">\n  <img alt=\"jsDelivr hits (npm)\" src=\"https://img.shields.io/jsdelivr/npm/hm/animejs?style=flat-square&logo=jsdeliver\">\n  <img alt=\"GitHub Sponsors\" src=\"https://img.shields.io/github/sponsors/juliangarnier?style=flat-square&logo=github\">\n</p>\n\n## Sponsors\n\nAnime.js is 100% free and is only made possible with the help of our sponsors.\nHelp the project become sustainable by sponsoring us on <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">GitHub Sponsors</a>.\n\n### Platinum sponsors\n\n<table>\n  <tbody>\n    <tr>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n    </tr>\n  </tbody>\n</table>\n\n### Silver sponsors\n\n<table>\n  <tbody>\n    <tr>\n      <td>\n        <a target=\"_blank\" href=\"https://www.testmuai.com/?utm_medium=sponsor&utm_source=animejs\">\n          <picture>\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/sponsors/testmu-ai-logomark.png?v=200126\">\n            <img align=\"center\" src=\"./assets/sponsors/testmu-ai-logomark-dark.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n    </tr>\n  </tbody>\n</table>\n\nGet featured here by becoming a <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">GitHub Sponsor</a>.\n\n\n## Usage\n\nAnime.js V4 works by importing ES modules like so:\n\n\n<table>\n<tr>\n  <td>\n\n```javascript\nimport {\n  animate,\n  stagger,\n} from 'animejs';\n\nanimate('.square', {\n  x: 320,\n  rotate: { from: -180 },\n  duration: 1250,\n  delay: stagger(65, { from: 'center' }),\n  ease: 'inOutQuint',\n  loop: true,\n  alternate: true\n});\n```\n\n  </td>\n  <td>\n    <img align=\"center\" alt=\"Anime.js code example\" src=\"./assets/images/usage-example-result.gif\">\n  </td>\n</tr>\n</table>\n\n## V4 Documentation\n\nThe full documentation is available [here](https://animejs.com/documentation).\n\n## V3 Migration guide\n\nYou can find the v3 to v4 migration guide [here](https://github.com/juliangarnier/anime/wiki/Migrating-from-v3-to-v4).\n\n## NPM development scripts\n\nFirst, run `npm i` to install all the necessary packages.\nThen, execute the following scripts with `npm run <script>`.\n\n| script | action |\n| ------ | ------ |\n| `dev` | Watches for changes in `src/**/*.js`, bundles the ESM version to `lib/` and creates type declarations in `types/` |\n| `dev:test` | Runs `dev` and `test:browser` concurrently |\n| `build` | Bundles ESM / UMD / CJS / IIFE versions to `lib/` and creates type declarations in `types/` |\n| `test:browser` | Starts a local server and runs all browser-related tests |\n| `test:node` | Starts Node-related tests |\n| `open:examples` | Starts a local server to browse the examples locally |\n\n© [Julian Garnier](http://juliangarnier.com) | [MIT License](LICENSE.md)\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/Cargo.toml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77"
+  },
+  {
+    "repository": "ibelick/motion-primitives",
+    "observed_at": "2026-10-21T23:49:38.863320+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/README.md",
+        "content": "# Motion-Primitives\n\nBeautifully designed, easy-to-integrate motion components for engineers and designers, built with [motion](https://motion.dev/) and [Tailwind CSS](https://tailwindcss.com/).\n\n**This project is in beta. Expect new components to be released regularly and significant updates to the code.**\n\n<p align=\"center\">\n<img src=\"https://raw.githubusercontent.com/ibelick/motion-primitives/main/app/opengraph-image.jpg\" alt=\"hero\" width=\"80%\" />\n</p>\n\n## Documentation\n\nVisit [motion-primitives.com/docs](http://motion-primitives.com/docs) to view the full documentation.\n\n## Contributing\n\nPlease read the [contributing guide](/CONTRIBUTING.md).\n\n## License\n\nLicensed under the [MIT license](/LICENSE.md).\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/package.json",
+        "content": "{\n  \"name\": \"motion-primitives\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"deploy\": \"wrangler deploy\",\n    \"deploy:preview\": \"wrangler versions upload\",\n    \"start\": \"next start\",\n    \"lint\": \"next lint\",\n    \"build:registry\": \"tsx scripts/registry-build.ts\"\n  },\n  \"dependencies\": {\n    \"@code-hike/mdx\": \"^0.9.0\",\n    \"@mdx-js/loader\": \"^3.0.1\",\n    \"@mdx-js/react\": \"^3.0.1\",\n    \"@next/mdx\": \"^14.2.4\",\n    \"@radix-ui/react-dropdown-menu\": \"^2.1.1\",\n    \"@radix-ui/react-label\": \"^2.1.2\",\n    \"@radix-ui/react-scroll-area\": \"^1.1.0\",\n    \"@radix-ui/react-slot\": \"^1.1.2\",\n    \"@radix-ui/react-tabs\": \"^1.1.3\",\n    \"@radix-ui/react-tooltip\": \"^1.1.8\",\n    \"@types/mdx\": \"^2.0.13\",\n    \"class-variance-authority\": \"^0.7.1\",\n    \"clsx\": \"^2.1.1\",\n    \"geist\": \"^1.3.1\",\n    \"glob\": \"^11.0.1\",\n    \"lucide-react\": \"^0.400.0\",\n    \"motion\": \"^11.12.0\",\n    \"next\": \"^15.5.25\",\n    \"next-themes\": \"^0.3.0\",\n    \"react\": \"^18\",\n    \"react-dom\": \"^18\",\n    \"react-use-measure\": \"^2.1.1\",\n    \"remark-gfm\": \"^4.0.0\",\n    \"shiki\": \"^1.10.1\",\n    \"tailwind-merge\": \"^2.6.0\",\n    \"tailwindcss-animate\": \"^1.0.7\"\n  },\n  \"devDependencies\": {\n    \"@tailwindcss/postcss\": \"^4.0.0\",\n    \"@tailwindcss/typography\": \"^0.5.16\",\n    \"@types/node\": \"^20.17.9\",\n    \"@types/react\": \"^18\",\n    \"@types/react-dom\": \"^18\",\n    \"eslint\": \"^8\",\n    \"eslint-config-next\": \"^15.5.25\",\n    \"eslint-config-prettier\": \"^10.1.8\",\n    \"postcss\": \"^8\",\n    \"prettier\": \"^3.3.3\",\n    \"prettier-plugin-tailwindcss\": \"^0.0.0-insiders.6d3fa07\",\n    \"tailwindcss\": \"^4.0.0\",\n    \"tsx\": \"^4.19.2\",\n    \"typescript\": \"^5\",\n    \"wrangler\": \"4.132.0\"\n  }\n}\n"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda"
+  },
+  {
+    "repository": "Panniantong/Agent-Reach",
+    "observed_at": "2026-10-21T23:49:40.444568+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE.txt",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "94f06c1969dfc1834001269d79d3ad0972d9dee6"
+  }
+]

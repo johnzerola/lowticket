@@ -1,0 +1,31 @@
+[
+  {
+    "id": "canva_apps_mcp",
+    "url": "https://www.canva.dev/docs/apps/mcp/",
+    "status": 200,
+    "bytes": 61618
+  },
+  {
+    "id": "canva_remote_mcp",
+    "url": "https://www.canva.dev/docs/connect/canva-mcp-server/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "google_workspace_mcp",
+    "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "status": 200,
+    "bytes": 214195
+  },
+  {
+    "id": "typst_release",
+    "url": "https://api.github.com/repos/typst/typst/releases/latest",
+    "status": 200,
+    "bytes": 18392
+  },
+  {
+    "id": "epubcheck_release",
+    "url": "https://api.github.com/repos/w3c/epubcheck/releases/latest",
+    "status": 200,
+    "bytes": 10486
+  }
+]

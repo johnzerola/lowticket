@@ -1,0 +1,28 @@
+{
+  "client_reference_date": "2026-10-24",
+  "knowledge_file": "docs/US_LOW_TICKET_PLAYBOOK.md",
+  "sources_file": "market_research/2026-10-24/us-low-ticket/sources.json",
+  "materials_used": 15,
+  "course_videos_reviewed": false,
+  "mode": "research_and_offer_drafts_only",
+  "campaign_execution_enabled": false,
+  "budget_authorized": null,
+  "observed_bump_take_rate": null,
+  "observed_upsell_take_rate": null,
+  "observed_downsell_take_rate": null,
+  "prioritized_validation_proposal": ["rotina21", "rainha-da-casa"],
+  "planned_product_tests": ["rotina21", "rainha-da-casa", "croche-do-zero", "receitas-faceis", "21-dias-com-deus"],
+  "principles": [
+    "Definir tarefa e entrega verificáveis antes de ampliar o funil.",
+    "Manter a compra principal útil para quem recusa adicionais.",
+    "Não revender como extra o que já está incluído.",
+    "Comparar aquisição com contribuição e compras conciliadas.",
+    "Usar taxas de complementos observadas antes de contar com essa receita.",
+    "Não tratar estado de aprendizagem ou CTR como objetivo de negócio.",
+    "Adaptar preço, linguagem e canal ao país, sem converter benchmarks automaticamente."
+  ],
+  "launch_prerequisites": ["required_product_review", "buyer_pilot", "verified_checkout", "verified_measurement", "explicit_costs", "authorized_budget_and_dates"],
+  "primary_metric": "Contribuição por comprador inicial após mídia, custos e perdas, com janela definida.",
+  "calculator": ".data/artifacts/us-low-ticket/calculadora.html",
+  "calculator_values_are": "hypothetical_educational_example_not_campaign_inputs"
+}

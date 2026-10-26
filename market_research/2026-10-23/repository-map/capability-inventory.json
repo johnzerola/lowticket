@@ -1,0 +1,527 @@
+{
+  "checked_at": "2026-10-23T18:55:50.199089+00:00",
+  "repositories_checked": 37,
+  "github_search_queries": 7,
+  "full_report": "docs/REPOSITORY_MAP_LOW_TICKET.md",
+  "repositories": [
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "category": "marketing, ofertas, copy, SEO, psicologia",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-22T16:57:46Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "e82d4e02e8fb101790cfc9972889b74568553bbd77108da4b5791da638133e69",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/coreyhaines31--marketingskills-e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "giladenterprises/neuro-marketing-skill",
+      "url": "https://github.com/giladenterprises/neuro-marketing-skill",
+      "category": "pesquisa neuromarketing e consumidor",
+      "license_review": "MIT",
+      "pushed_at": "2026-08-18T02:37:58Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "76f173de6001cafd897ec3c8cee01427fcd985dfdaa0745967d4fda6de31c8a2",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/giladenterprises--neuro-marketing-skill-c2f7147fa2d56c56454cfc3058b7065c53c06d3a"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "MADEVAL/MindFluence",
+      "url": "https://github.com/MADEVAL/MindFluence",
+      "category": "copy e vieses como hipóteses",
+      "license_review": "MIT",
+      "pushed_at": "2026-07-12T13:37:01Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "0df27a41f6cd56d434d4df8a9e94159ec1f02dea9b30cd43722749b5c2fde1ed",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/MADEVAL--MindFluence-da1ba8997aafad708188bab19069904fa40fc477"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "budaykumar754/behavioral-economics-ux",
+      "url": "https://github.com/budaykumar754/behavioral-economics-ux",
+      "category": "economia comportamental e UX",
+      "license_review": "MIT",
+      "pushed_at": "2026-09-28T05:56:07Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "275506c170a3392f2e536e9e59bf914adb6f055f9f44f12de4244d31a39ac1b9",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/budaykumar754--behavioral-economics-ux-48da15a581c5c083e0f05eb03bd37eda90be2a69"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "jgm/pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "category": "exportação editorial",
+      "license_review": "GPL-2.0",
+      "pushed_at": "2026-10-23T18:23:10Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "4375d3060e00abfa1ec0013bfef122f1e678ad40013a7a18e4e4214d4f0c427d",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/jgm--pandoc-d8d35b59cedc4d4e2235f7887811acdf0fec702b"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "typst/typst",
+      "url": "https://github.com/typst/typst",
+      "category": "diagramação editorial",
+      "license_review": "Apache-2.0",
+      "pushed_at": "2026-10-23T13:59:01Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "ddaf0de156f6a442c7f831202cd55583614df4cc3cfb4b16e95162c7eb11e653",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/typst--typst-ddaaa2eeb1857fb1ad72b9122e0c57ba8e293e3f"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "AutomateLab-tech/publishing-skills",
+      "url": "https://github.com/AutomateLab-tech/publishing-skills",
+      "category": "blog e SEO",
+      "license_review": "MIT-0",
+      "pushed_at": "2026-06-19T07:13:23Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "81536cc82cba599590d52aa16e7a2e182e0b262361c602ea7a9e287a2417171f",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/AutomateLab-tech--publishing-skills-43fbe3d700d0c658ed71acf51b8a26188b719e11"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "design e documentos, licença por skill",
+      "license_review": "Licença por skill: design selecionado Apache-2.0; documentos source-available",
+      "pushed_at": "2026-10-09T18:45:52Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "2fb9c4cc026366ea6e21c60cb23c908a4d27c62071819cc06beffaac102d0694",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/anthropics--skills-dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "category": "design de interfaces",
+      "license_review": "Apache-2.0",
+      "pushed_at": "2026-10-23T18:49:23Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "2cd828772f12fc196c8f2f4a9b5abbfd82e05a55b7944c47e4e85a57f39d0355",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/pbakaus--impeccable-89097b912d714e1324691be46e1ff513bf597f25"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "withastro/astro",
+      "url": "https://github.com/withastro/astro",
+      "category": "páginas e blog",
+      "license_review": "MIT, incluindo avisos de terceiros",
+      "pushed_at": "2026-10-23T13:53:35Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "52efb8696eccd76499b6524c939e313c7128dd537d790e5e9cf2a7d424e5b3c2",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/withastro--astro-8ea79a282e53b83c65f69c9013f5eeb5d97aadb1"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "extração de páginas",
+      "license_review": "AGPL-3.0",
+      "pushed_at": "2026-10-23T18:05:24Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "13ac2f319b675696004dc004f4e32084d08f138151424499f7239d2b9f0d8a67",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "Hiberius/competitor-ad-intelligence",
+      "url": "https://github.com/Hiberius/competitor-ad-intelligence",
+      "category": "sinais públicos de anúncios",
+      "license_review": "MIT",
+      "pushed_at": "2026-09-08T19:25:08Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "0561dc900aa6175b7572930bb083ee73b8073e5adcf68b44862dac8d539dc131",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/Hiberius--competitor-ad-intelligence-d9b1944ae4b3e61689b10085a28867978f0385d8"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "gntrs/swipefile",
+      "url": "https://github.com/gntrs/swipefile",
+      "category": "biblioteca de referências de anúncios",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-08T13:38:05Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "a660964506a141afea3131ac9924088fc978dd089df4a9c4ea4b37b76c13f8d5",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/gntrs--swipefile-9f1767d6bb76d8e6acca813e573ccc515375c7b3"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "sergebulaev/instagram-skills",
+      "url": "https://github.com/sergebulaev/instagram-skills",
+      "category": "roteiros e texto Instagram",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-21T01:53:45Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "7b23f523729b6f1441d453b2ae8641757df6fe4a290e6317f7b0e21c0396da06",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/sergebulaev--instagram-skills-6a124481d0ebe9b6d3ac1323ed2a2abc40c7e1d7"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "gitroomhq/postiz-app",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "category": "agendamento e publicação social",
+      "license_review": "AGPL-3.0",
+      "pushed_at": "2026-10-23T17:22:12Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "03ca37863c7ea1f663ea620f46277da45708f7e8079b5c5568517a10c042a0c5",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/gitroomhq--postiz-app-c06abc3d786b8f719ced5716ccc70dd8a7251a05"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "mautic/mautic",
+      "url": "https://github.com/mautic/mautic",
+      "category": "automação de marketing",
+      "license_review": "GPL-3.0-or-later",
+      "pushed_at": "2026-10-23T15:07:01Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "83564fa47934221cb511453db9927694e52d86d0526f95d0958f40a5a73c20b0",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "orquestração de workflows",
+      "license_review": "Sustainable Use License; Enterprise separada",
+      "pushed_at": "2026-10-23T18:35:09Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "1b2642bc182969047627fc3568c785bad291fb9a2c7d655b19813608bf69ce27",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "medusajs/medusa",
+      "url": "https://github.com/medusajs/medusa",
+      "category": "comércio e backend",
+      "license_review": "MIT no núcleo; Enterprise separada",
+      "pushed_at": "2026-10-23T16:10:48Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "8d7afe78e154a93fd79ac4d9bb3c60504cf2661c9f3a65ee4067daa606df7154",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "category": "automação de navegador",
+      "license_review": "Apache-2.0",
+      "pushed_at": "2026-10-22T17:43:26Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "b33aa71a13d655e96e6b736d0c9de1e5ddea52f205916ca20b876387ff830e87",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/microsoft--playwright-mcp-ab6d67cbf8b619338f096980806fdbe29432cc4d"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "mikusnuz/meta-ads-mcp",
+      "url": "https://github.com/mikusnuz/meta-ads-mcp",
+      "category": "API de anúncios Meta",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-19T20:46:37Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "d6be4bb167d7cf9ca15f13dc1eba9a8e213ac962d387e2bc73cdb63f169d3c71",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/mikusnuz--meta-ads-mcp-ccb44893acbe860b3b4d239de9ea829b75e50d9b"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "PostHog/posthog",
+      "url": "https://github.com/PostHog/posthog",
+      "category": "analytics e experimentos",
+      "license_review": "MIT fora de ee; licença separada em ee",
+      "pushed_at": "2026-10-23T18:49:21Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "738e40fc476ba820d91c17965b54141f9c243006b077b0607d885349ae85fd51",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "growthbook/growthbook",
+      "url": "https://github.com/growthbook/growthbook",
+      "category": "experimentos e métricas",
+      "license_review": "MIT no núcleo; Enterprise separada",
+      "pushed_at": "2026-10-23T18:39:06Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "3f26a64154d0432c91513dfc3eb04787bac43d9e2c5bd8b27f75f32361ca6a3a",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "jspsych/jsPsych",
+      "url": "https://github.com/jspsych/jsPsych",
+      "category": "experimentos comportamentais",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-13T13:53:47Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "99491fb2b2bb556cdcfd2b2ce67392c0e1bf77ad0e3623de48ff75224fc744ea",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "nilearn/nilearn",
+      "url": "https://github.com/nilearn/nilearn",
+      "category": "análise de neuroimagem",
+      "license_review": "BSD-3-Clause",
+      "pushed_at": "2026-10-23T14:20:47Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "9fcdb3f1b8bb541f26ce3d4b149730dab65217f42896ebb67aac0c339d4ff9fe",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "zotero/zotero",
+      "url": "https://github.com/zotero/zotero",
+      "category": "organização de fontes",
+      "license_review": "Não determinada nesta rodada; verificar arquivos por componente",
+      "pushed_at": "2026-10-15T21:58:16Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "0b87ff6e849bd7401719617e08f0761e202fd40c472fb0cc5fa78b86ee2aa575",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "category": "SDK de orquestração",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-22T22:05:38Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "cf68cb43182d6ea4f79a32421f6723e8ee2cc0f68f97524da7f300e9fc77940b",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/openai--openai-agents-python-841dfdd938bfd4ca052475eb76d6245a356868e0"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "category": "perfis e roteiros de agentes",
+      "license_review": "MIT",
+      "pushed_at": "2026-10-19T16:48:24Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "f509e0108bade376d4101e373c97c38c6cd03cb48e205de36100ad22ead32014",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/msitarzewski--agency-agents-4e3ac3ca6604c75113f52c695dbddcc7af928b46"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "vídeos HTML",
+      "license_review": "Apache-2.0",
+      "pushed_at": "2026-10-23T18:47:47Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "f90b77b82976fe69d697c12f32b1a31ca6651d0342708248f933bf4280034b89",
+      "snapshot_local": true,
+      "source_paths": [
+        ".data/vendor/heygen-com--hyperframes-4371981b740d92f70e520cfbec34db68a1c93434"
+      ],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "category": "vídeos React",
+      "license_review": "Licença Remotion própria, com critérios de uso gratuito/comercial",
+      "pushed_at": "2026-10-23T18:38:29Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "867c11b80c8ba7a56b3fdaff4501cf8871529c9bb9cf50f2ee87cae9f4d6a505",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "zubair-trabzada/ai-marketing-claude",
+      "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "category": "suíte de skills marketing",
+      "license_review": "MIT",
+      "pushed_at": "2026-03-02T01:18:40Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "633c702ab854e0929ad358541bfe149f35909c981e733e56d1f86ef98dc60415",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "mikiarlo3/ai-copywriter",
+      "url": "https://github.com/mikiarlo3/ai-copywriter",
+      "category": "copy e voz",
+      "license_review": "MIT",
+      "pushed_at": "2026-08-01T16:30:08Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "d01ccfb9bd05b9d7776ca6530ddc3cf233c11cc0dd8964e20f7f1e6fa2ce435c",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "luckrnx09/abook",
+      "url": "https://github.com/luckrnx09/abook",
+      "category": "rascunhos de livros",
+      "license_review": "MIT",
+      "pushed_at": "2024-07-05T12:04:35Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "9ece98fe835663e80f056ee5f656e891adb688ecce37f75c69527856b98054da",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "Shaisolaris/funnel-launchpad",
+      "url": "https://github.com/Shaisolaris/funnel-launchpad",
+      "category": "demo de funil sem cobrança",
+      "license_review": "MIT",
+      "pushed_at": "2026-08-06T11:59:18Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "ba7394ff0486c959f6dbd4f92204d2dc4099a9cec93ffd7092265698ee1fabaa",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "masdev94/CartpandaFront-end",
+      "url": "https://github.com/masdev94/CartpandaFront-end",
+      "category": "desenhador visual de funil sem backend",
+      "license_review": "MIT",
+      "pushed_at": "2026-02-05T14:37:11Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "66c4ec97454a98ef111788569018eb5d09f1aff6d4658b04cad6966ce99e84d7",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "lppucci/brandy",
+      "url": "https://github.com/lppucci/brandy",
+      "category": "neurobranding, licença indefinida",
+      "license_review": "Indefinida: README diz Licença: Definir",
+      "pushed_at": "2026-05-27T14:42:27Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "ae0ae4315566ec9ec9cb501f6dfe928a47e2d914a4a770e91c0aa0de88bf7a79",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "michaelxu688/Easy-ai-ebook-writer-kdp-generator",
+      "url": "https://github.com/michaelxu688/Easy-ai-ebook-writer-kdp-generator",
+      "category": "página comercial, motor não encontrado na raiz",
+      "license_review": "Não identificada; raiz contém apenas README comercial",
+      "pushed_at": "2026-09-09T12:21:24Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "7d8b384d26c6eab3f0fad5d363979e3f02ff3d3f36a5f53cdeaabfad0b67ef6a",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    },
+    {
+      "repository": "eric-o-diniz/mns-funnel",
+      "url": "https://github.com/eric-o-diniz/mns-funnel",
+      "category": "funil de oferta específica, licença não encontrada",
+      "license_review": "Não identificada na raiz consultada",
+      "pushed_at": "2026-07-16T19:08:21Z",
+      "archived": false,
+      "readme_http": 200,
+      "readme_sha256": "88fc3a3ced37d342ccf16ab5990b30efb68db0300f5603face4a44f6d1cfdb76",
+      "snapshot_local": false,
+      "source_paths": [],
+      "review": "Metadados e documentação; testes de novas integrações não realizados nesta rodada"
+    }
+  ]
+}

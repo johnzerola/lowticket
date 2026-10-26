@@ -1,0 +1,61 @@
+[
+  {
+    "key": "population",
+    "url": "https://api.worldbank.org/v2/country/BR;US;MX;ES;PL;DE;AT;NL;PT/indicator/SP.POP.TOTL?format=json&per_page=200&date=2024",
+    "status": 200,
+    "bytes": 1863
+  },
+  {
+    "key": "ppp",
+    "url": "https://api.worldbank.org/v2/country/BR;US;MX;ES;PL;DE;AT;NL;PT/indicator/NY.GDP.PCAP.PP.CD?format=json&per_page=200&date=2024",
+    "status": 200,
+    "bytes": 2239
+  },
+  {
+    "key": "internet",
+    "url": "https://api.worldbank.org/v2/country/BR;US;MX;ES;PL;DE;AT;NL;PT/indicator/IT.NET.USER.ZS?format=json&per_page=200&date=2023:2024",
+    "status": 200,
+    "bytes": 4294
+  },
+  {
+    "key": "foreplay",
+    "url": "https://www.foreplay.co/",
+    "status": 200,
+    "bytes": 335311
+  },
+  {
+    "key": "denote",
+    "url": "https://denote.net/",
+    "status": 200,
+    "bytes": 222092
+  },
+  {
+    "key": "adslibrary",
+    "url": "https://adslibrary.ai/",
+    "status": 200,
+    "bytes": 284665
+  },
+  {
+    "key": "youtube_policy",
+    "url": "https://support.google.com/youtube/answer/1311392?hl=pt-BR",
+    "status": 200,
+    "bytes": 1655464
+  },
+  {
+    "key": "eu_vat",
+    "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-e-commerce_en",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "swipe_manifest",
+    "url": "https://raw.githubusercontent.com/gntrs/swipefile/main/extension/manifest.json",
+    "status": 200,
+    "bytes": 624
+  },
+  {
+    "key": "swipe_readme",
+    "url": "https://raw.githubusercontent.com/gntrs/swipefile/main/README.md",
+    "status": 200,
+    "bytes": 17402
+  }
+]

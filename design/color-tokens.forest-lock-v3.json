@@ -1,0 +1,14 @@
+{
+  "status": "proposed_cover_direction",
+  "palette": {
+    "forest": "#163D36",
+    "ivory": "#F5F0E7",
+    "orange": "#CF6730"
+  },
+  "pairs": [
+    {"foreground": "forest", "background": "ivory", "role": "text", "minimum": 4.5},
+    {"foreground": "orange", "background": "ivory", "role": "large_icon", "minimum": 3.0},
+    {"foreground": "forest", "background": "orange", "role": "icon_detail", "minimum": 3.0}
+  ],
+  "restrictions": ["Orange on ivory is not approved for normal-sized text.", "Opaque tokens only; not a whole-image accessibility or print certification."]
+}

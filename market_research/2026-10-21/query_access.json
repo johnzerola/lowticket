@@ -1,0 +1,38 @@
+[
+  {
+    "source": "meta_filhote",
+    "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=filhote&search_type=keyword_unordered",
+    "checked_at": "2026-10-21T18:12:22.224172+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "source": "tiktok_top_ads",
+    "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+    "checked_at": "2026-10-21T18:12:22.225137+00:00",
+    "http_status": 200,
+    "visible_text_length": 859,
+    "page_title": "Top Ads: high-performing auction ads",
+    "limitation": "Verificação de acesso apenas. Texto e HTML não constituem confirmação de anúncios, volume de busca ou reclamações sobre um produto."
+  },
+  {
+    "source": "trends_brasil",
+    "url": "https://trends.google.com/trends/explore?geo=BR&hl=pt-BR&q=filhote,rotina%20visual,organiza%C3%A7%C3%A3o%20familiar",
+    "checked_at": "2026-10-21T18:12:22.226000+00:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "source": "reclame_aqui_busca",
+    "url": "https://www.reclameaqui.com.br/busca/?q=Guia%20Shiba%20Inu",
+    "checked_at": "2026-10-21T18:12:22.445984+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "source": "google_ads",
+    "url": "https://adstransparency.google.com/?region=BR",
+    "checked_at": "2026-10-21T18:12:22.497839+00:00",
+    "http_status": 200,
+    "visible_text_length": 159,
+    "page_title": "",
+    "limitation": "Verificação de acesso apenas. Texto e HTML não constituem confirmação de anúncios, volume de busca ou reclamações sobre um produto."
+  }
+]

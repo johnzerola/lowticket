@@ -1,0 +1,8 @@
+{
+  "name": "brandos-meta-ads-mcp-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@mikusnuz/meta-ads-mcp": "1.6.1"
+  }
+}

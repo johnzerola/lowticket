@@ -1,0 +1,491 @@
+[
+  {
+    "repository": "anthropics/skills",
+    "observed_at": "2026-10-21T23:49:38.855435+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/README.md",
+        "content": "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).\n\n[![skills.sh](https://skills.sh/b/anthropics/skills)](https://skills.sh/anthropics/skills)\n\n# Skills\nSkills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks.\n\nFor more information, check out:\n- [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)\n- [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)\n- [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)\n- [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)\n\n# About This Repository\n\nThis repository contains skills that demonstrate what's possible with Claude's skills system. These skills range from creative applications (art, music, design) to technical tasks (testing web apps, MCP server generation) to enterprise workflows (communications, branding, etc.).\n\nEach skill is self-contained in its own folder with a `SKILL.md` file containing the instructions and metadata that Claude uses. Browse through these skills to get inspiration for your own skills or to understand different patterns and approaches.\n\nMany skills in this repo are open source (Apache 2.0). We've also included the document creation & editing skills that power [Claude's document capabilities](https://www.anthropic.com/news/create-files) under the hood in the [`skills/docx`](./skills/docx), [`skills/pdf`](./skills/pdf), [`skills/pptx`](./skills/pptx), and [`skills/xlsx`](./skills/xlsx) subfolders. These are source-available, not open source, but we wanted to share these with developers as a reference for more complex skills that are actively used in a production AI application.\n\n## Disclaimer\n\n**These skills are provided for demonstration and educational purposes only.** While some of these capabilities may be available in Claude, the implementations and behaviors you receive from Claude may differ from what is shown in these skills. These skills are meant to illustrate patterns and possibilities. Always test skills thoroughly in your own environment before relying on them for critical tasks.\n\n# Skill Sets\n- [./skills](./skills): Skill examples for Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills\n- [./spec](./spec): The Agent Skills specification\n- [./template](./template): Skill template\n\n# Try in Claude Code, Claude.ai, and the API\n\n## Claude Code\nYou can register this repository as a Claude Code Plugin marketplace by running the following command in Claude Code:\n```\n/plugin marketplace add anthropics/skills\n```\n\nThen, to install a specific set of skills:\n1. Select `Browse and install plugins`\n2. Select `anthropic-agent-skills`\n3. Select `document-skills` or `example-skills`\n4. Select `Install now`\n\nAlternatively, directly install either Plugin via:\n```\n/plugin install document-skills@anthropic-agent-skills\n/plugin install example-skills@anthropic-agent-skills\n```\n\nAfter installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `document-skills` plugin from the marketplace, you can ask Claude Code to do something like: \"Use the PDF skill to extract the form fields from `path/to/some-file.pdf`\"\n\n## Claude.ai\n\nThese example skills are all already available to paid plans in Claude.ai. \n\nTo use any skill from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).\n\n## Claude API\n\nYou can use Anthropic's pre-built skills, and upload custom skills, via the Claude API. See the [Skills API Quickstart](https://docs.claude.com/en/api/skills-guide#creating-a-skill) for more.\n\n# Creating a Basic Skill\n\nSkills are simple to create - just a folder with a `SKILL.md` file containing YAML frontmatter and instructions. You can use the **template-skill** in this repository as a starting point:\n\n```markdown\n---\nname: my-skill-name\ndescription: A clear description of what this skill does and when to use it\n---\n\n# My Skill Name\n\n[Add your instructions here that Claude will follow when this skill is active]\n\n## Examples\n- Example usage 1\n- Example usage 2\n\n## Guidelines\n- Guideline 1\n- Guideline 2\n```\n\nThe frontmatter requires only two fields:\n- `name` - A unique identifier for your skill (lowercase, hyphens for spaces)\n- `description` - A complete description of what the skill does and when to use it\n\nThe markdown content below contains the instructions, examples, and guidelines that Claude will follow. For more details, see [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills).\n\n# Partner Skills\n\nSkills are a great way to teach Claude how to get better at using specific pieces of software. As we see awesome example skills from partners, we may highlight some of them here:\n\n- **Notion** - [Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE.md",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/pyproject.toml",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+  },
+  {
+    "repository": "greensock/GSAP",
+    "observed_at": "2026-10-21T23:49:38.855891+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/README.md",
+        "content": "# GSAP (GreenSock Animation Platform)\n\n[![GSAP - Animate anything](https://gsap.com/GSAP-share-image.png)](https://gsap.com)\n\nGSAP is a **framework-agnostic** JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in **every** major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths, generic objects... anything JavaScript can touch! GSAP's <a href=\"https://gsap.com/docs/v3/Plugins/ScrollTrigger/\">ScrollTrigger</a> plugin delivers jaw-dropping scroll-based animations with minimal code. <a href=\"https://gsap.com/docs/v3/GSAP/gsap.matchMedia()\">gsap.matchMedia()</a> makes building responsive, accessibility-friendly animations a breeze.\n\nNo other library delivers such advanced sequencing, reliability, and tight control while solving real-world problems on over 12 million sites. GSAP works around countless browser inconsistencies; your animations ***just work***. At its core, GSAP is a high-speed property manipulator, updating values over time with extreme accuracy. It's up to 20x faster than jQuery!\n\nGSAP is completely flexible; sprinkle it wherever you want. **Zero dependencies.**\n\nThere are many optional <a href=\"https://gsap.com/docs/v3/Plugins\">plugins</a> and <a href=\"https://gsap.com/docs/v3/Eases\">easing</a> functions for achieving advanced effects easily like <a href=\"https://gsap.com/docs/v3/Plugins/ScrollTrigger/\">scrolling</a>, <a href=\"https://gsap.com/docs/v3/Plugins/MorphSVGPlugin\">morphing</a>, [text splitting](https://gsap.com/docs/v3/Plugins/SplitText), animating along a <a href=\"https://gsap.com/docs/v3/Plugins/MotionPathPlugin\">motion path</a> or <a href=\"https://gsap.com/docs/v3/Plugins/Flip/\">FLIP</a> animations. There's even a handy <a href=\"https://gsap.com/docs/v3/Plugins/Observer/\">Observer</a> for normalizing event detection across browsers/devices. \n\n\n### Get Started\n\n[![Get Started with GSAP](https://gsap.com/_img/github/get-started.jpg)](https://gsap.com/get-started)\n\n\n## Docs &amp; Installation\n\nView the <a href=\"https://gsap.com/docs\">full documentation here</a>, including an <a href=\"https://gsap.com/install\">installation guide</a>.\n\n### CDN\n\n```html\n<script src=\"https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js\"></script>\n```\n\nSee <a href=\"https://www.jsdelivr.com/gsap\">JSDelivr's dedicated GSAP page</a> for quick CDN links to the core files/plugins. There are more <a href=\"https://gsap.com/install\">installation instructions</a> at gsap.com.\n\n**Every major ad network excludes GSAP from file size calculations** and most have it on their own CDNs, so contact them for the appropriate URL(s). \n\n### NPM\nSee the <a href=\"https://gsap.com/install\">guide to using GSAP via NPM here</a>.\n\n```javascript\nnpm install gsap\n```\n\nGSAP's core can animate almost anything including CSS and attributes, plus it includes all of the <a href=\"https://gsap.com/docs/v3/GSAP/UtilityMethods\">utility methods</a> like <a href=\"https://gsap.com/docs/v3/GSAP/UtilityMethods/interpolate()\">interpolate()</a>, <a href=\"https://gsap.com/docs/v3/GSAP/UtilityMethods/mapRange()\">mapRange()</a>, most of the <a href=\"https://gsap.com/docs/v3/Eases\">eases</a>, and it can do snapping and modifiers. \n\n```javascript\n// typical import\nimport gsap from \"gsap\";\n\n// get other plugins:\nimport ScrollTrigger from \"gsap/ScrollTrigger\";\nimport Flip from \"gsap/Flip\";\nimport Draggable from \"gsap/Draggable\";\n\n// or all tools are exported from the \"all\" file (excluding members-only plugins):\nimport { gsap, ScrollTrigger, Draggable, MotionPathPlugin } from \"gsap/all\";\n\n// don't forget to register plugins\ngsap.registerPlugin(ScrollTrigger, Draggable, Flip, MotionPathPlugin); \n```\n\nThe NPM files are ES modules, but there's also a /dist/ directory with <a href=\"https://www.davidbcalhoun.com/2014/what-is-amd-commonjs-and-umd/\">UMD</a> files for extra compatibility.\n\n## GSAP is FREE! \n\nThanks to [Webflow](https://webflow.com), GSAP is now **100% FREE** including ALL of the bonus plugins like [SplitText](https://gsap.com/docs/v3/Plugins/SplitText), [MorphSVG](https://gsap.com/docs/v3/Plugins/MorphSVGPlugin), and all the others that were exclusively available to Club GSAP members. That's right - the entire GSAP toolset is FREE, even for commercial use! 🤯  Read more [here](https://webflow.com/blog/gsap-becomes-free)\n\n### ScrollTrigger &amp; ScrollSmoother\n\nIf you're looking for scroll-driven animations, GSAP's <a href=\"https://gsap.com/docs/v3/Plugins/ScrollTrigger/\">ScrollTrigger</a> plugin is the standard. There's a companion <a href=\"https://gsap.com/docs/v3/Plugins/ScrollSmoother/\">ScrollSmoother</a> as well.\n\n[![ScrollTrigger](https://gsap.com/_img/github/scrolltrigger.jpg)](https://gsap.com/docs/v3/Plugins/ScrollTrigger)\n\n### Using React? \n\nThere's a <a href=\"https://www.npmjs.com/package/@gsap/react\">@gsap/react</a> package that exposes a `useGSAP()` hook which is a drop-in replacement for `useEffect()`/`useLayoutEffect()`, automating cleanup tasks. Please read the <a href=\"https://gsap.com/react\">React guide</a> for details.\n\n### Resources\n\n* <a href=\"https://gsap.com/\">gsap.com</a>\n* <a href=\"https://gsap.com/get-started/\">Getting started guide</a>\n* <a href=\"https://gsap.com/docs/\">Docs</a>\n* <a href=\"https://gsap.com/demos\">Demos &amp; starter templates</a>\n* <a href=\"https://gsap.com/community/\">Community forums</a>\n* <a href=\"https://gsap.com/docs/v3/Eases\">Ease Visualizer</a>\n* <a href=\"https://gsap.com/showcase\">Showcase</a>\n* <a href=\"https://www.youtube.com/@GreenSockLearning\">YouTube Channel</a>\n* <a href=\"https://gsap.com/cheatsheet\">Cheat sheet</a>\n* <a href=\"https://webflow.com\">Webflow</a>\n\n### Need help?\nAsk in the friendly <a href=\"https://gsap.com/community/\">GSAP forums</a>. Or share your knowledge and help someone else - it's a great way to sharpen your skills! Report any bugs there too (or <a href=\"https://github.com/greensock/GSAP/issues\">file an issue here</a> if you prefer).\n\n### License\nGreenSock's standard \"no charge\" license can be viewed at <a href=\"https://gsap.com/standard-license\">https://gsap.com/standard-license</a>.\n\nCopyright (c) 2008-2026, GreenSock. All rights reserved."
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/package.json",
+        "content": "{\n    \"name\": \"gsap\",\n    \"version\": \"3.15.0\",\n    \"description\": \"GSAP is a robust JavaScript toolset that turns developers into animation superheroes. Build high-performance animations that work in **every** major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths, generic objects...anything JavaScript can touch! The ScrollTrigger plugin lets you create jaw-dropping scroll-based animations with minimal code. No other library delivers such advanced sequencing, reliability, and tight control while solving real-world problems on millions of sites. GSAP works around countless browser inconsistencies; your animations **just work**. At its core, GSAP is a high-speed property manipulator, updating values over time with extreme accuracy. It's up to 20x faster than jQuery!\",\n    \"homepage\": \"https://gsap.com\",\n\t\"module\": \"esm/index.js\",\n\t\"main\": \"dist/gsap.js\",\n    \"types\": \"types/index.d.ts\",\n\t\"exports\": {\n\t\t\".\": {\n\t\t\t\"import\": \"./esm/index.js\",\n\t\t\t\"require\": \"./dist/gsap.js\",\n\t\t\t\"types\": \"./types/index.d.ts\",\n\t\t\t\"default\": \"./esm/index.js\"\n\t\t},\n\t\t\"./dist/*.js\": \"./dist/*.js\",\n\t\t\"./dist/*\": \"./dist/*.js\",\n\t\t\"./*.js\": {\n\t\t\t\"import\": \"./esm/*.js\",\n\t\t\t\"require\": \"./dist/*.js\",\n\t\t\t\"types\": \"./types/*.d.ts\",\n\t\t\t\"default\": \"./esm/*.js\"\n\t\t},\n\t\t\"./*\": {\n\t\t\t\"import\": \"./esm/*.js\",\n\t\t\t\"require\": \"./dist/*.js\",\n\t\t\t\"types\": \"./types/*.d.ts\",\n\t\t\t\"default\": \"./esm/*.js\"\n\t\t},\n\t\t\"./types/*\": \"./types/*\",\n\t\t\"./package.json\": \"./package.json\"\n\t},\n    \"filename\": \"gsap.min.js\",\n\t\"sideEffects\": false,\n    \"keywords\": [\n\t\t\"GSAP\",\n\t\t\"GreenSock\",\n\t\t\"animation\",\n\t\t\"MotionPathPlugin\",\n\t\t\"motion\",\n\t\t\"motionPath\",\n\t\t\"ScrollTrigger\",\n\t\t\"ScrollSmoother\",\n\t\t\"Observer\",\n\t\t\"easing\",\n\t\t\"JavaScript\",\n\t\t\"PixiPlugin\",\n\t\t\"CustomEase\",\n\t\t\"Flip\",\n\t\t\"SVG\",\n\t\t\"3D\",\n\t\t\"2D\",\n\t\t\"transform\",\n\t\t\"morph\",\n\t\t\"morphing\",\n\t\t\"tweening\",\n\t\t\"Webflow\"\n   ],\n   \"maintainers\": [\n       {\n           \"name\": \"Jack Doyle\",\n\t\t   \"email\": \"jack@greensock.com\",\n           \"web\": \"https://gsap.com\"\n       } \n   ],\n  \"license\": \"Standard 'no charge' license: https://gsap.com/standard-license.\",\n   \"bugs\": {\n       \"url\": \"https://gsap.com/community/\"\n   },\n   \"repository\": {\n      \"type\": \"git\",\n      \"url\": \"https://github.com/greensock/GSAP\" \n   } \n\n}"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/greensock/GSAP/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "13e2b790546426a1a2e0e9b409f3f8dc6d6611f2"
+  },
+  {
+    "repository": "mrdoob/three.js",
+    "observed_at": "2026-10-21T23:49:38.856237+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/6b608fca539c49cfa8348a48e250e7ae01c03aea/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "6b608fca539c49cfa8348a48e250e7ae01c03aea"
+  },
+  {
+    "repository": "firecrawl/firecrawl",
+    "observed_at": "2026-10-21T23:49:38.856916+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/README.md",
+        "content": "<h3 align=\"center\">\n  <a name=\"readme-top\"></a>\n  <img\n    src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\"\n    height=\"200\"\n  >\n</h3>\n\n<div align=\"center\">\n  <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\">\n  </a>\n  <a href=\"https://pepy.tech/project/firecrawl-py\">\n    <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\">\n  </a>\n  <a href=\"https://GitHub.com/firecrawl/firecrawl/graphs/contributors\">\n    <img src=\"https://img.shields.io/github/contributors/firecrawl/firecrawl.svg\" alt=\"GitHub Contributors\">\n  </a>\n  <a href=\"https://firecrawl.dev\">\n    <img src=\"https://img.shields.io/badge/Visit-firecrawl.dev-orange\" alt=\"Visit firecrawl.dev\">\n  </a>\n</div>\n\n<div>\n  <p align=\"center\">\n    <a href=\"https://twitter.com/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\" />\n    </a>\n    <a href=\"https://www.linkedin.com/company/104100957\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white\" alt=\"Follow on LinkedIn\" />\n    </a>\n    <a href=\"https://discord.gg/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Join our Discord\" />\n    </a>\n  </p>\n</div>\n\n---\n\n# **🔥 Firecrawl**\n\n**The API to search, scrape, and interact with the web at scale. Firecrawl is the context API for AI agents. 🔥** Open source and available as a [hosted service](https://firecrawl.dev/?ref=github).\n\n_Pst. Hey, you, join our stargazers :)_\n\n<a href=\"https://github.com/firecrawl/firecrawl\">\n  <img src=\"https://img.shields.io/github/stars/firecrawl/firecrawl.svg?style=social&label=Star&maxAge=2592000\" alt=\"GitHub stars\">\n</a>\n\n---\n\n## Why Firecrawl?\n\n- **Industry-leading reliability**: Covers 96% of the web, including JS-heavy pages — no proxy headaches, just clean data ([see benchmarks](https://www.firecrawl.dev/blog/the-worlds-best-web-data-api-v25))\n- **Blazingly fast**: P95 latency of 3.4s across millions of pages, built for real-time agents and dynamic apps\n- **LLM-ready output**: Clean markdown, structured JSON, screenshots, and more — spend fewer tokens, build better AI apps\n- **We handle the hard stuff**: Rotating proxies, orchestration, rate limits, JS-blocked content, and more — zero configuration\n- **Agent ready**: Connect Firecrawl to any AI agent or MCP client with a single command\n- **Document parsing**: Turn PDFs, DOCX, and other documents into clean Markdown or structured JSON\n- **Actions**: Click, scroll, write, wait, and press before extracting content\n- **Open source**: Developed transparently and collaboratively — [join our community](https://discord.gg/firecrawl)\n\n---\n\n## Feature Overview\n\n**Core Endpoints**\n\n| Feature | Description |\n|---------|-------------|\n| [**Search**](#search) | Search the web and get full page content from results |\n| [**Scrape**](#scrape) | Convert any URL to markdown, HTML, screenshots, or structured JSON |\n| [**Interact**](#interact) | Scrape a page, then interact with it using AI prompts or code |\n\n**More**\n\n| Feature | Description |\n|---------|-------------|\n| [**Parse**](https://docs.firecrawl.dev/features/parse) | Turn PDFs, DOCX, and other documents into clean Markdown or structured JSON |\n| [**Agent**](#agent) | Automated data gathering, just describe what you need |\n| [**Crawl**](#crawl) | Scrape all URLs of a website with a single request |\n| [**Map**](#map) | Discover all URLs on a website instantly |\n| [**Batch Scrape**](#batch-scrape) | Scrape thousands of URLs asynchronously |\n| [**Monitor**](https://docs.firecrawl.dev/features/monitoring) | Get notified when content on a website changes |\n\n---\n\n## Quick Start\n\nSign up at [firecrawl.dev](https://firecrawl.dev) to get your API key. Try the [playground](https://firecrawl.dev/playground) to test it out.\n\n### Search\n\nSearch the web and get full content from results.\n\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nsearch_result = app.search(\"firecrawl\", limit=5)\n```\n\n<details>\n<summary><b>Node.js / cURL / CLI</b></summary>\n\n**Node.js**\n```javascript\nimport { Firecrawl } from 'firecrawl';\n\nconst app = new Firecrawl({apiKey: \"fc-YOUR_API_KEY\"});\n\napp.search(\"firecrawl\", { limit: 5 })\n```\n\n**cURL**\n```bash\ncurl -X POST 'https://api.firecrawl.dev/v2/search' \\\n-H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n-H 'Content-Type: application/json' \\\n-d '{\n  \"query\": \"firecrawl\",\n  \"limit\": 5\n}'\n```\n\n**CLI**\n```bash\nfirecrawl search \"firecrawl\" --limit 5\n```\n</details>\n\nOutput:\n```json\n[\n  {\n    \"url\": \"https://firecrawl.dev\",\n    \"title\": \"Firecrawl\",\n    \"markdown\": \"Turn websites into...\"\n  },\n  {\n    \"url\": \"https://docs.firecrawl.dev\",\n    \"title\": \"Firecrawl Docs\",\n    \"markdown\": \"# Getting Started...\"\n  }\n]\n```\n\n### Scrape\n\nGet LLM-ready context from any website — markdown, JSON, screenshots, and more.\n\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nresult = app.scrape('firecrawl.dev')\n```\n\n<details>\n<summary><b>Node.js / cURL / CLI</b></summary>\n\n**Node.js**\n```javascript\nimport { Firecrawl } from 'firecrawl';\n\nconst app = new Firecrawl({ apiKey: \"fc-YOUR_API_KEY\" });\n\napp.scrape('firecrawl.dev')\n```\n\n**cURL**\n```bash\ncurl -X POST 'https://api.firecrawl.dev/v2/scrape' \\\n-H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n-H 'Content-Type: application/json' \\\n-d '{\n  \"url\": \"firecrawl.dev\"\n}'\n```\n\n**CLI**\n```bash\nfirecrawl scrape https://firecrawl.dev\nfirecrawl https://firecrawl.dev --only-main-content\n```\n</details>\n\nOutput:\n```\n# Firecrawl\n\nFirecrawl helps AI agents search, scrape, and interact with the web.\n\n## Features\n- Search: Find information across the web\n- Scrape: Clean data from any page\n- Interact: Click, navigate, and operate pages\n- Agent: Autonomous data gathering\n```\n\n### Interact\n\nScrape a page, then interact with it using AI prompts or code.\n\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nresult = app.scrape(\"https://amazon.com\")\nscrape_id = result.metadata.scrape_id\n\napp.interact(scrape_id, prompt=\"Search for 'mechanical keyboard'\")\napp.interact(scrape_id, prompt=\"Click the first result\")\n```\n\n<details>\n<summary><b>Node.js / cURL / CLI</b></summary>\n\n**Node.js**\n```javascript\nimport { Firecrawl } from 'firecrawl';\n\nconst app = new Firecrawl({apiKey: \"fc-YOUR_API_KEY\"});\n\nconst result = await app.scrape(\"https://amazon.com\");\n\nawait app.interact(result.metadata.scrapeId, {\n  prompt: \"Search for 'mechanical keyboard'\"\n});\nawait app.interact(result.metadata.scrapeId, {\n  prompt: \"Click the first result\"\n});\n```\n\n**cURL**\n```bash\n# 1. Scrape the page\ncurl -X POST 'https://api.firecrawl.dev/v2/scrape' \\\n-H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n-H 'Content-Type: application/json' \\\n-d '{\"url\": \"https://amazon.com\"}'\n\n# 2. Interact with the page (use scrapeId from step 1)\ncurl -X POST 'https://api.firecrawl.dev/v2/scrape/SCRAPE_ID/interact' \\\n-H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n-H 'Content-Type: application/json' \\\n-d '{\"prompt\": \"Search for mechanical keyboard\"}'\n```\n\n**CLI**\n```bash\nfirecrawl scrape https://amazon.com\nfirecrawl interact exec --prompt \"Search for 'mechanical keyboard'\"\nfirecrawl interact exec --prompt \"Click the first result\"\n```\n</details>\n\nOutput:\n```json\n{\n  \"success\": true,\n  \"output\": \"Keyboard available at $100\",\n  \"liveViewUrl\": \"https://liveview.firecrawl.dev/...\"\n}\n```\n\n---\n\n## Power Your Agent\n\nConnect Firecrawl to any AI agent or MCP client in minutes.\n\n### Skill\n\nGive your agent easy access to real-time web data with one command.\n\n```bash\nnpx -y firecrawl-cli@latest init --all --browser\n```\n\nRestart your agent after installing. Works with [Claude Code](https://claude.ai/code), [Antigravity](https://antigravity.google), [OpenCode](https://opencode.ai), and more.\n\n### MCP\n\nConnect any MCP-compatible client to the web in seconds.\n\n```json\n{\n  \"mcpServers\": {\n    \"firecrawl-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"firecrawl-mcp\"],\n      \"env\": {\n        \"FIRECRAWL_API_KEY\": \"fc-YOUR_API_KEY\"\n      }\n    }\n  }\n}\n```\n\n### Agent Onboarding\n\nAre you an AI agent? Fetch this skill to sign up your user, get an API key, and start building with Firecrawl.\n\n```bash\ncurl -s https://firecrawl.dev/agent-onboarding/SKILL.md\n```\n\nSee the [Skill + CLI documentation](https://docs.firecrawl.dev/sdks/cli) for all available commands. For MCP, see [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server).\n\n---\n\n## More Endpoints\n\n### Agent\n\n**The easiest way to get data from the web.** Describe what you need, and our AI agent searches, navigates, and retrieves it. No URLs required.\n\nAgent is the evolution of our `/extract` endpoint: faster, more reliable, and doesn't require you to know the URLs upfront.\n```bash\ncurl -X POST 'https://api.firecrawl.dev/v2/agent' \\\n  -H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\n    \"prompt\": \"Find the pricing plans for Notion\"\n  }'\n```\n\nResponse:\n```json\n{\n  \"success\": true,\n  \"data\": {\n    \"result\": \"Notion offers the following pricing plans:\\n\\n1. Free - $0/month...\\n2. Plus - $10/seat/month...\\n3. Business - $18/seat/month...\",\n    \"sources\": [\"https://www.notion.so/pricing\"]\n  }\n}\n```\n\n#### Agent with Structured Output\n\nUse a schema to get structured data:\n```python\nfrom firecrawl import Firecrawl\nfrom pydantic import BaseModel, Field\nfrom typing import List, Optional\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nclass Founder(BaseModel):\n    name: str = Field(description=\"Full name of the founder\")\n    role: Optional[str] = Field(None, description=\"Role or position\")\n\nclass FoundersSchema(BaseModel):\n    founders: List[Founder] = Field(description=\"List of founders\")\n\nresult = app.agent(\n    prompt=\"Find the founders of Firecrawl\",\n    schema=FoundersSchema\n)\n\nprint(result.data)\n```\n```json\n{\n  \"founders\": [\n    {\"name\": \"Eric Ciarla\", \"role\": \"Co-founder\"},\n    {\"name\": \"Nicolas Camara\", \"role\": \"Co-founder\"},\n    {\"name\": \"Caleb Peffer\", \"role\": \"Co-founder\"}\n  ]\n}\n```\n\n#### Agent with URLs (Optional)\n\nFocus the agent on specific pages:\n```python\nresult = app.agent(\n    urls=[\"https://docs.firecrawl.dev\", \"https://firecrawl.dev/pricing\"],\n    prompt=\"Compare the features and pricing information\"\n)\n```\n\n#### Effort Selection\n\nSet how much reasoning the agent spends on the task:\n\n| Effort | Best For |\n|--------|----------|\n| `low` | Simple lookups on one site |\n| `medium` | Multi-step tasks on a few pages |\n| `high` | Deep research, complex navigation, critical data |\n\n```python\nresult = app.agent(\n    prompt=\"Compare enterprise features across Firecrawl, Apify, and ScrapingBee\",\n    effort=\"high\"\n)\n```\n\nEvery effort level runs the `spark-2` model. Effort changes the reasoning\nbudget, not the model.\n\n#### Model\n\nEvery agent run executes on `spark-2`, the default, so you don't need to set\n`model`. The retired `spark-1-pro` and `spark-1-mini` names are still accepted\nfor backwards compatibility, but they are deprecated and run `spark-2`.\n\nLearn more about Spark models in our [Agent documentation](https://docs.firecrawl.dev/features/agent).\n\n### Crawl\n\nCrawl an entire website and get content from all pages.\n```bash\ncurl -X POST 'https://api.firecrawl.dev/v2/crawl' \\\n  -H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\n    \"url\": \"https://docs.firecrawl.dev\",\n    \"limit\": 100,\n    \"scrapeOptions\": {\n      \"formats\": [\"markdown\"]\n    }\n  }'\n```\n\nReturns a job ID:\n```json\n{\n  \"success\": true,\n  \"id\": \"123-456-789\",\n  \"url\": \"https://api.firecrawl.dev/v2/crawl/123-456-789\"\n}\n```\n\n#### Check Crawl Status\n```bash\ncurl -X GET 'https://api.firecrawl.dev/v2/crawl/123-456-789' \\\n  -H 'Authorization: Bearer fc-YOUR_API_KEY'\n```\n```json\n{\n  \"status\": \"completed\",\n  \"total\": 50,\n  \"completed\": 50,\n  \"creditsUsed\": 50,\n  \"data\": [\n    {\n      \"markdown\": \"# Page Title\\n\\nContent...\",\n      \"metadata\": {\"title\": \"Page Title\", \"sourceURL\": \"https://...\"}\n    }\n  ]\n}\n```\n\n**Note:** The [SDKs](#sdks) handle polling automatically for a better developer experience.\n\n### Map\n\nDiscover all URLs on a website instantly.\n```bash\ncurl -X POST 'https://api.firecrawl.dev/v2/map' \\\n  -H 'Authorization: Bearer fc-YOUR_API_KEY' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"url\": \"https://firecrawl.dev\"}'\n```\n\nResponse:\n```json\n{\n  \"success\": true,\n  \"links\": [\n    {\"url\": \"https://firecrawl.dev\", \"title\": \"Firecrawl\", \"description\": \"The context API for AI agents\"},\n    {\"url\": \"https://firecrawl.dev/pricing\", \"title\": \"Pricing\", \"description\": \"Firecrawl pricing plans\"},\n    {\"url\": \"https://firecrawl.dev/blog\", \"title\": \"Blog\", \"description\": \"Firecrawl blog\"}\n  ]\n}\n```\n\n#### Map with Search\n\nFind specific URLs within a site:\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nresult = app.map(\"https://firecrawl.dev\", search=\"pricing\")\n# Returns URLs ordered by relevance to \"pricing\"\n```\n\n### Batch Scrape\n\nScrape multiple URLs at once:\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\njob = app.batch_scrape([\n    \"https://firecrawl.dev\",\n    \"https://docs.firecrawl.dev\",\n    \"https://firecrawl.dev/pricing\"\n], formats=[\"markdown\"])\n\nfor doc in job.data:\n    print(doc.metadata.source_url)\n```\n\n---\n\n## SDKs\n\nOur SDKs provide a convenient way to use all Firecrawl features and automatically handle polling for async operations.\n\n### Python\n\nInstall the SDK:\n```bash\npip install firecrawl\n```\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\n# Scrape a single URL\ndoc = app.scrape(\"https://firecrawl.dev\", formats=[\"markdown\"])\nprint(doc.markdown)\n\n# Use the Agent for autonomous data gathering\nresult = app.agent(prompt=\"Find the founders of Stripe\")\nprint(result.data)\n\n# Crawl a website (automatically waits for completion)\ndocs = app.crawl(\"https://docs.firecrawl.dev\", limit=50)\nfor doc in docs.data:\n    print(doc.metadata.source_url, doc.markdown[:100])\n\n# Search the web\nresults = app.search(\"best AI data tools 2024\", limit=10)\nprint(results)\n```\n\n### Node.js\n\nInstall the SDK:\n```bash\nnpm install firecrawl\n```\n```javascript\nimport { Firecrawl } from 'firecrawl';\n\nconst app = new Firecrawl({ apiKey: 'fc-YOUR_API_KEY' });\n\n// Scrape a single URL\nconst doc = await app.scrape('https://firecrawl.dev', { formats: ['markdown'] });\nconsole.log(doc.markdown);\n\n// Use the Agent for autonomous data gathering\nconst result = await app.agent({ prompt: 'Find the founders of Stripe' });\nconsole.log(result.data);\n\n// Crawl a website (automatically waits for completion)\nconst docs = await app.crawl('https://docs.firecrawl.dev', { limit: 50 });\ndocs.data.forEach(doc => {\n    console.log(doc.metadata.sourceURL, doc.markdown.substring(0, 100));\n});\n\n// Search the web\nconst results = await app.search('best AI data tools 2024', { limit: 10 });\nresults.data.web.forEach(result => {\n    console.log(`${result.title}: ${result.url}`);\n});\n```\n\n### Go\n\nInstall the SDK:\n```bash\ngo get github.com/firecrawl/firecrawl/apps/go-sdk\n```\n```go\npackage main\n\nimport (\n\t\"context\"\n\t\"fmt\"\n\t\"log\"\n\n\tfirecrawl \"github.com/firecrawl/firecrawl/apps/go-sdk\"\n\t\"github.com/firecrawl/firecrawl/apps/go-sdk/option\"\n)\n\nfunc main() {\n\t// Create a client (reads FIRECRAWL_API_KEY from environment)\n\tclient, err := firecrawl.NewClient(option.WithAPIKey(\"fc-YOUR_API_KEY\"))\n\tif err != nil {\n\t\tlog.Fatal(err)\n\t}\n\n\tctx := context.Background()\n\n\t// Scrape a single URL\n\tdoc, err := client.Scrape(ctx, \"https://firecrawl.dev\", &firecrawl.ScrapeOptions{\n\t\tFormats: []string{\"markdown\"},\n\t})\n\tif err != nil {\n\t\tlog.Fatal(err)\n\t}\n\tfmt.Println(doc.Markdown)\n\n\t// Use the Agent for autonomous data gathering\n\tagent, err := client.Agent(ctx, &firecrawl.AgentOptions{\n\t\tPrompt: \"Find the founders of Stripe\",\n\t})\n\tif err != nil {\n\t\tlog.Fatal(err)\n\t}\n\tfmt.Println(agent.Data)\n\n\t// Crawl a website (automatically waits for completion)\n\tjob, err := client.Crawl(ctx, \"https://docs.firecrawl.dev\", &firecrawl.CrawlOptions{\n\t\tLimit: firecrawl.Int(50),\n\t})\n\tif err != nil {\n\t\tlog.Fatal(err)\n\t}\n\tfmt.Printf(\"Crawled %d pages\\n\", len(job.Data))\n\n\t// Search the web\n\tresults, err := client.Search(ctx, \"best AI data tools 2024\", &firecrawl.SearchOptions{\n\t\tLimit: firecrawl.Int(10),\n\t})\n\tif err != nil {\n\t\tlog.Fatal(err)\n\t}\n\tfmt.Println(results)\n}\n```\n\n### Java\n\nAdd the dependency ([Gradle/Maven](https://docs.firecrawl.dev/sdks/java#installation)):\n```groovy\nrepositories {\n    mavenCentral()\n    maven { url 'https://jitpack.io' }\n}\n\ndependencies {\n    implementation 'com.github.firecrawl:firecrawl-java-sdk:2.0'\n}\n```\n```java\nimport dev.firecrawl.client.FirecrawlClient;\nimport dev.firecrawl.model.*;\n\nFirecrawlClient client = new FirecrawlClient(\n    System.getenv(\"FIRECRAWL_API_KEY\"), null, null\n);\n\n// Scrape a single URL\nScrapeParams scrapeParams = new ScrapeParams();\nscrapeParams.setFormats(new String[]{\"markdown\"});\nFirecrawlDocument doc = client.scrapeURL(\"https://firecrawl.dev\", scrapeParams);\nSystem.out.println(doc.getMarkdown());\n\n// Use the Agent for autonomous data gathering\nAgentParams agentParams = new AgentParams(\"Find the founders of Stripe\");\nAgentResponse start = client.createAgent(agentParams);\nAgentStatusResponse result = client.getAgentStatus(start.getId());\nSystem.out.println(result.getData());\n\n// Crawl a website (polls until completion)\nCrawlParams crawlParams = new CrawlParams();\ncrawlParams.setLimit(50);\nCrawlStatusResponse job = client.crawlURL(\"https://docs.firecrawl.dev\", crawlParams, null, 10);\nfor (FirecrawlDocument page : job.getData()) {\n    System.out.println(page.getMetadata().get(\"sourceURL\"));\n}\n\n// Search the web\nSearchParams searchParams = new SearchParams(\"best AI data tools 2024\");\nsearchParams.setLimit(10);\nSearchResponse results = client.search(searchParams);\nfor (SearchResult r : results.getResults()) {\n    System.out.println(r.getTitle() + \": \" + r.getUrl());\n}\n```\n\n### Elixir\n\nAdd the dependency:\n```elixir\ndef deps do\n  [\n    {:firecrawl, \"~> 1.0\"}\n  ]\nend\n```\n```elixir\n# Scrape a URL\n{:ok, response} = Firecrawl.scrape_and_extract_from_url(\n  url: \"https://firecrawl.dev\",\n  formats: [\"markdown\"]\n)\n\n# Crawl a website\n{:ok, response} = Firecrawl.crawl_urls(\n  url: \"https://docs.firecrawl.dev\",\n  limit: 50\n)\n\n# Search the web\n{:ok, response} = Firecrawl.search_and_scrape(\n  query: \"best AI data tools 2024\",\n  limit: 10\n)\n\n# Map URLs\n{:ok, response} = Firecrawl.map_urls(url: \"https://example.com\")\n```\n\n### Rust\n\nAdd the dependency:\n```toml\n[dependencies]\nfirecrawl = \"2\"\ntokio = { version = \"1\", features = [\"macros\", \"rt-multi-thread\"] }\n```\n```rust\nuse firecrawl::{Client, ScrapeOptions, Format, CrawlOptions};\n\n#[tokio::main]\nasync fn main() -> Result<(), Box<dyn std::error::Error>> {\n    let client = Client::new(\"fc-YOUR_API_KEY\")?;\n\n    // Scrape a URL\n    let document = client.scrape(\"https://firecrawl.dev\", None).await?;\n    println!(\"{:?}\", document.markdown);\n\n    // Crawl a website\n    let options = CrawlOptions {\n        limit: Some(50),\n        ..Default::default()\n    };\n    let result = client.crawl(\"https://docs.firecrawl.dev\", options).await?;\n    println!(\"Crawled {} pages\", result.data.len());\n\n    // Search the web\n    let response = client.search(\"best web scraping tools 2024\", None).await?;\n    println!(\"{:?}\", response.data);\n\n    Ok(())\n}\n```\n\n### Ruby\n\nInstall the SDK:\n```bash\ngem install firecrawl-sdk\n```\n```ruby\nrequire \"firecrawl\"\n\nclient = Firecrawl::Client.new(api_key: \"fc-YOUR_API_KEY\")\n\n# Scrape a single URL\ndoc = client.scrape(\"https://firecrawl.dev\",\n  Firecrawl::Models::ScrapeOptions.new(formats: [\"markdown\"]))\nputs doc.markdown\n\n# Use the Agent for autonomous data gathering\nresult = client.agent(\n  Firecrawl::Models::AgentOptions.new(prompt: \"Find the founders of Stripe\"))\nputs result.data\n\n# Crawl a website (automatically waits for completion)\njob = client.crawl(\"https://docs.firecrawl.dev\",\n  Firecrawl::Models::CrawlOptions.new(limit: 50))\njob.data.each { |d| puts d.metadata.source_url }\n\n# Search the web\nresults = client.search(\"best AI data tools 2024\",\n  Firecrawl::Models::SearchOptions.new(limit: 10))\nputs results\n```\n\n### .NET\n\nInstall the SDK:\n```bash\ndotnet add package firecrawl-sdk\n```\n```csharp\nusing Firecrawl;\nusing Firecrawl.Models;\n\nvar client = new FirecrawlClient(\"fc-YOUR_API_KEY\");\n\n// Scrape a single URL\nvar doc = await client.ScrapeAsync(\"https://firecrawl.dev\",\n    new ScrapeOptions { Formats = new List<object> { \"markdown\" } });\nConsole.WriteLine(doc.Markdown);\n\n// Crawl a website (automatically waits for completion)\nvar job = await client.CrawlAsync(\"https://docs.firecrawl.dev\",\n    new CrawlOptions { Limit = 50 });\nConsole.WriteLine($\"Crawled {job.Data.Count} pages\");\n\n// Search the web\nvar results = await client.SearchAsync(\"best AI data tools 2024\",\n    new SearchOptions { Limit = 10 });\nConsole.WriteLine(results);\n```\n\n### PHP\n\nInstall the SDK:\n```bash\ncomposer require firecrawl/firecrawl-sdk\n```\n```php\n<?php\n\nuse Firecrawl\\Client\\FirecrawlClient;\nuse Firecrawl\\Models\\ScrapeOptions;\nuse Firecrawl\\Models\\CrawlOptions;\nuse Firecrawl\\Models\\SearchOptions;\n\n$client = FirecrawlClient::create(apiKey: 'fc-YOUR_API_KEY');\n\n// Scrape a single URL\n$doc = $client->scrape('https://firecrawl.dev', ScrapeOptions::with(\n    formats: ['markdown'],\n));\necho $doc->getMarkdown();\n\n// Crawl a website (automatically waits for completion)\n$job = $client->crawl('https://docs.firecrawl.dev', CrawlOptions::with(limit: 50));\nforeach ($job->getData() as $page) {\n    echo $page->getMetadata()['sourceURL'] . \"\\n\";\n}\n\n// Search the web\n$results = $client->search('best AI data tools 2024', SearchOptions::with(limit: 10));\nprint_r($results);\n```\n\n---\n\n## Integrations\n\n**Agents & AI Tools**\n- [Firecrawl Skills Catalog](https://github.com/firecrawl/skills) — install with `npx skills add firecrawl/skills`\n- [Firecrawl CLI](https://docs.firecrawl.dev/sdks/cli)\n- [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)\n\nThe build skills (integrating Firecrawl into product code) are authored in this repo under [`skills/`](./skills) and mirrored into the catalog by CI. Contributing skills? CLI skills (including the research/developer index skills) → PR [`firecrawl/cli`](https://github.com/firecrawl/cli). Build/SDK skills → PR this repo (`skills/`). Workflow skills → PR [`firecrawl/firecrawl-workflows`](https://github.com/firecrawl/firecrawl-workflows). The catalog ([`firecrawl/skills`](https://github.com/firecrawl/skills)) is read-only — never PR it directly.\n\n**Platforms**\n- [Lovable](https://docs.lovable.dev/integrations/firecrawl)\n- [Zapier](https://zapier.com/apps/firecrawl/integrations)\n- [n8n](https://n8n.io/integrations/firecrawl/)\n\n[View all integrations →](https://www.firecrawl.dev/integrations)\n\n**Missing your favorite tool?** [Open an issue](https://github.com/firecrawl/firecrawl/issues) and let us know!\n\n---\n\n## Resources\n\n- [Documentation](https://docs.firecrawl.dev)\n- [API Reference](https://docs.firecrawl.dev/api-reference/introduction)\n- [Playground](https://firecrawl.dev/playground)\n- [Changelog](https://firecrawl.dev/changelog)\n\n---\n\n## Open Source vs Cloud\n\nFirecrawl is open source under the AGPL-3.0 license. The cloud version at [firecrawl.dev](https://firecrawl.dev) includes additional features:\n\n![Open Source vs Cloud](https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png)\n\nTo run locally, see the [Contributing Guide](https://github.com/firecrawl/firecrawl/blob/main/CONTRIBUTING.md). To self-host, see [Self-Hosting Guide](https://docs.firecrawl.dev/contributing/self-host).\n\n---\n\n## Contributing\n\nWe love contributions! Please read our [Contributing Guide](https://github.com/firecrawl/firecrawl/blob/main/CONTRIBUTING.md) before submitting a pull request.\n\n### Contributors\n\n<a href=\"https://github.com/firecrawl/firecrawl/graphs/contributors\">\n  <img alt=\"contributors\" src=\"https://contrib.rocks/image?repo=firecrawl/firecrawl\"/>\n</a>\n\n---\n\n## License\n\nThis project is primarily licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). The SDKs and some UI components are licensed under the MIT License. See the LICENSE files in specific directories for details.\n\n---\n\n**It is the sole responsibility of end users to respect websites' policies when scraping.** Users are advised to adhere to applicable privacy policies and terms of use. By default, Firecrawl respects robots.txt directives. By using Firecrawl, you agree to comply with these conditions.\n\n<p align=\"right\" style=\"font-size: 14px; color: #555; margin-top: 20px;\">\n  <a href=\"#readme-top\" style=\"text-decoration: none; color: #007bff; font-weight: bold;\">\n    ↑ Back to Top ↑\n  </a>\n</p>\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/5e74ff37b41ac650d6bccff170a9be0a6decb946/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "5e74ff37b41ac650d6bccff170a9be0a6decb946"
+  },
+  {
+    "repository": "upstash/context7",
+    "observed_at": "2026-10-21T23:49:38.859187+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/README.md",
+        "content": "![Cover](https://github.com/upstash/context7/blob/master/public/cover.png?raw=true)\n\n[![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=context7&config=eyJ1cmwiOiJodHRwczovL21jcC5jb250ZXh0Ny5jb20vbWNwIn0%3D)\n\n# Context7 - Up-to-date Docs for AI Agents\n\n[![Website](https://img.shields.io/badge/Website-context7.com-blue)](https://context7.com) [![NPM Version](https://img.shields.io/npm/v/%40upstash%2Fcontext7-mcp?color=red)](https://www.npmjs.com/package/@upstash/context7-mcp) [![MIT licensed](https://img.shields.io/npm/l/%40upstash%2Fcontext7-mcp)](./LICENSE)\n\n[![繁體中文](https://img.shields.io/badge/docs-繁體中文-yellow)](./i18n/README.zh-TW.md) [![简体中文](https://img.shields.io/badge/docs-简体中文-yellow)](./i18n/README.zh-CN.md) [![日本語](https://img.shields.io/badge/docs-日本語-b7003a)](./i18n/README.ja.md) [![한국어 문서](https://img.shields.io/badge/docs-한국어-green)](./i18n/README.ko.md) [![Documentación en Español](https://img.shields.io/badge/docs-Español-orange)](./i18n/README.es.md) [![Documentation en Français](https://img.shields.io/badge/docs-Français-blue)](./i18n/README.fr.md) [![Documentação em Português (Brasil)](<https://img.shields.io/badge/docs-Português%20(Brasil)-purple>)](./i18n/README.pt-BR.md) [![Documentazione in italiano](https://img.shields.io/badge/docs-Italian-red)](./i18n/README.it.md) [![Dokumentasi Bahasa Indonesia](https://img.shields.io/badge/docs-Bahasa%20Indonesia-pink)](./i18n/README.id-ID.md) [![Dokumentation auf Deutsch](https://img.shields.io/badge/docs-Deutsch-darkgreen)](./i18n/README.de.md) [![Документация на русском языке](https://img.shields.io/badge/docs-Русский-darkblue)](./i18n/README.ru.md) [![Українська документація](https://img.shields.io/badge/docs-Українська-lightblue)](./i18n/README.uk.md) [![Türkçe Doküman](https://img.shields.io/badge/docs-Türkçe-blue)](./i18n/README.tr.md) [![Arabic Documentation](https://img.shields.io/badge/docs-Arabic-white)](./i18n/README.ar.md) [![Tiếng Việt](https://img.shields.io/badge/docs-Tiếng%20Việt-red)](./i18n/README.vi.md)\n\n## ❌ Without Context7\n\nLLMs rely on outdated or generic information about the libraries you use. You get:\n\n- ❌ Code examples are outdated and based on year-old training data\n- ❌ Hallucinated APIs that don't even exist\n- ❌ Generic answers for old package versions\n\n## ✅ With Context7\n\nContext7 pulls up-to-date, version-specific documentation and code examples straight from the source — and gives them to your coding agent.\n\n```txt\nCreate a Next.js proxy that checks for a valid JWT in cookies\nand redirects unauthenticated users to `/login`. use context7\n```\n\n```txt\nConfigure a Cloudflare Worker script to cache\nJSON API responses for five minutes. use context7\n```\n\n```txt\nShow me the Supabase auth API for email/password sign-up.\n```\n\nContext7 fetches up-to-date code examples and documentation right into your coding agent's context. No tab-switching, no hallucinated APIs that don't exist, no outdated code generation.\n\nWorks in two modes:\n\n- **CLI + Skills** — installs a skill that guides your agent to fetch docs using `ctx7` CLI commands (no MCP required)\n- **MCP** — registers a Context7 MCP server so your agent can call documentation tools natively\n\n## Installation\n\n> [!NOTE]\n> **API Key Recommended**: Get a free API key at [context7.com/dashboard](https://context7.com/dashboard) for higher rate limits.\n\nSet up Context7 for your coding agents with a single command. The `ctx7` CLI requires Node.js 22.13 or newer.\n\n```bash\nnpx ctx7 setup\n```\n\nAuthenticates via OAuth, generates an API key, and installs the appropriate skill. You can choose between CLI + Skills or MCP mode. Use `--cursor`, `--claude`, or `--opencode` to target a specific agent.\n\nTo remove the generated setup later, run `npx ctx7 remove`. If you globally installed the CLI with `npm install -g ctx7`, remove that package separately with `npm uninstall -g ctx7`.\n\nTo configure manually, use the Context7 server URL `https://mcp.context7.com/mcp` with your MCP client and pass your API key via the `Authorization: Bearer YOUR_API_KEY` header. See the link below for client-specific setup instructions.\n\n**[Manual Installation / Other Clients →](https://context7.com/docs/resources/all-clients)**\n\n## Important Tips\n\n### Use Library Id\n\nIf you already know exactly which library you want to use, add its Context7 ID to your prompt. That way, Context7 can skip the library-matching step and directly retrieve docs.\n\n```txt\nImplement basic authentication with Supabase. use library /supabase/supabase for API and docs.\n```\n\nThe slash syntax tells Context7 exactly which library to load docs for.\n\n### Specify a Version\n\nTo get documentation for a specific library version, just mention the version in your prompt:\n\n```txt\nHow do I set up a Next.js 16 proxy? use context7\n```\n\nContext7 will automatically match the appropriate version.\n\n### Add a Rule\n\nIf you installed via `ctx7 setup`, a skill is configured automatically that triggers Context7 for library-related questions. To set up a rule manually instead, add one to your coding agent:\n\n- **Cursor**: `Cursor Settings > Rules`\n- **Claude Code**: `CLAUDE.md`\n- Or the equivalent in your coding agent\n\n**Example rule:**\n\n```txt\nAlways use Context7 when I need library/API documentation, code generation, setup or configuration steps without me having to explicitly ask.\n```\n\n## Available Tools\n\n### CLI Commands\n\n- `ctx7 library <name> <query>`: Searches the Context7 index by library name and returns matching libraries with their IDs.\n- `ctx7 docs <libraryId> <query>`: Retrieves documentation for a library using a Context7-compatible library ID (e.g., `/mongodb/docs`, `/vercel/next.js`).\n\n### MCP Tools\n\n- `resolve-library-id`: Resolves a general library name into a Context7-compatible library ID.\n  - `query` (required): The user's question or task (used to rank results by relevance)\n  - `libraryName` (required): The name of the library to search for\n- `query-docs`: Retrieves documentation for a library using a Context7-compatible library ID.\n  - `libraryId` (required): Exact Context7-compatible library ID (e.g., `/mongodb/docs`, `/vercel/next.js`)\n  - `query` (required): The question or task to get relevant documentation for\n  - `language` (optional): The programming language you write in, used to rank code examples in that language first\n\n## More Documentation\n\n- [CLI Reference](https://context7.com/docs/clients/cli) - Full CLI documentation\n- [MCP Clients](https://context7.com/docs/resources/all-clients) - Manual MCP installation for 30+ clients\n- [Adding Libraries](https://context7.com/docs/adding-libraries) - Submit your library to Context7\n- [Troubleshooting](https://context7.com/docs/resources/troubleshooting) - Common issues and solutions\n- [API Reference](https://context7.com/docs/api-guide) - REST API documentation\n- [Developer Guide](https://context7.com/docs/resources/developer) - Run Context7 MCP locally\n\n## Packages\n\n- [`@upstash/context7-mcp`](https://www.npmjs.com/package/@upstash/context7-mcp) - MCP server\n- [`ctx7`](https://www.npmjs.com/package/ctx7) - CLI\n- [`@upstash/context7-sdk`](https://www.npmjs.com/package/@upstash/context7-sdk) - TypeScript SDK\n- [`@upstash/context7-tools-ai-sdk`](https://www.npmjs.com/package/@upstash/context7-tools-ai-sdk) - Vercel AI SDK tools\n- [`@upstash/context7-pi`](https://www.npmjs.com/package/@upstash/context7-pi) - pi.dev extension\n\n## Disclaimer\n\n1- Context7 projects are community-contributed and while we strive to maintain high quality, we cannot guarantee the accuracy, completeness, or security of all library documentation. Projects listed in Context7 are developed and maintained by their respective owners, not by Context7. If you encounter any suspicious, inappropriate, or potentially harmful content, please use the \"Report\" button on the project page to notify us immediately. We take all reports seriously and will review flagged content promptly to maintain the integrity and safety of our platform. By using Context7, you acknowledge that you do so at your own discretion and risk.\n\n2- This repository hosts the MCP server’s source code. The supporting components — API backend, parsing engine, and crawling engine — are private and not part of this repository.\n\n## 🤝 Connect with Us\n\nStay updated and join our community:\n\n- 📢 Follow us on [X](https://x.com/context7ai) for the latest news and updates\n- 🌐 Visit our [Website](https://context7.com)\n- 💬 Join our [Discord Community](https://upstash.com/discord)\n\n## 📺 Context7 In Media\n\n- [Better Stack: \"Free Tool Makes Cursor 10x Smarter\"](https://youtu.be/52FC3qObp9E)\n- [Cole Medin: \"This is Hands Down the BEST MCP Server for AI Coding Assistants\"](https://www.youtube.com/watch?v=G7gK8H6u7Rs)\n- [Income Stream Surfers: \"Context7 + SequentialThinking MCPs: Is This AGI?\"](https://www.youtube.com/watch?v=-ggvzyLpK6o)\n- [Julian Goldie SEO: \"Context7: New MCP AI Agent Update\"](https://www.youtube.com/watch?v=CTZm6fBYisc)\n- [JeredBlu: \"Context 7 MCP: Get Documentation Instantly + VS Code Setup\"](https://www.youtube.com/watch?v=-ls0D-rtET4)\n- [Income Stream Surfers: \"Context7: The New MCP Server That Will CHANGE AI Coding\"](https://www.youtube.com/watch?v=PS-2Azb-C3M)\n- [AICodeKing: \"Context7 + Cline & RooCode: This MCP Server Makes CLINE 100X MORE EFFECTIVE!\"](https://www.youtube.com/watch?v=qZfENAPMnyo)\n- [Sean Kochel: \"5 MCP Servers For Vibe Coding Glory (Just Plug-In & Go)\"](https://www.youtube.com/watch?v=LqTQi8qexJM)\n\n## 📄 License\n\nMIT\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/package.json",
+        "content": "{\n  \"name\": \"@upstash/context7\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"description\": \"Context7 monorepo - Documentation tools and SDKs\",\n  \"workspaces\": [\n    \"packages/*\"\n  ],\n  \"scripts\": {\n    \"build\": \"pnpm -r run build\",\n    \"build:sdk\": \"pnpm --filter @upstash/context7-sdk build\",\n    \"build:mcp\": \"pnpm --filter @upstash/context7-mcp build\",\n    \"build:ai-sdk\": \"pnpm --filter @upstash/context7-tools-ai-sdk build\",\n    \"typecheck\": \"pnpm -r run typecheck\",\n    \"test\": \"pnpm -r run test\",\n    \"test:sdk\": \"pnpm --filter @upstash/context7-sdk test\",\n    \"test:tools-ai-sdk\": \"pnpm --filter @upstash/context7-tools-ai-sdk test\",\n    \"clean\": \"pnpm -r run clean && rm -rf node_modules\",\n    \"lint\": \"pnpm -r run lint\",\n    \"lint:check\": \"pnpm -r run lint:check\",\n    \"format\": \"pnpm -r run format\",\n    \"format:check\": \"pnpm -r run format:check\",\n    \"release\": \"pnpm build && changeset publish\",\n    \"release:snapshot\": \"changeset version --snapshot canary && pnpm build && changeset publish --tag canary --no-git-tag\"\n  },\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"git+https://github.com/upstash/context7.git\"\n  },\n  \"keywords\": [\n    \"modelcontextprotocol\",\n    \"mcp\",\n    \"context7\",\n    \"vibe-coding\",\n    \"developer tools\",\n    \"documentation\",\n    \"context\"\n  ],\n  \"author\": \"abdush\",\n  \"license\": \"MIT\",\n  \"bugs\": {\n    \"url\": \"https://github.com/upstash/context7/issues\"\n  },\n  \"homepage\": \"https://github.com/upstash/context7#readme\",\n  \"devDependencies\": {\n    \"@changesets/cli\": \"^3.0.3\",\n    \"@types/node\": \"catalog:\",\n    \"@typescript-eslint/eslint-plugin\": \"catalog:\",\n    \"@typescript-eslint/parser\": \"catalog:\",\n    \"eslint\": \"catalog:\",\n    \"eslint-config-prettier\": \"^10.1.1\",\n    \"eslint-plugin-prettier\": \"catalog:\",\n    \"prettier\": \"catalog:\",\n    \"typescript\": \"catalog:\",\n    \"typescript-eslint\": \"catalog:\"\n  },\n  \"dependencies\": {\n    \"@inquirer/core\": \"^12.0.3\",\n    \"@inquirer/type\": \"^4.0.7\"\n  }\n}\n"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/upstash/context7/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8"
+  },
+  {
+    "repository": "oraios/serena",
+    "observed_at": "2026-10-21T23:49:38.859667+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/LICENSE.txt",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/oraios/serena/abb0a0f01b94bc8050086f0fb860077d17730324/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "abb0a0f01b94bc8050086f0fb860077d17730324"
+  },
+  {
+    "repository": "juliangarnier/anime",
+    "observed_at": "2026-10-21T23:49:38.862836+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md",
+        "content": "# Anime.js\n\n<p align=\"center\">\n  <picture align=\"center\">\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/images/animejs-v4-logo-animation-dark.gif\">\n    <img align=\"center\" alt=\"Anime.js V4 logo animation\" src=\"./assets/images/animejs-v4-logo-animation.gif\" width=\"560\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <em>Anime.js</em> is a fast, multipurpose and lightweight JavaScript animation library with a simple, yet powerful API.<br>\n  It works with CSS properties, SVG, DOM attributes and JavaScript Objects.\n  </strong>\n</p>\n\n\n<p align=\"center\">\n  <img alt=\"NPM Downloads\" src=\"https://img.shields.io/npm/dm/animejs?style=flat-square&logo=npm\">\n  <img alt=\"jsDelivr hits (npm)\" src=\"https://img.shields.io/jsdelivr/npm/hm/animejs?style=flat-square&logo=jsdeliver\">\n  <img alt=\"GitHub Sponsors\" src=\"https://img.shields.io/github/sponsors/juliangarnier?style=flat-square&logo=github\">\n</p>\n\n## Sponsors\n\nAnime.js is 100% free and is only made possible with the help of our sponsors.\nHelp the project become sustainable by sponsoring us on <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">GitHub Sponsors</a>.\n\n### Platinum sponsors\n\n<table>\n  <tbody>\n    <tr>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-large.png?v=200126\" width=\"310\">\n          </picture>\n        </a>\n      </td>\n    </tr>\n  </tbody>\n</table>\n\n### Silver sponsors\n\n<table>\n  <tbody>\n    <tr>\n      <td>\n        <a target=\"_blank\" href=\"https://www.testmuai.com/?utm_medium=sponsor&utm_source=animejs\">\n          <picture>\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/sponsors/testmu-ai-logomark.png?v=200126\">\n            <img align=\"center\" src=\"./assets/sponsors/testmu-ai-logomark-dark.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n      <td>\n        <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">\n          <picture>\n            <img align=\"center\" src=\"./assets/sponsors/placeholder-small.png?v=200126\" width=\"141\">\n          </picture>\n        </a>\n      </td>\n    </tr>\n  </tbody>\n</table>\n\nGet featured here by becoming a <a target=\"_blank\" href=\"https://github.com/sponsors/juliangarnier\">GitHub Sponsor</a>.\n\n\n## Usage\n\nAnime.js V4 works by importing ES modules like so:\n\n\n<table>\n<tr>\n  <td>\n\n```javascript\nimport {\n  animate,\n  stagger,\n} from 'animejs';\n\nanimate('.square', {\n  x: 320,\n  rotate: { from: -180 },\n  duration: 1250,\n  delay: stagger(65, { from: 'center' }),\n  ease: 'inOutQuint',\n  loop: true,\n  alternate: true\n});\n```\n\n  </td>\n  <td>\n    <img align=\"center\" alt=\"Anime.js code example\" src=\"./assets/images/usage-example-result.gif\">\n  </td>\n</tr>\n</table>\n\n## V4 Documentation\n\nThe full documentation is available [here](https://animejs.com/documentation).\n\n## V3 Migration guide\n\nYou can find the v3 to v4 migration guide [here](https://github.com/juliangarnier/anime/wiki/Migrating-from-v3-to-v4).\n\n## NPM development scripts\n\nFirst, run `npm i` to install all the necessary packages.\nThen, execute the following scripts with `npm run <script>`.\n\n| script | action |\n| ------ | ------ |\n| `dev` | Watches for changes in `src/**/*.js`, bundles the ESM version to `lib/` and creates type declarations in `types/` |\n| `dev:test` | Runs `dev` and `test:browser` concurrently |\n| `build` | Bundles ESM / UMD / CJS / IIFE versions to `lib/` and creates type declarations in `types/` |\n| `test:browser` | Starts a local server and runs all browser-related tests |\n| `test:node` | Starts Node-related tests |\n| `open:examples` | Starts a local server to browse the examples locally |\n\n© [Julian Garnier](http://juliangarnier.com) | [MIT License](LICENSE.md)\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/Cargo.toml",
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77"
+  },
+  {
+    "repository": "ibelick/motion-primitives",
+    "observed_at": "2026-10-21T23:49:38.863320+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/README.md",
+        "content": "# Motion-Primitives\n\nBeautifully designed, easy-to-integrate motion components for engineers and designers, built with [motion](https://motion.dev/) and [Tailwind CSS](https://tailwindcss.com/).\n\n**This project is in beta. Expect new components to be released regularly and significant updates to the code.**\n\n<p align=\"center\">\n<img src=\"https://raw.githubusercontent.com/ibelick/motion-primitives/main/app/opengraph-image.jpg\" alt=\"hero\" width=\"80%\" />\n</p>\n\n## Documentation\n\nVisit [motion-primitives.com/docs](http://motion-primitives.com/docs) to view the full documentation.\n\n## Contributing\n\nPlease read the [contributing guide](/CONTRIBUTING.md).\n\n## License\n\nLicensed under the [MIT license](/LICENSE.md).\n"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/package.json",
+        "content": "{\n  \"name\": \"motion-primitives\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"deploy\": \"wrangler deploy\",\n    \"deploy:preview\": \"wrangler versions upload\",\n    \"start\": \"next start\",\n    \"lint\": \"next lint\",\n    \"build:registry\": \"tsx scripts/registry-build.ts\"\n  },\n  \"dependencies\": {\n    \"@code-hike/mdx\": \"^0.9.0\",\n    \"@mdx-js/loader\": \"^3.0.1\",\n    \"@mdx-js/react\": \"^3.0.1\",\n    \"@next/mdx\": \"^14.2.4\",\n    \"@radix-ui/react-dropdown-menu\": \"^2.1.1\",\n    \"@radix-ui/react-label\": \"^2.1.2\",\n    \"@radix-ui/react-scroll-area\": \"^1.1.0\",\n    \"@radix-ui/react-slot\": \"^1.1.2\",\n    \"@radix-ui/react-tabs\": \"^1.1.3\",\n    \"@radix-ui/react-tooltip\": \"^1.1.8\",\n    \"@types/mdx\": \"^2.0.13\",\n    \"class-variance-authority\": \"^0.7.1\",\n    \"clsx\": \"^2.1.1\",\n    \"geist\": \"^1.3.1\",\n    \"glob\": \"^11.0.1\",\n    \"lucide-react\": \"^0.400.0\",\n    \"motion\": \"^11.12.0\",\n    \"next\": \"^15.5.25\",\n    \"next-themes\": \"^0.3.0\",\n    \"react\": \"^18\",\n    \"react-dom\": \"^18\",\n    \"react-use-measure\": \"^2.1.1\",\n    \"remark-gfm\": \"^4.0.0\",\n    \"shiki\": \"^1.10.1\",\n    \"tailwind-merge\": \"^2.6.0\",\n    \"tailwindcss-animate\": \"^1.0.7\"\n  },\n  \"devDependencies\": {\n    \"@tailwindcss/postcss\": \"^4.0.0\",\n    \"@tailwindcss/typography\": \"^0.5.16\",\n    \"@types/node\": \"^20.17.9\",\n    \"@types/react\": \"^18\",\n    \"@types/react-dom\": \"^18\",\n    \"eslint\": \"^8\",\n    \"eslint-config-next\": \"^15.5.25\",\n    \"eslint-config-prettier\": \"^10.1.8\",\n    \"postcss\": \"^8\",\n    \"prettier\": \"^3.3.3\",\n    \"prettier-plugin-tailwindcss\": \"^0.0.0-insiders.6d3fa07\",\n    \"tailwindcss\": \"^4.0.0\",\n    \"tsx\": \"^4.19.2\",\n    \"typescript\": \"^5\",\n    \"wrangler\": \"4.132.0\"\n  }\n}\n"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda"
+  },
+  {
+    "repository": "uiverse-io/galaxy",
+    "observed_at": "2026-10-21T23:49:40.184973+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/COPYING",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/uiverse-io/galaxy/adbd2adde0a299a3956ea288fb444ec01891ca41/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41"
+  },
+  {
+    "repository": "realvjy/3dicons",
+    "observed_at": "2026-10-21T23:49:40.366277+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/realvjy/3dicons.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "Panniantong/Agent-Reach",
+    "observed_at": "2026-10-21T23:49:40.444568+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/LICENSE.txt",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/94f06c1969dfc1834001269d79d3ad0972d9dee6/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "94f06c1969dfc1834001269d79d3ad0972d9dee6"
+  },
+  {
+    "repository": "jo-inc/camofox-browser",
+    "observed_at": "2026-10-21T23:49:40.448983+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/jo-inc/camofox-browser.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "coreyhaines31/marketingskills",
+    "observed_at": "2026-10-21T23:49:40.528761+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/coreyhaines31/marketingskills.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "pipeboard-co/meta-ads-mcp",
+    "observed_at": "2026-10-21T23:49:40.531019+00:00",
+    "executed": false,
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/README.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/LICENSE",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/LICENSE.md",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "LICENSE.txt": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/LICENSE.txt",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "COPYING": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/COPYING",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "package.json": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/package.json",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "pyproject.toml": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/pyproject.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "Cargo.toml": {
+        "url": "https://raw.githubusercontent.com/pipeboard-co/meta-ads-mcp/63d0e5e29f2cf823f7f5317a77e66151eceb7415/Cargo.toml",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    },
+    "commit": "63d0e5e29f2cf823f7f5317a77e66151eceb7415"
+  },
+  {
+    "repository": "codegobrrrr9/metads-handbrake",
+    "observed_at": "2026-10-21T23:49:40.567827+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/codegobrrrr9/metads-handbrake.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "thenavidm/facebook-ad-library-mcp-cli",
+    "observed_at": "2026-10-21T23:49:40.619368+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/thenavidm/facebook-ad-library-mcp-cli.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "vercel-labs/agent-skills",
+    "observed_at": "2026-10-21T23:49:40.677822+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/vercel-labs/agent-skills.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "google-labs-code/stitch-skills",
+    "observed_at": "2026-10-21T23:49:40.710054+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/google-labs-code/stitch-skills.git', 'HEAD']' returned non-zero exit status 128."
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "source": "checkout_shiba",
+    "url": "https://pay.hotmart.com/Q99597652Y",
+    "checked_at": "2026-10-21T18:36:20.134841+00:00",
+    "tls_verification": true,
+    "authenticated": false,
+    "http_status": 200,
+    "title": "Shiba Inu: O Guia pra Receber e Adaptar Seu Filhote nas primeiras semanas",
+    "visible_text_length": 1904,
+    "failed_hosts": [
+      "analytics.google.com",
+      "o49094.ingest.sentry.io",
+      "sso.hotmart.com",
+      "www.googletagmanager.com"
+    ]
+  },
+  {
+    "source": "meta_filhote",
+    "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=filhote&search_type=keyword_unordered",
+    "checked_at": "2026-10-21T18:36:24.342060+00:00",
+    "tls_verification": true,
+    "authenticated": false,
+    "http_status": 403,
+    "title": "Biblioteca de Anúncios",
+    "visible_text_length": 472,
+    "failed_hosts": [
+      "www.facebook.com"
+    ]
+  },
+  {
+    "source": "tiktok_top_ads",
+    "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+    "checked_at": "2026-10-21T18:36:27.750215+00:00",
+    "tls_verification": true,
+    "authenticated": false,
+    "error": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en"
+  },
+  {
+    "source": "trends_brasil",
+    "url": "https://trends.google.com/trends/explore?geo=BR&hl=pt-BR&q=filhote,rotina%20visual,organiza%C3%A7%C3%A3o%20familiar",
+    "checked_at": "2026-10-21T18:36:29.044948+00:00",
+    "tls_verification": true,
+    "authenticated": false,
+    "http_status": 429,
+    "title": "Error 429 (Too Many Requests)!!1",
+    "visible_text_length": 131,
+    "failed_hosts": []
+  },
+  {
+    "source": "reclame_aqui",
+    "url": "https://www.reclameaqui.com.br/busca/?q=Guia%20Shiba%20Inu",
+    "checked_at": "2026-10-21T18:36:32.549081+00:00",
+    "tls_verification": true,
+    "authenticated": false,
+    "http_status": 200,
+    "title": "Guia Shiba Inu — Busca | Reclame AQUI",
+    "visible_text_length": 3759,
+    "failed_hosts": [
+      "analytics.google.com",
+      "assets.reclameaqui.com.br",
+      "pagead2.googlesyndication.com",
+      "www.google-analytics.com",
+      "www.reclameaqui.com.br"
+    ]
+  }
+]

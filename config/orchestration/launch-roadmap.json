@@ -1,0 +1,139 @@
+{
+  "scope": "planning_only",
+  "first_product": "rotina21",
+  "first_market": "BR",
+  "checkout_provider": null,
+  "initial_commercial_model": "one_time_purchase_proposal",
+  "access_duration": null,
+  "roadmap": "docs/LAUNCH_ROADMAP.md",
+  "steps": [
+    {
+      "id": "R21-01",
+      "title": "Concluir manuscrito de 21 dias e alinhar os exercícios digitais",
+      "depends_on": [],
+      "outputs": [
+        "products/rotina21/"
+      ],
+      "status": "v1_manuscript_created",
+      "evidence": "products/rotina21/MANUSCRITO.md"
+    },
+    {
+      "id": "R21-02",
+      "title": "Aplicar capa final e revisar PDF/EPUB completo",
+      "depends_on": [
+        "R21-01"
+      ],
+      "outputs": [
+        ".data/artifacts/rotina21-completo/"
+      ],
+      "status": "v1_exports_created_technical_checks_passed",
+      "evidence": ".data/artifacts/collection-v1/rotina21/file-verification.json"
+    },
+    {
+      "id": "R21-03",
+      "title": "Implementar área de compradores em backend gerenciado",
+      "depends_on": [
+        "R21-01"
+      ],
+      "outputs": [
+        "sites/",
+        "config/supabase/"
+      ],
+      "external_dependencies": [
+        "Hosting account and plan",
+        "Supabase project",
+        "Transactional email"
+      ],
+      "status": "planned_not_executed",
+      "progress": "Local companion created; managed production backend remains outstanding."
+    },
+    {
+      "id": "R21-04",
+      "title": "Realizar piloto de compreensão e uso e corrigir problemas",
+      "depends_on": [
+        "R21-02",
+        "R21-03"
+      ],
+      "outputs": [
+        "market_research/usability/"
+      ],
+      "external_dependencies": [
+        "Real target users"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "R21-05",
+      "title": "Concluir oferta, página de vendas e entrega pelo checkout escolhido",
+      "depends_on": [
+        "R21-04"
+      ],
+      "outputs": [
+        "sites/storefront/"
+      ],
+      "external_dependencies": [
+        "Cakto OR Kiwify product/account",
+        "Actual price and access/support terms",
+        "Provider-specific authenticated webhook"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "R21-06",
+      "title": "Lançar Rotina Blindada e acompanhar a operação",
+      "depends_on": [
+        "R21-05"
+      ],
+      "outputs": [
+        "launch report"
+      ],
+      "external_dependencies": [
+        "Domain/deployment",
+        "End-to-end payment/access verification"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "EXP-01",
+      "title": "Produzir Rainha da Casa com planner doméstico",
+      "depends_on": [
+        "R21-06"
+      ],
+      "outputs": [
+        "products/rainha-da-casa/"
+      ],
+      "status": "v1_content_and_local_planner_created",
+      "evidence": ".data/artifacts/collection-v1/rainha-da-casa/release.json"
+    },
+    {
+      "id": "SEO-01",
+      "title": "Publicar guia principal e quatro artigos úteis do Rotina",
+      "depends_on": [
+        "R21-06"
+      ],
+      "outputs": [
+        "content/blog/"
+      ],
+      "external_dependencies": [
+        "Search Console property"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "id": "IG-01",
+      "title": "Conectar conta profissional e automatizar fila de carrosséis",
+      "depends_on": [
+        "R21-06"
+      ],
+      "outputs": [
+        "content queue and publishing logs"
+      ],
+      "external_dependencies": [
+        "Professional Instagram account",
+        "Official publishing integration and permissions",
+        "Editorial calendar"
+      ],
+      "status": "planned_not_executed"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "edition": "2.0",
+  "products": [
+    {
+      "slug": "rotina21",
+      "title": "Rotina Blindada",
+      "chapters": 26,
+      "words": 3231,
+      "pdf_pages": 30,
+      "validation": "Conteúdo editorial desenvolvido. Requer piloto com leitores; não há alegação de eficácia ou hábito garantido.",
+      "asset_sha256": {
+        "cover.png": "2399d779409377b8ae6736197eeca1f6602a912f93eb685044c4fc2621aeb1f6",
+        "ebook.pdf": "705ff0bf0d00c05055f2c404f02c8fce2c8c5485fe3f5f09001c7d6ea49e6683",
+        "ebook.epub": "d204e473aaf4467d9f9cf5b5eb5dfbac9d35760bf1d69b250dd49e9d2429c705",
+        "ebook.docx": "7fb2f79e2931f7a9e1992f6b3e48843b7839babd82e7bdcf505e7cc1bdff242e",
+        "caderno-preenchivel.pdf": "91b54810c92f1073573097c5f70bbe2a20cb2a55590320abd1d482d1e440a833",
+        "index.html": "dad83523f7673f6b9b476f4e639a85ab7a6434679bd56d357c156185df0b264c"
+      }
+    },
+    {
+      "slug": "rainha-da-casa",
+      "title": "Rainha da Casa",
+      "chapters": 16,
+      "words": 2427,
+      "pdf_pages": 22,
+      "validation": "Guia editorial completo. A adequação a diferentes casas e famílias precisa de teste de uso; produtos e superfícies seguem seus fabricantes.",
+      "asset_sha256": {
+        "cover.png": "683eaddfcec873d362b8f00b64640050732c6b8c2db59b2d16c53f004cc3487d",
+        "ebook.pdf": "07e673bbc27961bf7bffcc373001cc37428b7e1aa36877710ed019693a74c6b6",
+        "ebook.epub": "d0753eb5402d9f0bc354c0ff4469ff523ec4f9ba75a0869aca58d51f81604bfb",
+        "ebook.docx": "c784f5dba51e54ffc3f34ab61c6c7d0e225625ab6fc8e0267e356c316467c22d",
+        "caderno-preenchivel.pdf": "7081af5f80704deccfcd27f6c4a62229e9700dd31f079be5420d2288cc4ef7de",
+        "index.html": "d1a7e66e69ef5d6609ae7ce1b9f270fca04f462e05c65db96da92c0a19d57fd3"
+      }
+    },
+    {
+      "slug": "21-dias-com-deus",
+      "title": "21 Dias para se Reconectar com Deus",
+      "chapters": 26,
+      "words": 2802,
+      "pdf_pages": 30,
+      "validation": "Reflexões originais de abordagem cristã geral, sem reprodução de tradução bíblica. Revisão de adequação religiosa e leitura com o público ainda não realizadas.",
+      "asset_sha256": {
+        "cover.png": "67ca35072663d99646da6865aa3edb7d78544ef1cebcb015d5d2fc0250b79a7d",
+        "ebook.pdf": "bf1f74fd7e101576f717bcd9080f6a1a21ae55c7118ef338f2a559c0244a2871",
+        "ebook.epub": "5d6c8e18710a56cda5809b04cf53d4bcff4ca8676ef4e06b27055140f54464ac",
+        "ebook.docx": "c0751571fc939b9f50c0935765f05239f1a058f49ceb11ba31128a8daee61948",
+        "caderno-preenchivel.pdf": "7e8779cf7f410eafc69c04d97226ff4dff017d6ce65c87814c019439bbea68dc",
+        "index.html": "274c13809e4c3a6a6d3a99085c2c6ebb5f3f17fa0593bb7096ff4c008d14742a"
+      }
+    },
+    {
+      "slug": "croche-do-zero",
+      "title": "Crochê do Zero",
+      "chapters": 15,
+      "words": 2471,
+      "pdf_pages": 20,
+      "validation": "Guia e contagens escritos/revisados editorialmente; o cesto não foi executado nesta produção. Revisão por crocheteira e teste com iniciante pendentes. Ilustração da capa não é fotografia da peça executada.",
+      "asset_sha256": {
+        "cover.png": "593b7783303a808077b23f138ca48305b7c3a8b71bdd957ee1f3683e055b1d5a",
+        "ebook.pdf": "78b87d38e455f2a77bf0dec683da6545387b30ee630c5b29e4d94b304dc951c0",
+        "ebook.epub": "1a30c9eec7c895884756e9a02c4d42fe91dd2bedfc788f08a65ac4079ae9871c",
+        "ebook.docx": "fa158a0e7012f44098a0c8718fc1a8f508044142ea74535c295df8ea1ea6cc7c",
+        "caderno-preenchivel.pdf": "3ac7310060263b6f07394ba59549bf68dfb3c50c3bd9a8ca698abe55919dc5ca",
+        "index.html": "c26d38520889aeee69bccd03fa93719a5c0e664cabb210bbd12257863788b9d0"
+      }
+    },
+    {
+      "slug": "receitas-faceis",
+      "title": "Receitas Fáceis",
+      "chapters": 28,
+      "words": 4837,
+      "pdf_pages": 34,
+      "validation": "20 formulações culinárias completas com tempos e rendimentos estimados, não testadas em cozinha nesta produção. Teste de preparo e revisão culinária pendentes; não vender como receitas testadas.",
+      "asset_sha256": {
+        "cover.png": "8eab78998663e60322a32793f6a316dabed3192511b4675323b7b19ff82261b3",
+        "ebook.pdf": "1a515c5d58651b2f7d7e0df3d7883963effeea5551fcdcb941f658687fd261c3",
+        "ebook.epub": "7f8348c85032a61ebf5a3544d835d9ca39ec62da40462779e783cd2a7ecda772",
+        "ebook.docx": "e6135d349f916aab5429b3ca79d6031083e7276495a59308bb284b3c663d4153",
+        "caderno-preenchivel.pdf": "0897d0eda1e559bad4b62f54707407a1147f928cc67eaf6de8272f89a95a7f05",
+        "index.html": "2af63a75430afed39d79fbac4dd46c01fa1905a61a5d05a63735c130da222209"
+      }
+    },
+    {
+      "slug": "primeiros-dias",
+      "title": "Primeiros Dias",
+      "chapters": 14,
+      "words": 2625,
+      "pdf_pages": 19,
+      "validation": "Material educativo para famílias de recém-nascidos, do nascimento aos 28 dias. Não substitui consulta, alta ou plano individual. Conferência editorial de fontes realizada; revisão por pediatra e teste com famílias ainda pendentes. Prematuros e bebês com condições de saúde exigem orientações próprias.",
+      "asset_sha256": {
+        "cover.png": "740c49af5501eecb7bc1cb4d61489d43eaffcc7cda1fcae4988275c551a8201d",
+        "ebook.pdf": "bafd9062b135c9578e694d2ca336286f5352c23bf62d36c79fe5d2b4cae5ce98",
+        "ebook.epub": "01ef0cfb0293ec1131b7fe707f6da10456444c4e53ec0e797369eb3751f7fb92",
+        "ebook.docx": "3ebc786adef5393d216112a54e7cdf44ff223d7cb118f26bac20f9c940a765d4",
+        "caderno-preenchivel.pdf": "a4482721c1da85315842c1c0e27dc21551148bf2fb3de4c57ed7a9b2c1e812ce",
+        "index.html": "94db748f9cdef9e5385a5fa1d99c51823fcb5f1f05a006522ef1efe8eaff7209"
+      }
+    },
+    {
+      "slug": "cada-crianca",
+      "title": "Cada Criança, Um Caminho",
+      "chapters": 18,
+      "words": 3431,
+      "pdf_pages": 24,
+      "validation": "Guia educativo para adultos que acompanham crianças aproximadamente entre 3 e 12 anos. TDAH e autismo são condições distintas e podem coexistir. O material não faz rastreio, diagnóstico ou prescrição. Revisão especializada e teste com famílias, crianças e educadores ainda pendentes.",
+      "asset_sha256": {
+        "cover.png": "7860b461adc2a3bacc9641b0efe0caa1c0463a61a788992fe26233aeb210a4bd",
+        "ebook.pdf": "b985c3c2b44a54eea3bc7067340b06d2f60678f8c00fb8212b528197dd5f3307",
+        "ebook.epub": "cc3035def6857948c28bba03d9e9fc397f85bb40a930bfc84415bfe8b5877b5f",
+        "ebook.docx": "a13b842b95f5575d4acb18cc5fdbaa266d4fdee53b41a6d12bf7168455430519",
+        "caderno-preenchivel.pdf": "e468a58fce1793d71ced645c6a432a7e5622c9a80e7599e3230cfc26f5e6bf83",
+        "index.html": "a58bc3e62f51ba2909d30a7254f5217215eeb1e5669a121730f7c2da26f83503"
+      }
+    }
+  ],
+  "checkout_available": false
+}

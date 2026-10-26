@@ -1,0 +1,30 @@
+[
+  {
+    "key": "supabase_passwordless",
+    "url": "https://supabase.com/docs/guides/auth/auth-email-passwordless",
+    "status": 200,
+    "observed_at": "2026-10-21T23:12:22.844936+00:00",
+    "bytes": 307515
+  },
+  {
+    "key": "supabase_rls",
+    "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+    "status": 200,
+    "observed_at": "2026-10-21T23:12:22.794265+00:00",
+    "bytes": 637125
+  },
+  {
+    "key": "supabase_storage",
+    "url": "https://supabase.com/docs/guides/storage/security/access-control",
+    "status": 200,
+    "observed_at": "2026-10-21T23:12:22.800463+00:00",
+    "bytes": 213413
+  },
+  {
+    "key": "cakto_docs",
+    "url": "https://docs.cakto.com.br/",
+    "status": 200,
+    "observed_at": "2026-10-21T23:12:23.720671+00:00",
+    "bytes": 267309
+  }
+]

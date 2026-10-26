@@ -1,0 +1,11 @@
+# Example only: not loaded into global Codex settings. Python MCP SDK required.
+[mcp_servers.brandos_marketing_local]
+command = "python"
+args = ["-m", "factory.marketing_mcp"]
+cwd = "/workspace/lowticket"
+
+# Context7 official README documents this endpoint. Not initialized in this run.
+# API key is recommended by provider; do not insert secrets in this file.
+[mcp_servers.context7_documentation]
+url = "https://mcp.context7.com/mcp"
+enabled = false

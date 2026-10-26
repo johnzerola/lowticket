@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "initialized": true,
+  "tools": [
+    "get_sample_build_report",
+    "read_sample_docx_as_markdown",
+    "export_rotina21_sample"
+  ],
+  "read_calls_checked": 2,
+  "export_calls_checked": 1,
+  "export_backend": "PDF/DOCX/EPUB generated through MCP",
+  "cloud_accounts_connected": false
+}

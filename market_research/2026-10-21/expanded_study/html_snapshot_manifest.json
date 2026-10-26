@@ -1,0 +1,38 @@
+[
+  {
+    "key": "foreplay",
+    "original_sha256": "c88bb110150a31ac24b52551701eaf1970a5ae9d9a98e3f1f696ddac1b4d8519",
+    "raw_private_path": ".data/expanded-source-html/foreplay.txt",
+    "readable_path": "foreplay-readable.txt"
+  },
+  {
+    "key": "denote",
+    "original_sha256": "62dc8284b2441c2c4705e9c4c45f983483946027c731b2c845940f13a82a7797",
+    "raw_private_path": ".data/expanded-source-html/denote.txt",
+    "readable_path": "denote-readable.txt"
+  },
+  {
+    "key": "adslibrary",
+    "original_sha256": "fa1e5f6a67d0e62fbe4ea4931a3962c3d0be1d21ca76193adf59c2f448ea376b",
+    "raw_private_path": ".data/expanded-source-html/adslibrary.txt",
+    "readable_path": "adslibrary-readable.txt"
+  },
+  {
+    "key": "youtube_policy",
+    "original_sha256": "ae9268dd16e0fe04ccda67f08a2ce294bd42a9399b357b6dc2f26295754ae3e7",
+    "raw_private_path": ".data/expanded-source-html/youtube_policy.txt",
+    "readable_path": "youtube_policy-readable.txt"
+  },
+  {
+    "key": "youtube_country",
+    "original_sha256": "db81a08d3ca195aa51a4c6afe0906f5b75b7489aeca98ac450f60405623638f7",
+    "raw_private_path": ".data/expanded-source-html/youtube_country.txt",
+    "readable_path": "youtube_country-readable.txt"
+  },
+  {
+    "key": "eu_vat_official",
+    "original_sha256": "ba6c6b9e6e8a7680d94a3233a5b3d7bee528ab93a82e3eae34cafcf925ecf95e",
+    "raw_private_path": ".data/expanded-source-html/eu_vat_official.txt",
+    "readable_path": "eu_vat_official-readable.txt"
+  }
+]

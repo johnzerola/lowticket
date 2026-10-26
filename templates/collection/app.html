@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{BOOK_TITLE}}</title><link rel="stylesheet" href="../shared/app.css"></head>
+<body>
+<a class="skip" href="#reader">Ir para o conteúdo</a>
+<header class="product-header"><a href="../index.html" class="back">← Coleção BrandOS</a><div class="hero"><img src="cover.png" alt="Capa de {{BOOK_TITLE}}"><div><p class="eyebrow">EDIÇÃO {{EDITION}} · LEITURA E PRÁTICA</p><h1>{{BOOK_TITLE}}</h1><p id="subtitle"></p><div class="downloads"><a href="ebook.pdf">Baixar PDF</a><a href="ebook.epub">EPUB</a><a href="ebook.docx">Word</a><a href="caderno-preenchivel.pdf">Caderno preenchível</a></div></div></div></header>
+<main class="workspace"><aside><h2>Seu percurso</h2><p id="progressText"></p><progress id="progress" max="100" value="0"></progress><nav id="chapters" aria-label="Capítulos"></nav></aside>
+<div class="reading-column"><nav class="tabs" aria-label="Modo de uso"><button id="readTab" type="button" aria-pressed="true">Ler e registrar</button><button id="toolTab" type="button" aria-pressed="false">Meu planejamento</button></nav>
+<section id="reader" tabindex="-1"><p id="chapterMeta" class="eyebrow"></p><h2 id="chapterTitle"></h2><article id="chapterBody"></article><form id="responses"><h3>Meu registro</h3><div id="fields"></div><label class="check"><input id="done" type="checkbox">Concluí esta etapa</label><p id="saved" role="status" aria-live="polite"></p></form><div class="chapter-controls"><button id="prev" type="button">← Anterior</button><button id="next" type="button">Próxima →</button></div></section>
+<section id="tools" hidden><h2 id="toolsTitle">Meu planejamento</h2><div id="toolContent"></div></section>
+<section class="backup"><h2>Guarde seus registros</h2><p>Os registros ficam neste navegador e não são sincronizados automaticamente. Em aparelho compartilhado, evite guardar informações sensíveis. Exporte uma cópia para preservar ou transferir seus dados.</p><div class="actions"><button id="export" type="button">Exportar registros</button><label class="file-button">Importar cópia<input id="import" type="file" accept="application/json,.json"></label><button id="clear" type="button" class="quiet">Apagar meus registros</button></div><p id="backupStatus" role="status" aria-live="polite"></p></section>
+<details class="edition-note"><summary>Sobre esta edição</summary><p id="validation"></p><p>Este complemento é local. Para mudar de dispositivo, exporte uma cópia dos seus registros e importe no outro navegador. Consulte no próprio livro as referências e os limites do material.</p></details></div></main>
+<footer>BrandOS · Texto original e atividades de aprendizagem. Você escolhe seu ritmo.</footer>
+<script id="book-data" type="application/json">{{BOOK_DATA}}</script><script src="../shared/app.js" defer></script>
+</body></html>

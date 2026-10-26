@@ -1,0 +1,57 @@
+{
+  "product": "rotina21",
+  "status": "proposed_not_applied_to_all_assets",
+  "reader_task": "Escolher uma prioridade diária, acompanhar e retomar sem punição.",
+  "visual_thesis": "Caderno de prática editorial: título reconhecível, instrução curta e espaço de trabalho real.",
+  "colors_file": "design/color-tokens.forest-lock-v3.json",
+  "typography": {
+    "body": "Família local de leitura com licença de embedding preservada; manter corpo confortável.",
+    "editorial_heading": "Fraunces já licenciada no miolo; não confundir com o lettering raster do estudo de capa.",
+    "web_scale_proposed_rem": [
+      1,
+      1.25,
+      1.563,
+      1.953,
+      2.441,
+      3.052
+    ],
+    "print_body_pt": [
+      11,
+      12
+    ],
+    "body_line_height": [
+      1.45,
+      1.6
+    ],
+    "max_families": 2
+  },
+  "layout": {
+    "web": "Uma coluna principal de leitura, alinhamentos explícitos e demonstração da atividade antes de recursos secundários.",
+    "print": "Margens para impressão e escrita; atividade pode ocupar uma página inteira.",
+    "spacing_unit_css_px": 8,
+    "radius": "Discreto em controles; não converter capítulos em cards repetidos."
+  },
+  "image_rule": "Cada imagem precisa explicar tarefa, demonstrar material ou sustentar a composição da capa. Sem ativo decorativo automático.",
+  "motion_file": "design/MOTION.md",
+  "voice_file": "design/BRAND_VOICE.md",
+  "review_views": [
+    "capa em miniatura",
+    "abertura",
+    "página longa",
+    "atividade preenchível",
+    "oferta mobile"
+  ],
+  "acceptance": [
+    "título e escopo reconhecíveis",
+    "texto selecionável no PDF",
+    "campos utilizáveis",
+    "contraste medido por par",
+    "hierarquia consistente",
+    "sem alegações de eficácia não comprovadas"
+  ],
+  "cover_proposal": ".data/artifacts/covers/rotina21-forest-lock-v3.png",
+  "design_study": "docs/CONSUMER_DESIGN_STUDY.md",
+  "symbol": "Cadeado laranja dentro de um dos 21 dias: proposta de prioridade protegida, não alegação técnica de segurança.",
+  "cover_final": ".data/artifacts/covers/rotina-blindada-capa-final.png",
+  "cover_final_review": ".data/artifacts/covers/rotina-blindada-capa-final.review.json"
+}

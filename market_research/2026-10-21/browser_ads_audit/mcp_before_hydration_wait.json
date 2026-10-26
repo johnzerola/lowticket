@@ -1,0 +1,93 @@
+{
+  "package": "@playwright/mcp",
+  "version": "0.0.83",
+  "checked_at": "2026-10-21T19:23:36.744918+00:00",
+  "tls_verification": true,
+  "profile": "isolado, sem sessão pessoal",
+  "markets": [
+    {
+      "country_requested": "BR",
+      "query_language": "pt-BR",
+      "query": "planner filhote",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=planner+filhote&search_type=keyword_unordered&media_type=all",
+      "checked_at": "2026-10-21T19:23:38.737007+00:00",
+      "unparsed": "### Error\nExecution context was destroyed, most likely because of a navigation\n### Page\n- Page URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=planner+filhote&search_type=keyword_unordered&media_type=all\n- Page Title: Loading https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=planner+filhote&search_type=keyword_unordered&media_type=all",
+      "tool_error": true,
+      "ads_confirmed": [],
+      "limitation": "Uma resposta bloqueada ou sem cards não representa ausência de anúncios, demanda ou lucro. Idioma da consulta não confirma idioma dos anúncios. Nenhum ROI de concorrente foi inferido."
+    },
+    {
+      "country_requested": "US",
+      "query_language": "en-US",
+      "query": "puppy training ebook",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=puppy+training+ebook&search_type=keyword_unordered&media_type=all",
+      "checked_at": "2026-10-21T19:23:39.172491+00:00",
+      "http_status": 200,
+      "title": "Ad Library",
+      "excerpt": "Meta Ad Library\nAd Library\nAd Library Report\nAd Library API\nBranded Content\n​\nUnited States\n​\n​\n​\nAll ads\n​\nSearch by keyword or advertiser\n​\n​\nLog in\nAd Library\nAd Library Report\nAd Library API\nBranded Content\nSystem status\nSubscribe to email updates\nFAQ\nAbout ads and data use\nPrivacy\nTerms\nCookies\nSystem status\nAd Library APIAbout ads and data usePrivacyTermsCookies\nEnglish (US)",
+      "tool_error": false,
+      "ads_confirmed": [],
+      "limitation": "Uma resposta bloqueada ou sem cards não representa ausência de anúncios, demanda ou lucro. Idioma da consulta não confirma idioma dos anúncios. Nenhum ROI de concorrente foi inferido."
+    },
+    {
+      "country_requested": "MX",
+      "query_language": "es-MX",
+      "query": "guía cachorro",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=gu%C3%ADa+cachorro&search_type=keyword_unordered&media_type=all",
+      "checked_at": "2026-10-21T19:23:41.919682+00:00",
+      "http_status": 200,
+      "title": "Ad Library",
+      "excerpt": "Meta Ad Library\nAd Library\nAd Library Report\nAd Library API\nBranded Content\n​\nMexico\n​\n​\n​\nAll ads\n​\nSearch by keyword or advertiser\n​\n​\nLog in\nAd Library\nAd Library Report\nAd Library API\nBranded Content\nSystem status\nSubscribe to email updates\nFAQ\nAbout ads and data use\nPrivacy\nTerms\nCookies\nSystem status\nAd Library APIAbout ads and data usePrivacyTermsCookies\nEnglish (US)",
+      "tool_error": false,
+      "ads_confirmed": [],
+      "limitation": "Uma resposta bloqueada ou sem cards não representa ausência de anúncios, demanda ou lucro. Idioma da consulta não confirma idioma dos anúncios. Nenhum ROI de concorrente foi inferido."
+    },
+    {
+      "country_requested": "ES",
+      "query_language": "es-ES",
+      "query": "guía cachorro",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=gu%C3%ADa+cachorro&search_type=keyword_unordered&media_type=all",
+      "checked_at": "2026-10-21T19:23:47.269438+00:00",
+      "http_status": 200,
+      "title": "Ad Library",
+      "excerpt": "Meta Ad Library\nAd Library\nAd Library Report\nAd Library API\nBranded Content\n​\nSpain\n​\n​\n​\nAll ads\n​\nSearch by keyword or advertiser\n​\n​\nLog in\nAd Library\nAd Library Report\nAd Library API\nBranded Content\nSystem status\nSubscribe to email updates\nFAQ\nAbout ads and data use\nPrivacy\nTerms\nCookies\nSystem status\nAd Library APIAbout ads and data usePrivacyTermsCookies\nEnglish (US)",
+      "tool_error": false,
+      "ads_confirmed": [],
+      "limitation": "Uma resposta bloqueada ou sem cards não representa ausência de anúncios, demanda ou lucro. Idioma da consulta não confirma idioma dos anúncios. Nenhum ROI de concorrente foi inferido."
+    }
+  ],
+  "tools": [
+    "browser_close",
+    "browser_resize",
+    "browser_console_messages",
+    "browser_handle_dialog",
+    "browser_emulate_media",
+    "browser_evaluate",
+    "browser_file_upload",
+    "browser_drop",
+    "browser_find",
+    "browser_fill_form",
+    "browser_press_key",
+    "browser_type",
+    "browser_navigate",
+    "browser_navigate_back",
+    "browser_network_requests",
+    "browser_network_request",
+    "browser_run_code_unsafe",
+    "browser_take_screenshot",
+    "browser_snapshot",
+    "browser_click",
+    "browser_drag",
+    "browser_hover",
+    "browser_select_option",
+    "browser_tabs",
+    "browser_wait_for"
+  ],
+  "smoke_navigation": "### Ran Playwright code\n```js\nawait page.goto('http://127.0.0.1:44743/');\n```\n### Page\n- Page URL: http://127.0.0.1:44743/\n- Page Title: BrandOS MCP smoke\n### Snapshot\n- [Snapshot](.data/mcp/page-2026-10-21T19-23-37-604Z.yml)",
+  "smoke_type_result": "### Ran Playwright code\n```js\nawait page.locator('#q').fill('filhotes');\n```",
+  "smoke_click_result": "### Ran Playwright code\n```js\nawait page.locator('#go').click();\n```\n### Page\n- Page URL: http://127.0.0.1:44743/\n- Page Title: BrandOS MCP smoke\n### Snapshot\n- [Snapshot](.data/mcp/page-2026-10-21T19-23-38-224Z.yml)",
+  "control_smoke": {
+    "status": "Consulta preparada: filhotes"
+  },
+  "control_smoke_passed": true
+}

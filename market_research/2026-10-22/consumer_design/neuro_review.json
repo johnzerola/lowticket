@@ -1,0 +1,281 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "TITLE:\"Neuromarketing: the hope and hype\"",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 4,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "20197790",
+        "source": "MED",
+        "pmid": "20197790",
+        "pmcid": "PMC2875927",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC2875927"
+          ]
+        },
+        "doi": "10.1038/nrn2795",
+        "title": "Neuromarketing: the hope and hype of neuroimaging in business.",
+        "authorString": "Ariely D, Berns GS.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Ariely D",
+              "lastName": "Ariely",
+              "firstName": "Dan",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Dan Ariely is at the Fuqua School of Business, Center for Cognitive Neuroscience, Department of Economics, and the Department of Psychiatry and Behavioural Sciences, Duke University, Durham, North Carolina 2770, USA."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Berns GS",
+              "lastName": "Berns",
+              "firstName": "Gregory S",
+              "initials": "GS"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "supporting_data",
+            "wikipedia"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "11",
+          "journalIssueId": 1717029,
+          "dateOfPublication": "2010 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2010,
+          "journal": {
+            "medlineAbbreviation": "Nat Rev Neurosci",
+            "title": "Nature reviews. Neuroscience",
+            "essn": "1471-0048",
+            "issn": "1471-003X",
+            "isoabbreviation": "Nat Rev Neurosci",
+            "nlmid": "100962781"
+          },
+          "printPublicationDate": "2010-04-01"
+        },
+        "pubYear": "2010",
+        "pageInfo": "284-292",
+        "abstractText": "The application of neuroimaging methods to product marketing - neuromarketing - has recently gained considerable popularity. We propose that there are two main reasons for this trend. First, the possibility that neuroimaging will become cheaper and faster than other marketing methods; and second, the hope that neuroimaging will provide marketers with information that is not obtainable through conventional marketing methods. Although neuroimaging is unlikely to be cheaper than other tools in the near future, there is growing evidence that it may provide hidden information about the consumer experience. The most promising application of neuroimaging methods to marketing may come before a product is even released - when it is just an idea being developed.",
+        "affiliation": "Dan Ariely is at the Fuqua School of Business, Center for Cognitive Neuroscience, Department of Economics, and the Department of Psychiatry and Behavioural Sciences, Duke University, Durham, North Carolina 2770, USA.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "NIDA NIH HHS",
+              "acronym": "DA",
+              "grantId": "R01DA025045",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDA NIH HHS",
+              "acronym": "DA",
+              "grantId": "R01 DA016434",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDA NIH HHS",
+              "acronym": "DA",
+              "grantId": "R01 DA025045",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIDA NIH HHS",
+              "acronym": "DA",
+              "grantId": "R01DA016434",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Diagnostic Imaging",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Magnetic Resonance Imaging"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Reward"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Choice Behavior",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "N",
+                    "abbreviation": "PH",
+                    "qualifierName": "physiology"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cultural Characteristics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Politics"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Play and Playthings"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Architecture"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Marketing",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "majorTopic_YN": "Y",
+                    "abbreviation": "MT",
+                    "qualifierName": "methods"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Advertising"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Food"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cost-Benefit Analysis"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/nrn2795"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC2875927"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC2875927?pdf=render"
+            },
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/nrn2795"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "citedByCount": 175,
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "hasLabsLinks": "Y",
+        "hasData": "Y",
+        "authMan": "Y",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "Y",
+        "manuscriptId": "NIHMS190016",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2010-04-07",
+        "dateOfCreation": "2010-03-04",
+        "dateOfRevision": "2025-05-29",
+        "electronicPublicationDate": "2010-03-03",
+        "firstPublicationDate": "2010-03-03",
+        "firstIndexDate": "2010-05-30",
+        "fullTextReceivedDate": "2025-02-05",
+        "hasEvaluations": "N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "package": "@playwright/mcp",
+  "version": "0.0.83",
+  "checked_at": "2026-10-21T19:20:51.916471+00:00",
+  "tls_verification": true,
+  "profile": "isolado, sem sessão pessoal",
+  "markets": [],
+  "tools": [
+    "browser_close",
+    "browser_resize",
+    "browser_console_messages",
+    "browser_handle_dialog",
+    "browser_emulate_media",
+    "browser_evaluate",
+    "browser_file_upload",
+    "browser_drop",
+    "browser_find",
+    "browser_fill_form",
+    "browser_press_key",
+    "browser_type",
+    "browser_navigate",
+    "browser_navigate_back",
+    "browser_network_requests",
+    "browser_network_request",
+    "browser_run_code_unsafe",
+    "browser_take_screenshot",
+    "browser_snapshot",
+    "browser_click",
+    "browser_drag",
+    "browser_hover",
+    "browser_select_option",
+    "browser_tabs",
+    "browser_wait_for"
+  ],
+  "control_smoke": {
+    "unparsed": "### Error\nTool \"browser_run_code\" not found"
+  },
+  "control_smoke_passed": false
+}

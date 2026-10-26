@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-22",
+  "cover": ".data/artifacts/covers/rotina21-forest-lock-v3.png",
+  "skills_total": 38,
+  "new_skills": [
+    "neuro-marketing",
+    "brandos-behavioral-economics",
+    "brandos-cognitive-bias-review"
+  ],
+  "source_snapshots": 5,
+  "archive_hashes_verified": true,
+  "corpus_records": 591,
+  "all_papers_read": false,
+  "corpus_queries_tested": 3,
+  "nominal_palette_pairs_passed": 3,
+  "meta_mcp_protocol": "initialize + tools/list passed, 134 tools",
+  "ad_account_connected": false,
+  "advertising_api_calls": 0,
+  "scientific_study": "docs/CONSUMER_DESIGN_STUDY.md",
+  "pipeline_references_valid": true
+}

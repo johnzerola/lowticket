@@ -1,0 +1,449 @@
+[
+  {
+    "query": "MetaDS",
+    "url": "https://api.github.com/search/repositories?q=MetaDS&per_page=6&sort=stars",
+    "checked_at": "2026-10-21T19:17:13.224325+00:00",
+    "total_count": 76,
+    "items": [
+      {
+        "full_name": "metadsl/metadsl",
+        "html_url": "https://github.com/metadsl/metadsl",
+        "description": "Domain Specific Languages in Python",
+        "stargazers_count": 98,
+        "pushed_at": "2023-12-01T22:06:35Z",
+        "archived": true,
+        "license": null
+      },
+      {
+        "full_name": "fsndzomga/metadspy",
+        "html_url": "https://github.com/fsndzomga/metadspy",
+        "description": "Metadspy: The framework for specifying—not programming—language models",
+        "stargazers_count": 87,
+        "pushed_at": "2025-06-18T21:50:36Z",
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "yunify/metad",
+        "html_url": "https://github.com/yunify/metad",
+        "description": "Metad is a metadata server, support self semantic.",
+        "stargazers_count": 82,
+        "pushed_at": "2021-05-03T03:32:40Z",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      {
+        "full_name": "dreamanlan/MetaDSL",
+        "html_url": "https://github.com/dreamanlan/MetaDSL",
+        "description": "A simple language similar to XML/JSON, which can describe both data and logic.",
+        "stargazers_count": 59,
+        "pushed_at": "2026-09-03T16:13:35Z",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "meta-d/ocap",
+        "html_url": "https://github.com/meta-d/ocap",
+        "description": "🛰 Metad® Open Platform for Enterprise Data Analysis, Indicator Management and Reporting",
+        "stargazers_count": 44,
+        "pushed_at": "2025-08-24T09:43:52Z",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "pekingduck/metadsf",
+        "html_url": "https://github.com/pekingduck/metadsf",
+        "description": "A command line DSF tagging tool",
+        "stargazers_count": 16,
+        "pushed_at": "2022-09-18T15:21:45Z",
+        "archived": false,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      }
+    ]
+  },
+  {
+    "query": "meta ads mcp",
+    "url": "https://api.github.com/search/repositories?q=meta+ads+mcp&per_page=6&sort=stars",
+    "checked_at": "2026-10-21T19:17:13.225227+00:00",
+    "total_count": 383,
+    "items": [
+      {
+        "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
+        "html_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+        "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
+        "stargazers_count": 5466,
+        "pushed_at": "2026-10-12T06:10:55Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "irinabuht12-oss/marketing-skills",
+        "html_url": "https://github.com/irinabuht12-oss/marketing-skills",
+        "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+        "stargazers_count": 5198,
+        "pushed_at": "2026-10-13T03:37:43Z",
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "pipeboard-co/meta-ads-mcp",
+        "html_url": "https://github.com/pipeboard-co/meta-ads-mcp",
+        "description": "Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor — the Meta node of Pipeboard’s 5-platform family (+ Google, TikTok, Snap, Reddit). Hosted remote MCP, badged Meta Business Partner, free plan — no self-hosting required.",
+        "stargazers_count": 1323,
+        "pushed_at": "2026-10-20T13:58:42Z",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "mathiaschu/meta-ads-analyzer",
+        "html_url": "https://github.com/mathiaschu/meta-ads-analyzer",
+        "description": "Meta Ads Analyzer skill + MCP server for Claude Code. Breakdown Effect, Learning Phase, and expert-level campaign diagnosis.",
+        "stargazers_count": 450,
+        "pushed_at": "2026-02-26T20:32:12Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "amekala/ads-mcp",
+        "html_url": "https://github.com/amekala/ads-mcp",
+        "description": "MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works with ChatGPT, Claude, Gemini CLI, Cursor, Codex, and Windsurf.",
+        "stargazers_count": 104,
+        "pushed_at": "2026-10-20T20:02:30Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "mikusnuz/meta-ads-mcp",
+        "html_url": "https://github.com/mikusnuz/meta-ads-mcp",
+        "description": "MCP server for Meta Marketing API v25.0 — 135 tools for Facebook & Instagram ad campaign management",
+        "stargazers_count": 91,
+        "pushed_at": "2026-10-19T20:46:37Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  },
+  {
+    "query": "facebook ad library mcp",
+    "url": "https://api.github.com/search/repositories?q=facebook+ad+library+mcp&per_page=6&sort=stars",
+    "checked_at": "2026-10-21T19:17:13.225995+00:00",
+    "total_count": 13,
+    "items": [
+      {
+        "full_name": "proxy-intell/facebook-ads-library-mcp",
+        "html_url": "https://github.com/proxy-intell/facebook-ads-library-mcp",
+        "description": "MCP Server for Facebook ADs Library - Get instant answers from FB's ad library",
+        "stargazers_count": 317,
+        "pushed_at": "2026-10-17T01:27:34Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "RamsesAguirre777/facebook-ads-library-mcp",
+        "html_url": "https://github.com/RamsesAguirre777/facebook-ads-library-mcp",
+        "description": "Free, self-hosted MCP server that scrapes the public Facebook Ad Library (no API token) for competitive ad research — advertiser, copy, landing pages, CTAs, any country.",
+        "stargazers_count": 278,
+        "pushed_at": "2026-08-29T15:25:19Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "oliverames/meta-mcp-server",
+        "html_url": "https://github.com/oliverames/meta-mcp-server",
+        "description": "The most comprehensive MCP server for Meta's business platform. 200+ tools covering Facebook Pages, Instagram, Threads, Ads Manager, Commerce, Conversions API, Audiences, Insights, and Ad Library.",
+        "stargazers_count": 59,
+        "pushed_at": "2026-10-08T19:45:00Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "heymramit/facebook-ads-library-mcp",
+        "html_url": "https://github.com/heymramit/facebook-ads-library-mcp",
+        "description": "🔥 The most powerful Facebook Ads Library MCP server with 15+ advanced tools for competitive intelligence, market analysis, and advertising insights. Built with FastMCP and completely FREE.",
+        "stargazers_count": 2,
+        "pushed_at": "2026-07-01T09:30:18Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "thenavidm/facebook-ad-library-mcp-cli",
+        "html_url": "https://github.com/thenavidm/facebook-ad-library-mcp-cli",
+        "description": "Facebook Ad Library MCP server and CLI for Claude Code, Codex and AI agents. 9 tools that read every ad running on Facebook, Instagram, Messenger, Threads and Audience Network, for any advertiser in any country, free and with no API key.",
+        "stargazers_count": 2,
+        "pushed_at": "2026-10-05T08:06:04Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "StinCodes/FbAdLibraryMCPServer",
+        "html_url": "https://github.com/StinCodes/FbAdLibraryMCPServer",
+        "description": "Build a Model Context Protocol (MCP) server that provides access to Facebook's Ad Library through web scraping. The server should allow clients to search for advertisements with various filters and retrieve comprehensive ad data.",
+        "stargazers_count": 2,
+        "pushed_at": "2025-06-08T20:06:51Z",
+        "archived": false,
+        "license": null
+      }
+    ]
+  },
+  {
+    "query": "browser use mcp",
+    "url": "https://api.github.com/search/repositories?q=browser+use+mcp&per_page=6&sort=stars",
+    "checked_at": "2026-10-21T19:17:14.061161+00:00",
+    "total_count": 822,
+    "items": [
+      {
+        "full_name": "browser-use/browser-use",
+        "html_url": "https://github.com/browser-use/browser-use",
+        "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+        "stargazers_count": 118767,
+        "pushed_at": "2026-10-20T06:00:24Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "browser-use/browser-harness",
+        "html_url": "https://github.com/browser-use/browser-harness",
+        "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+        "stargazers_count": 18544,
+        "pushed_at": "2026-10-17T17:59:01Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "the-open-agent/openagent",
+        "html_url": "https://github.com/the-open-agent/openagent",
+        "description": "⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: https://demo.openagentai.org",
+        "stargazers_count": 5708,
+        "pushed_at": "2026-10-21T13:20:17Z",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      {
+        "full_name": "skalesapp/skales",
+        "html_url": "https://github.com/skalesapp/skales",
+        "description": "Personal AI agent for macOS, Windows, Linux, Android & iOS. Set a goal, it works alone: coding (Skales Code), desktop + browser automation, autonomous scheduled Tasks. Teams of agents and humans across paired desktops. Agent2Agent, MCP, computer use, voice, local LLMs (Ollama), Agent Skills (SKILL.md). 26 AI providers, BYOK. No Docker, no terminal.",
+        "stargazers_count": 2201,
+        "pushed_at": "2026-10-19T18:40:23Z",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "aeonfun/opendia",
+        "html_url": "https://github.com/aeonfun/opendia",
+        "description": "Connect your browser to AI models. Just use Dia on Chrome, Arc or Firefox.",
+        "stargazers_count": 1931,
+        "pushed_at": "2026-10-19T19:06:30Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "jae-jae/fetcher-mcp",
+        "html_url": "https://github.com/jae-jae/fetcher-mcp",
+        "description": "MCP server for fetch web page content using Playwright headless browser.",
+        "stargazers_count": 1088,
+        "pushed_at": "2026-01-14T07:07:21Z",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  },
+  {
+    "query": "ad intelligence viral ads",
+    "url": "https://api.github.com/search/repositories?q=ad+intelligence+viral+ads&per_page=6&sort=stars",
+    "checked_at": "2026-10-21T19:17:14.065614+00:00",
+    "total_count": 0,
+    "items": []
+  },
+  {
+    "query": "MetaDS facebook",
+    "url": "https://api.github.com/search/repositories?q=MetaDS+facebook&per_page=5&sort=stars",
+    "checked_at": "2026-10-21T19:21:11.544117+00:00",
+    "total_count": 1,
+    "items": [
+      {
+        "full_name": "codegobrrrr9/metads-handbrake",
+        "html_url": "https://github.com/codegobrrrr9/metads-handbrake",
+        "description": "Approval-gated Meta ads agent for Claude Code. Hooks that let an agent read, build and pause Facebook and Instagram ads, but stop every activation and budget change at you. Two-key approvals, policy caps, a ledger of every call, and a drift audit. Tested live against a real account: spend 0.00.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  },
+  {
+    "query": "facebook ads longevity",
+    "url": "https://api.github.com/search/repositories?q=facebook+ads+longevity&per_page=5&sort=stars",
+    "checked_at": "2026-10-21T19:21:12.222905+00:00",
+    "total_count": 2,
+    "items": [
+      {
+        "full_name": "THEFEASTCOIN/FEEDN",
+        "html_url": "https://github.com/THEFEASTCOIN/FEEDN",
+        "description": "Welcome to The F.E.A.S.T Token (Family Equity Assertion Stability Trust).  The F.E.A.S.T Token is the newest massive experiment within the DeFi sector of cryptocurrency. We aim to educate, elevate and encourage the Urban Communities across the World to join in with the F.E.A.S.T Token as we push for an economical freedom through the spontaneous community building and sharing of potential financial opportunities! Everyone is welcome to sit at the Table and Feast Heartily. All we ask is if you decide to pull your token money out early and not HODL (Hold On for Dear Life) as we grow, be respectful to the community and add back into the F.E.A.S.T immediately after you have received your gains. These are good steps to take to be fair to the other investors involved, as we encourage everyone to come get a second serving of the F.E.A.S.T. The community will count on these continued contributions in such a manner for long term financial sustainability.  Everyone can prosper and fill their bellies up, we're making it simple and plain..... WE ARE HERE FOR THE PEOPLE TO WIN. What is F.E.A.S.T  FAMILY EQUITY ASSERTION STABILITY TRUST The desire to harness capital is at an all time high within the DeFi sector of cryptocurrency. So many people have had a lot of bad experiences never receiving any real gains from their token investments, leaving them with a sour taste about cryptocurrency. We plan to help change all that and attempt to give life changing experiences for all who participate. F.E.A.ST Token is a deflationary currency and was designed to assist the new investors with their DeFi Experience. In a world full of greed, gluttony and selfishness, we aim to give people the opportunity to invest and achieve success. Unbeknownst to the new investors are the “Whales”, who find many of the new investors as Krill Food or Financial “Plankton”. We find them as essential creatures needed to help stimulate the DeFi Ecosystem. F.E.A.S.T stands for Family Equity Assertion Stability Trust. We are giving notice to the families, friends and communities across the world to harness your financial potential. Tap into the F.E.A.S.T Token with a small or large investment and see where it may lead you.  We incentivize all HODLERS of the F.E.A.S.T Token by redistributing 3% of every buy/sell transaction back to all active holders HODLing the “FEEDN” Token. There is also a 5% tax on every transaction that will automatically be contributed into the Pancakeswap Liquidity Pool. Because of the 40% supply that was burned at launch, a significant amount of the 3% tax distribution will be absorb by the burned address, resulting in exponential hyper-deflation and a forever increasing floor price for our token! The F.E.A.S.T TOKEN was created to be a community driven project, which requires the community to help market and promote the F.E.A.S.T Token over social media and by word of mouth.  WE ARE NOT A MEME TOKEN.  The liquidity will be locked for 1 year to ensure there will never be any sort of rug pull from our end. The Dev wallets etc. are locked for 3 months at which point there will still be no type of dump off of tokens from our end, we plan to expand the spectrum of our Tokens reach so we are in it for the long haul. WORD'S OF ENCOURAGEMENT FROM THE FOUNDER/LEAD DEV..... We started from the bottom as many did as well, coming from many different walks of life, we took some years to study and learn that which we know could be of some benefit to many of us.  We have reaped a lot of rewards from this realm of economics and we also have taken many losses as well. Yet, what we have released, that if we move in a one mind frame type of thinking, just one good strong time, we can establish something spectacular and very vast economically.  We wanted a clear picture painted in that vision so we decided to do everything correctly and cut no corners and try to steer people in the right path with confidence, especially for the first time on-comers.  We want the good feeling of reciprocity to be observed, meaning, you bring something to the table and you get something in return for what you bring, and the cycle repeats itself as long as you engage in it in such a way to be of a benefit to all….jump in, jump out, jump back in, then jump back out…. Nonetheless stay within the activity of the cycle continuously and that’s our aim for us to win forever and ever, over and over, no whales become a factor when we use the system with respect of having longevity in mind.  We have witnessed so many fly by night tokens that come and go so fast because of greed, gluttony and selfishness.  We intend to talk to our community and teach them the methodology of investing and holding and taking out and buying back in and watching the token appreciation etc, we are not teaching people to view this as a hustle scheme or a get rich overnight play.  It can become a lifestyle and way of living for many of us, and we want to embellish that kind of mindset and thinking upon our community as we grow and prosper.  Those were our initial intentions on wanting to create a token for the people to F.E.A.S.T upon.  By locking the Liquidity and the Team Tokens etc, it goes to show that we are not here for any Rug Pulls, we really want this to work and develop into something great. Our team will buy into the Token just as everyone else will do during the presale and afterwards at dips etc.  The locked tokens are to secure the potential future we have planned for our token to advance forward, yet we want to create a comfort zone of respect, trust and loyalty that no such shim-shams will happen on our watch.   We have witnessed setbacks ourselves from past dealing with these startup tokens and presale’s that went astray, token launch dates turning into a highway robbery of millions from the people who invested, we have become a scarred victim as well.  Nonetheless, we had to charge it to the game of the risk versus the reward scenario, we know what we were playing in, and it can and will happen to the best of them.  Yet we desire to eliminate all that kind of disturbing drama and backbiting tactics that causes a lot of these tokens to lose their value the same day they are launched within just a few hours. A template and AMA session will enlighten our community on how we are going to be different, there will always be a few who, unbeknownst to us all, many will stray away and try to do something out of the way of the design, yet the majority is what matters.  The ones who stand down firm on the tactics that we need to use will continuously help us all to win over and over again, playing alone is a snatch and grab game, playing for the Team is what matters, we are going after a bigger Meal to F.E.A.S.T upon, and we encourage everyone to come sit at the Table and Feast with us, time and time again. TOKENOMICS : F.E.A.S.T TOKEN is released on the BInance Smart Chain Network and available to trade on Pancakeswap. NAME: F.E.A.S.T TOKEN                                       TOTAL SUPPLY: 1,000,000,000,000,000 “FEEDN” SYMBOL: “FEEDN“                                             DECIMALS: 9 TOKEN TYPE: BEP-20                                  LAUNCH: TOTAL TOKEN SUPPLY: 1,000,000,000,000,000 TOKENS USED FOR THE PRESALE:  240,000,000,000,000 TOKENS USED FOR LIQUIDITY LOCK:  300,000,000,000,000 TOKENS BURNED AT LAUNCH (AFTER PRESALE & LISTING): 400,000,000,000,000 PRESALE LAUNCH:  SOFT CAP:  50 BNB HARD CAP: 100 BNB PRESALE RATE: 2,400,000,000,000 FEEDN per BNB MIN CONTRIBUTION: 0.1 BNB MAX CONTRIBUTION: 1 BNB LISTING RATE AFTER PRESALE: 1,000,000,000,000 FEEDN per BNB PANCAKESWAP LIQUIDITY:  94% LOCKED LIQUIDITY: TOTAL TOKENS FOR LIQUIDITY LOCKED (1 YEAR): 540,000,000,000,000 TOKENS FOR TEAM DEVELOPMENT (3 MONTHS):    25,000,000,000,000 TOKENS USED FOR MARKETING ADS (3 MONTHS):  20,000,000,000,000 TOKENS FOR THE DEPARTMENT OF CULTURAL ADVANCEMENTS (3 MONTHS): 15,000,000,000,000 REWARDS: 5% Auto Liquidity Pool (5% tax on every transaction that will automatically be contributed into the Pancakeswap Liquidity Pool. Because of the 40% supply that was burned at launch, a significant amount of the 3% tax distribution will be absorbed by the burned address, resulting in exponential hyper-deflation and a constant increasing floor price for our token! 3% Redistribution to Holders (3% of every buy/sell transaction is taken and redistributed to all Active Holders HODLing the “FEEDN” Token) 2% will be burned on every transaction  (2% burned to help increase price stimulation) Advance Offer to Investor: (Once “FEEDN” tokens are purchased, use the tokens to become a Liquidity Provider for the F.E.A.ST Token and receive %’s of the rewards from THE Liquidity Pool of the (FEEDN/BNB) LP Tokens. Help us and come be a part of the biggest Urban Economical Token movement! @instagram :    https://www.instagram.com/thefeastcoin/ @twitter :           https://twitter.com/TheFEASTcoin @facebook :      https://www.facebook.com/groups/thefeastcoin/ @tiktok :            https://www.tiktok.com/@thefeastcoin? @telegram :       https://t.me/joinchat/zd6cI68C-K84MmUx @Youtube :        https://www.youtube.com/channel/UC0NY7AR9FRAHevRtJESZgmw @Medium :        https://thefeastcoin.medium.com/ @Github  :       https://github.com/THEFEASTCOIN?tab=projects @Reddit  :       https://www.reddit.com/user/TheFEASTcoin @Discord :      https://discord.com/.../85806760020659.../858067601794793504 Be sure to check out our rules before posting and commenting. DISCLAIMER: WE ARE NOT AFFILIATED WITH ANY TOKEN NAMES OTHER THAN THE CONTRACT TOKEN NAME CALLED - ''F.E.A.S.T\" TOKEN (Family Equity Assertion Stability Trust) with the ticker symbol “FEEDN”.",
+        "license": null
+      },
+      {
+        "full_name": "ezra-anchovy/ad-longevity-tracker",
+        "html_url": "https://github.com/ezra-anchovy/ad-longevity-tracker",
+        "description": "Track competitor ads on Facebook Ad Library and identify long-running winners",
+        "license": null
+      }
+    ]
+  },
+  {
+    "query": "viral ad library",
+    "url": "https://api.github.com/search/repositories?q=viral+ad+library&per_page=5&sort=stars",
+    "checked_at": "2026-10-21T19:21:12.943159+00:00",
+    "total_count": 4,
+    "items": [
+      {
+        "full_name": "Amitsurya2000/ad-spy-agent",
+        "html_url": "https://github.com/Amitsurya2000/ad-spy-agent",
+        "description": "Viral Ad Cloner - Facebook Ad Library research + Gemini AI ad cloning",
+        "license": null
+      },
+      {
+        "full_name": "rajanv3003/ad-spy-agent",
+        "html_url": "https://github.com/rajanv3003/ad-spy-agent",
+        "description": "Viral Ad Cloner - Facebook Ad Library research automation with Gemini AI",
+        "license": null
+      },
+      {
+        "full_name": "utopis/lc-format-visualizer",
+        "html_url": "https://github.com/utopis/lc-format-visualizer",
+        "description": "Louise Carter viral ad format library (public visualizer)",
+        "license": null
+      },
+      {
+        "full_name": "thotajaswanti-tech/Crowdwisdom-viedo-agent",
+        "html_url": "https://github.com/thotajaswanti-tech/Crowdwisdom-viedo-agent",
+        "description": "# CrowdWisdom Video Ad Agent  AI Agent that automates video ad creation for CrowdWisdomTrading.  ### What it does: - Scrapes viral trading ads from Meta Ad Library using Apify - Researches market pain points using Tavily AI - Generates 3 cinematic video ad scripts using OpenRouter  ### Tech Stack: Python, Apify, Tavily, OpenRouter (Muse)  ",
+        "license": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "repository": "anthropics/skills",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "archive_url": "https://codeload.github.com/anthropics/skills/tar.gz/dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "source_path": ".data/vendor/anthropics--skills-dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "archive_path": ".data/vendor/anthropics--skills-dbd4588f9e1033efb41dad4bef2f7947c8993d44.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "repository": "upstash/context7",
+      "commit": "98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8",
+      "archive_url": "https://codeload.github.com/upstash/context7/tar.gz/98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8",
+      "source_path": ".data/vendor/upstash--context7-98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8",
+      "archive_path": ".data/vendor/upstash--context7-98fb27dbcbc8fb04227ef4f15a14f623ffdeb9f8.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "repository": "oraios/serena",
+      "commit": "abb0a0f01b94bc8050086f0fb860077d17730324",
+      "archive_url": "https://codeload.github.com/oraios/serena/tar.gz/abb0a0f01b94bc8050086f0fb860077d17730324",
+      "source_path": ".data/vendor/oraios--serena-abb0a0f01b94bc8050086f0fb860077d17730324",
+      "archive_path": ".data/vendor/oraios--serena-abb0a0f01b94bc8050086f0fb860077d17730324.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "repository": "juliangarnier/anime",
+      "commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+      "archive_url": "https://codeload.github.com/juliangarnier/anime/tar.gz/01b81be1df6843ccfe0a71c0699a746bf740dd77",
+      "source_path": ".data/vendor/juliangarnier--anime-01b81be1df6843ccfe0a71c0699a746bf740dd77",
+      "archive_path": ".data/vendor/juliangarnier--anime-01b81be1df6843ccfe0a71c0699a746bf740dd77.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "repository": "ibelick/motion-primitives",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "archive_url": "https://codeload.github.com/ibelick/motion-primitives/tar.gz/120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "source_path": ".data/vendor/ibelick--motion-primitives-120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "archive_path": ".data/vendor/ibelick--motion-primitives-120f64f6ca60348e251f929e9c81f11ccbe45eda.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "repository": "Panniantong/Agent-Reach",
+      "commit": "94f06c1969dfc1834001269d79d3ad0972d9dee6",
+      "archive_url": "https://codeload.github.com/Panniantong/Agent-Reach/tar.gz/94f06c1969dfc1834001269d79d3ad0972d9dee6",
+      "source_path": ".data/vendor/Panniantong--Agent-Reach-94f06c1969dfc1834001269d79d3ad0972d9dee6",
+      "archive_path": ".data/vendor/Panniantong--Agent-Reach-94f06c1969dfc1834001269d79d3ad0972d9dee6.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ]
+}

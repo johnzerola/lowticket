@@ -1,0 +1,15 @@
+{
+  "skills_total": 34,
+  "new_original_skills": 10,
+  "official_skill_copied_from_existing_source": "humanizer",
+  "new_external_full_source_downloads": 0,
+  "source_download_failures": 6,
+  "local_mcp_protocol": "passed",
+  "new_unit_tests_passed": 5,
+  "campaign_drafts": 5,
+  "creatives_per_draft": 2,
+  "campaign_destinations_match_existing_build": true,
+  "ad_account_connected": false,
+  "campaigns_published": 0,
+  "pipeline_skill_references_valid": true
+}

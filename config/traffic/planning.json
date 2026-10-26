@@ -1,0 +1,14 @@
+{
+  "account_authorized": false,
+  "product_deliverable": false,
+  "checkout_verified": false,
+  "tracking_verified": false,
+  "currency": "BRL",
+  "total_budget": null,
+  "daily_budget": null,
+  "target_cpa": null,
+  "start_at": null,
+  "end_at": null,
+  "attribution_window": null,
+  "stop_rule": null
+}

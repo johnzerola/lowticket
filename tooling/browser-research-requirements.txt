@@ -1,0 +1,2 @@
+# Cliente Python opcional de pesquisa MCP; não é requisito do servidor BrandOS.
+mcp==1.29.0

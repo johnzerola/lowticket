@@ -1,0 +1,240 @@
+{
+  "orchestrator": "paperclip",
+  "mode": "local_planning_and_review",
+  "automatic_model_execution": false,
+  "scheduler_enabled": false,
+  "stages": [
+    {
+      "id": "research",
+      "skill": "brandos-market-research",
+      "depends_on": [],
+      "artifacts": [
+        "market_research/"
+      ],
+      "acceptance": "Sources and uncertainty reviewed",
+      "support_skills": [
+        "brandos-marketing-reports",
+        "brandos-consumer-psychology",
+        "brandos-marketing-suite",
+        "brandos-persuasion-research"
+      ],
+      "agency_profiles": [
+        "ux-researcher",
+        "business-strategist",
+        "evidence-collector"
+      ],
+      "consumer_evidence_skill": "neuro-marketing"
+    },
+    {
+      "id": "brief",
+      "skill": "brandos-offer-lab",
+      "depends_on": [
+        "research"
+      ],
+      "artifacts": [
+        "products/catalog.json",
+        "design/PRODUCT.md"
+      ],
+      "acceptance": "Audience, product and promise specific",
+      "support_skills": [
+        "brandos-brand-voice",
+        "brandos-design-dna",
+        "brandos-marketing-suite"
+      ],
+      "agency_profiles": [
+        "brand-guardian",
+        "business-strategist"
+      ]
+    },
+    {
+      "id": "manuscript",
+      "skill": "brandos-ebook-studio",
+      "depends_on": [
+        "brief"
+      ],
+      "artifacts": [
+        "products/{product}/"
+      ],
+      "acceptance": "Original manuscript complete and checked",
+      "agency_profiles": [
+        "book-co-author",
+        "content-creator"
+      ],
+      "support_skills": [
+        "brandos-ebook-studio"
+      ]
+    },
+    {
+      "id": "design",
+      "skill": "brandos-art-direction",
+      "depends_on": [
+        "brief",
+        "manuscript"
+      ],
+      "artifacts": [
+        "design/DESIGN.md",
+        "templates/ebook/"
+      ],
+      "acceptance": "Typography, grid and rights documented",
+      "support_skills": [
+        "brandos-typography",
+        "brandos-color-system",
+        "brandos-design-dna",
+        "brandos-art-direction"
+      ],
+      "agency_profiles": [
+        "brand-guardian",
+        "ui-designer",
+        "visual-storyteller",
+        "image-prompt-engineer"
+      ]
+    },
+    {
+      "id": "layout",
+      "skill": "brandos-editorial-layout",
+      "depends_on": [
+        "design"
+      ],
+      "artifacts": [
+        ".data/artifacts/{product}/",
+        ".data/artifacts/rotina21-toolchain/"
+      ],
+      "acceptance": "Real export opens and representative pages inspected",
+      "agency_profiles": [
+        "pdf-engine-architect"
+      ],
+      "support_skills": [
+        "brandos-editorial-toolchain"
+      ]
+    },
+    {
+      "id": "qa",
+      "skill": "brandos-design-qa",
+      "depends_on": [
+        "layout"
+      ],
+      "artifacts": [
+        "market_research/",
+        ".data/artifacts/rotina21-toolchain/"
+      ],
+      "acceptance": "No unresolved content or functional blocker",
+      "agency_profiles": [
+        "reality-checker",
+        "accessibility-auditor",
+        "evidence-collector"
+      ],
+      "support_skills": [
+        "brandos-editorial-toolchain",
+        "brandos-editorial-qa"
+      ]
+    },
+    {
+      "id": "access",
+      "skill": "brandos-interactive-products",
+      "depends_on": [
+        "qa"
+      ],
+      "artifacts": [
+        "factory/",
+        "config/supabase/"
+      ],
+      "acceptance": "Production identity, webhook and entitlement tested",
+      "support_skills": [
+        "brandos-funnel-journey"
+      ]
+    },
+    {
+      "id": "launch",
+      "skill": "brandos-sales-pages",
+      "depends_on": [
+        "access"
+      ],
+      "artifacts": [
+        "sites/storefront/"
+      ],
+      "acceptance": "Content complete; price/support/conditions real",
+      "support_skills": [
+        "brandos-frontend-design",
+        "brandos-brand-voice",
+        "brandos-funnel-journey",
+        "brandos-ai-copywriting"
+      ],
+      "agency_profiles": [
+        "frontend-developer",
+        "seo-specialist"
+      ]
+    },
+    {
+      "id": "content",
+      "skill": "brandos-social-content",
+      "depends_on": [
+        "qa",
+        "launch"
+      ],
+      "artifacts": [
+        ".data/content-jobs/"
+      ],
+      "acceptance": "Reviewed media and configured account before publishing",
+      "support_skills": [
+        "brandos-motion-design",
+        "brandos-gsap",
+        "brandos-instagram-production",
+        "brandos-seo-publishing"
+      ],
+      "agency_profiles": [
+        "instagram-curator",
+        "social-media-strategist",
+        "video-optimization-specialist"
+      ]
+    },
+    {
+      "id": "traffic_review",
+      "skill": "brandos-paid-traffic",
+      "depends_on": [
+        "launch",
+        "content"
+      ],
+      "artifacts": [
+        ".data/campaign-drafts/",
+        "config/traffic/planning.json"
+      ],
+      "acceptance": "Delivery, checkout, tracking and explicit budget/attribution/stop rule reviewed; no execution transport in local planner",
+      "execution": "planning_only",
+      "agency_profiles": [
+        "paid-social-strategist",
+        "paid-creative-strategist",
+        "paid-media-auditor",
+        "tracking-specialist",
+        "experiment-tracker"
+      ],
+      "support_skills": [
+        "brandos-behavioral-economics",
+        "brandos-cognitive-bias-review"
+      ]
+    }
+  ],
+  "local_mcp": {
+    "module": "factory.marketing_mcp",
+    "tools": [
+      "calculate_unit_economics",
+      "get_campaign_draft",
+      "get_research_index"
+    ],
+    "mode": "read_only_no_account"
+  },
+  "agency_roster": "config/orchestration/agency-roster.json",
+  "editorial_mcp": {
+    "module": "factory.editorial_mcp",
+    "scope": "fixed_local_sample",
+    "external_accounts_connected": false
+  },
+  "requested_stack": {
+    "source_manifest": "tooling/requested-stack-sources.lock.json",
+    "skill_manifest": "tooling/requested-stack-skills.lock.json",
+    "capabilities": "config/stack/capabilities.json",
+    "service_profiles": "config/stack/compose.json",
+    "operations_skill": "brandos-stack-operations",
+    "workflow_execution": "manual_only",
+    "commercial_integrations": "not_connected"
+  }
+}

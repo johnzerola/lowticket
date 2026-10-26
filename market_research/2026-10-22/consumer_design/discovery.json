@@ -1,0 +1,71 @@
+[
+  {
+    "query": "TITLE:\"Color and psychological functioning\"",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Color+and+psychological+functioning%22&format=json&resultType=core&pageSize=4",
+    "hits": 5,
+    "papers": [
+      {
+        "title": "Interior Color and Psychological Functioning in a University Residence Hall.",
+        "authorString": "Costa M, Frumento S, Nese M, Predieri I.",
+        "pubYear": "2018",
+        "doi": "10.3389/fpsyg.2018.01580",
+        "pmcid": "PMC6120989",
+        "abstractText": "The research exploited a unique architectural setting of a university residence hall composed by six separate buildings that matched for every architectural detail and differed only for the interior color (violet, blue, green, yellow, orange, and red). Four hundred and forty-three students living in the six buildings for an average of 13.33 months participated in a study that assessed color preference (hue and lightness), lightness preference, and the effects of color on studying and mood. The results showed a preference for blue interiors, followed by green, violet, orange, yellow, and red. A preference bias was found for the specific color in which the student lived. Gender differences emerged for the preference of blue and violet. Room-lightness was significantly affected by the interior color. Room ceiling was preferred white. Blue as interior color was considered to facilitate studying activity. The use of differentiated colors in the six buildings was evaluated to significantly facilitate orienting and wayfinding. A significant relation was found between a calm mood and preference for blue."
+      },
+      {
+        "title": "Far from fairness: Prejudice, skin color, and psychological functioning in Asian Americans.",
+        "authorString": "Tran AGTT, Cheng HL, Netland JD, Miyake ER.",
+        "pubYear": "2017",
+        "doi": "10.1037/cdp0000128",
+        "pmcid": null,
+        "abstractText": "<h4>Objectives</h4>We explored the moderating role of observed skin color in the association between prejudice and concurrent and lagged psychological functioning (i.e., depression, ingroup/outgroup psychological connectedness). We further aimed to understand gender differences in these processes.<h4>Method</h4>Data from 821 Asian American undergraduate students (57.5% female and 42.5% male) were drawn from the National Longitudinal Survey of Freshman. Cross-sectional and longitudinal regression-based moderation models were conducted with PROCESS 2.13 for SPSS.<h4>Results</h4>Lighter skin color nullified the association between prejudice and recent depression for Asian American females. This moderating effect did not hold over time with regards to depression symptoms 1 year later. Additionally, prejudice predicted psychological distance to other Asian students 1 year later among females rated as lighter in skin color, whereas prejudice was tied to psychological closeness for females with darker skin ratings.<h4>Conclusions</h4>Results highlight skin color as a pertinent factor relevant to the short-term and long-term mental health and social experiences of Asian American women in particular. (PsycINFO Database Record"
+      },
+      {
+        "title": "Color and psychological functioning: a review of theoretical and empirical work.",
+        "authorString": "Elliot AJ.",
+        "pubYear": "2015",
+        "doi": "10.3389/fpsyg.2015.00368",
+        "pmcid": "PMC4383146",
+        "abstractText": "In the past decade there has been increased interest in research on color and psychological functioning. Important advances have been made in theoretical work and empirical work, but there are also important weaknesses in both areas that must be addressed for the literature to continue to develop apace. In this article, I provide brief theoretical and empirical reviews of research in this area, in each instance beginning with a historical background and recent advancements, and proceeding to an evaluation focused on weaknesses that provide guidelines for future research. I conclude by reiterating that the literature on color and psychological functioning is at a nascent stage of development, and by recommending patience and prudence regarding conclusions about theory, findings, and real-world application."
+      },
+      {
+        "title": "Color psychology: effects of perceiving color on psychological functioning in humans.",
+        "authorString": "Elliot AJ, Maier MA.",
+        "pubYear": "2014",
+        "doi": "10.1146/annurev-psych-010213-115035",
+        "pmcid": null,
+        "abstractText": "Color is a ubiquitous perceptual stimulus that is often considered in terms of aesthetics. Here we review theoretical and empirical work that looks beyond color aesthetics to the link between color and psychological functioning in humans. We begin by setting a historical context for research in this area, particularly highlighting methodological issues that hampered earlier empirical work. We proceed to overview theoretical and methodological advances during the past decade and conduct a review of emerging empirical findings. Our empirical review focuses especially on color in achievement and affiliation/attraction contexts, but it also covers work on consumer behavior as well as food and beverage evaluation and consumption. The review clearly shows that color can carry important meaning and can have an important impact on people's affect, cognition, and behavior. The literature remains at a nascent stage of development, however, and we note that considerable work on boundary conditions, moderators, and real-world generalizability is needed before strong conceptual statements and recommendations for application are warranted. We provide suggestions for future research and conclude by emphasizing the broad promise of research in this area."
+      }
+    ]
+  },
+  {
+    "query": "TITLE:\"Neuromarketing: the hope and hype\"",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Neuromarketing%3A+the+hope+and+hype%22&format=json&resultType=core&pageSize=4",
+    "hits": 1,
+    "papers": [
+      {
+        "title": "Neuromarketing: the hope and hype of neuroimaging in business.",
+        "authorString": "Ariely D, Berns GS.",
+        "pubYear": "2010",
+        "doi": "10.1038/nrn2795",
+        "pmcid": "PMC2875927",
+        "abstractText": "The application of neuroimaging methods to product marketing - neuromarketing - has recently gained considerable popularity. We propose that there are two main reasons for this trend. First, the possibility that neuroimaging will become cheaper and faster than other marketing methods; and second, the hope that neuroimaging will provide marketers with information that is not obtainable through conventional marketing methods. Although neuroimaging is unlikely to be cheaper than other tools in the near future, there is growing evidence that it may provide hidden information about the consumer experience. The most promising application of neuroimaging methods to marketing may come before a product is even released - when it is just an idea being developed."
+      }
+    ]
+  },
+  {
+    "query": "TITLE:\"publication bias\" AND TITLE:\"nudging\"",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22publication+bias%22+AND+TITLE%3A%22nudging%22&format=json&resultType=core&pageSize=4",
+    "hits": 1,
+    "papers": [
+      {
+        "title": "No evidence for nudging after adjusting for publication bias.",
+        "authorString": "Maier M, Bartoš F, Stanley TD, Shanks DR, Harris AJL, Wagenmakers EJ.",
+        "pubYear": "2022",
+        "doi": "10.1073/pnas.2200300119",
+        "pmcid": "PMC9351501",
+        "abstractText": null
+      }
+    ]
+  }
+]

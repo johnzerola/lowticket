@@ -1,0 +1,7 @@
+{
+  "repository": "anthropics/skills",
+  "intended_path": "skills/frontend-design/SKILL.md",
+  "head_verified": false,
+  "installed": false,
+  "error": "GitHub HEAD lookup returned HTTP 503; license and content not verified in this run."
+}

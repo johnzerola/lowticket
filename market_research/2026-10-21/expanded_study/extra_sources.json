@@ -1,0 +1,32 @@
+[
+  {
+    "key": "eu_vat_official",
+    "url": "https://vat-one-stop-shop.ec.europa.eu/index_en",
+    "status": 200
+  },
+  {
+    "key": "youtube_country",
+    "url": "https://support.google.com/youtube/answer/7101720?hl=pt-BR",
+    "status": 200
+  },
+  {
+    "key": "swipe_repo",
+    "url": "https://api.github.com/repos/gntrs/swipefile",
+    "status": 200
+  },
+  {
+    "key": "swipe_capture",
+    "url": "https://raw.githubusercontent.com/gntrs/swipefile/main/extension/content.js",
+    "status": 200
+  },
+  {
+    "key": "swipe_options",
+    "url": "https://raw.githubusercontent.com/gntrs/swipefile/main/extension/options.js",
+    "status": 200
+  },
+  {
+    "key": "swipe_parser",
+    "url": "https://raw.githubusercontent.com/gntrs/swipefile/main/extension/parse.js",
+    "status": 200
+  }
+]

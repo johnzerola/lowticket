@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "AThevon/genjutsu",
+    "observed_at": "2026-10-21T23:49:51.741214+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/AThevon/genjutsu.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "singhharsh1708/scrollcraft",
+    "observed_at": "2026-10-21T23:49:51.741675+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/singhharsh1708/scrollcraft.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "THU-MAIC/OpenMAIC",
+    "observed_at": "2026-10-21T23:49:51.742214+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/THU-MAIC/OpenMAIC.git', 'HEAD']' returned non-zero exit status 128."
+  },
+  {
+    "repository": "firecrawl/firecrawl-mcp-server",
+    "observed_at": "2026-10-21T23:49:51.742745+00:00",
+    "executed": false,
+    "files": {},
+    "error": "Command '['git', 'ls-remote', 'https://github.com/firecrawl/firecrawl-mcp-server.git', 'HEAD']' returned non-zero exit status 128."
+  }
+]

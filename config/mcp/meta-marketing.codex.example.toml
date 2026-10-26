@@ -1,0 +1,6 @@
+# Example only, intentionally disabled; includes campaign/budget write tools.
+# Credentials belong in a secret store, not in this versioned file.
+[mcp_servers.meta_marketing_mikusnuz]
+command = "node"
+args = ["/workspace/lowticket/.data/tools/meta-ads-mikusnuz/node_modules/@mikusnuz/meta-ads-mcp/dist/index.js"]
+enabled = false

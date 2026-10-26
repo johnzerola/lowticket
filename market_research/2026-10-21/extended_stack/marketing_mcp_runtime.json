@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tools": [
+    "calculate_unit_economics",
+    "get_campaign_draft",
+    "get_research_index"
+  ],
+  "initialized": true,
+  "calls_checked": 4,
+  "unknown_product_rejected": true,
+  "live_ad_account_connected": false,
+  "published": 0
+}

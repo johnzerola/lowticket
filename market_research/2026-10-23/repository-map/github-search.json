@@ -1,0 +1,449 @@
+{
+  "checked_at": "2026-10-23T18:49:26.917132+00:00",
+  "searches": [
+    {
+      "query": "\"low ticket\" ebook",
+      "total_count": 7,
+      "items": [
+        {
+          "full_name": "rachelpoubelmkt-boop/5passos",
+          "html_url": "https://github.com/rachelpoubelmkt-boop/5passos",
+          "description": "ebook low ticket",
+          "stargazers_count": 0,
+          "updated_at": "2025-10-26T00:27:58Z",
+          "pushed_at": "2025-10-26T00:27:58Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "RuanMarcos38/Ebook",
+          "html_url": "https://github.com/RuanMarcos38/Ebook",
+          "description": "Ebook de Low Ticket para estratégia de vendas digitais",
+          "stargazers_count": 0,
+          "updated_at": "2026-07-07T13:40:48Z",
+          "pushed_at": "2026-07-07T13:40:12Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "geovanycosmkt-sys/ebook-gaps",
+          "html_url": "https://github.com/geovanycosmkt-sys/ebook-gaps",
+          "description": "Base de pesquisa validada para e-book low-ticket sobre Protocolo GAPS para mães - Geovany Costa",
+          "stargazers_count": 0,
+          "updated_at": "2026-08-11T15:12:21Z",
+          "pushed_at": "2026-08-11T15:07:54Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "johnsudoski/desafio-shape-de-noiva",
+          "html_url": "https://github.com/johnsudoski/desafio-shape-de-noiva",
+          "description": "Desafio Shape de Noiva - quiz funnel + ebook 21 dias (emagrecimento low-ticket)",
+          "stargazers_count": 0,
+          "updated_at": "2026-10-01T22:46:50Z",
+          "pushed_at": "2026-10-01T22:46:46Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "Fernandosampaio15/p-gina-vendas-ebook",
+          "html_url": "https://github.com/Fernandosampaio15/p-gina-vendas-ebook",
+          "description": "Landing page de alta conversão para infoproduto (Low Ticket - R$ 9,90). Desenvolvida em HTML puro para captação e vendas rápidas via Kiwify.",
+          "stargazers_count": 0,
+          "updated_at": "2026-09-07T02:42:25Z",
+          "pushed_at": "2026-09-07T02:42:25Z",
+          "archived": false,
+          "license": null
+        }
+      ]
+    },
+    {
+      "query": "ebook generator AI",
+      "total_count": 80,
+      "items": [
+        {
+          "full_name": "michaelxu688/Easy-ai-ebook-writer-kdp-generator",
+          "html_url": "https://github.com/michaelxu688/Easy-ai-ebook-writer-kdp-generator",
+          "description": "📚 **Easy AI eBook Writer**: The ultimate guide & system for writing, formatting, and self-publishing full-length eBooks in 30 minutes with AI. Perfect for Amazon KDP authors, digital marketers, and lead magnet creation. Includes automated PDF/EPUB formatting & step-by-step workflow.",
+          "stargazers_count": 39,
+          "updated_at": "2026-10-23T16:13:23Z",
+          "pushed_at": "2026-09-09T12:21:24Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "luckrnx09/abook",
+          "html_url": "https://github.com/luckrnx09/abook",
+          "description": "An AI powered command-line tool for generating any books from scratch",
+          "stargazers_count": 37,
+          "updated_at": "2026-10-10T20:14:19Z",
+          "pushed_at": "2024-07-05T12:04:35Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "helloworld8661/awesome-ai-book-writing",
+          "html_url": "https://github.com/helloworld8661/awesome-ai-book-writing",
+          "description": " 📚 A curated list of the best AI book writing tools, long-form content generators, and automated publishing workflows for authors and creators.",
+          "stargazers_count": 23,
+          "updated_at": "2026-10-19T12:11:08Z",
+          "pushed_at": "2026-09-15T13:44:34Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "enoobis/AI-eBook-Generator",
+          "html_url": "https://github.com/enoobis/AI-eBook-Generator",
+          "description": "This project generates an eBook based on user input using the Cohere AI model",
+          "stargazers_count": 15,
+          "updated_at": "2026-06-26T17:19:52Z",
+          "pushed_at": "2024-08-02T09:23:16Z",
+          "archived": false,
+          "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+          }
+        },
+        {
+          "full_name": "Mubumbutu/Audiobook-and-Dubbing-Generator",
+          "html_url": "https://github.com/Mubumbutu/Audiobook-and-Dubbing-Generator",
+          "description": "A desktop application for AI-based text-to-speech that converts .srt, .txt, and ebook files into voiceovers, multi-speaker dubbing, and full audiobooks using modern TTS models.",
+          "stargazers_count": 13,
+          "updated_at": "2026-10-23T14:37:12Z",
+          "pushed_at": "2026-10-23T14:37:07Z",
+          "archived": false,
+          "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+          }
+        }
+      ]
+    },
+    {
+      "query": "neuromarketing",
+      "total_count": 210,
+      "items": [
+        {
+          "full_name": "MADEVAL/MindFluence",
+          "html_url": "https://github.com/MADEVAL/MindFluence",
+          "description": "An AI prompt-skill that turns 20 cognitive biases into high-converting marketing copy. Includes playbooks for ads, landing pages, email sequences, social posts, webinars, and product launches. Language-agnostic. Works with any LLM.",
+          "stargazers_count": 55,
+          "updated_at": "2026-10-19T19:01:13Z",
+          "pushed_at": "2026-07-12T13:37:01Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "RealEye-io/webcam-eyetracker-light-open",
+          "html_url": "https://github.com/RealEye-io/webcam-eyetracker-light-open",
+          "description": "Webcam eye-tracker running in a web browser providing on-screen gaze coordinates. The \"Light\" version.",
+          "stargazers_count": 13,
+          "updated_at": "2026-10-21T02:36:45Z",
+          "pushed_at": "2026-06-12T11:29:55Z",
+          "archived": false,
+          "license": {
+            "key": "other",
+            "name": "Other",
+            "spdx_id": "NOASSERTION",
+            "url": null,
+            "node_id": "MDc6TGljZW5zZTA="
+          }
+        },
+        {
+          "full_name": "ndpvt-web/neuroscore",
+          "html_url": "https://github.com/ndpvt-web/neuroscore",
+          "description": "Predict how the human brain reacts to any content. CLI + Python API powered by Meta TRIBE v2. Score video, audio, or text for neural engagement. No scanner needed.",
+          "stargazers_count": 9,
+          "updated_at": "2026-09-17T12:58:14Z",
+          "pushed_at": "2026-04-04T21:51:03Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "Armin-Abdollahi/Neuro-Marketing",
+          "html_url": "https://github.com/Armin-Abdollahi/Neuro-Marketing",
+          "description": "Analysis of EEG signals and its application to neuromarketing",
+          "stargazers_count": 8,
+          "updated_at": "2026-10-05T17:19:39Z",
+          "pushed_at": "2023-03-09T19:44:22Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "abdullahayub/Neuromarketing-Analysis",
+          "html_url": "https://github.com/abdullahayub/Neuromarketing-Analysis",
+          "description": "Neuromarketing Analysis using AI",
+          "stargazers_count": 4,
+          "updated_at": "2026-10-09T17:07:58Z",
+          "pushed_at": "2024-04-15T08:04:34Z",
+          "archived": false,
+          "license": null
+        }
+      ]
+    },
+    {
+      "query": "neurobranding",
+      "total_count": 5,
+      "items": [
+        {
+          "full_name": "Rajmund09/neurobrand-site",
+          "html_url": "https://github.com/Rajmund09/neurobrand-site",
+          "description": "NeuroBrand Studio is a modern AI-powered branding website built with HTML, CSS, JavaScript, GSAP, and Locomotive Scroll. It showcases futuristic design, smooth animations, and immersive video-based storytelling for next-gen digital brands.",
+          "stargazers_count": 7,
+          "updated_at": "2026-09-20T14:16:18Z",
+          "pushed_at": "2026-02-08T05:38:52Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "juanrosariobencosme-rgb/NeuroBrand",
+          "html_url": "https://github.com/juanrosariobencosme-rgb/NeuroBrand",
+          "description": "neurobrand",
+          "stargazers_count": 0,
+          "updated_at": "2026-05-26T04:19:43Z",
+          "pushed_at": "2026-05-26T04:19:39Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "lppucci/brandy",
+          "html_url": "https://github.com/lppucci/brandy",
+          "description": "Neurobranding strategist as a Claude Code Skill — analisa percepção de marca, gera diagnóstico, posicionamento e copy de deslocamento mental",
+          "stargazers_count": 0,
+          "updated_at": "2026-05-28T17:12:18Z",
+          "pushed_at": "2026-05-27T14:42:27Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "richardss22/RealDeal-Assessoria-em-Neurobranding",
+          "html_url": "https://github.com/richardss22/RealDeal-Assessoria-em-Neurobranding",
+          "description": null,
+          "stargazers_count": 0,
+          "updated_at": "2023-12-06T22:23:20Z",
+          "pushed_at": "2023-12-06T22:23:35Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "richardss22/RealDeal-Acessoria-em-Neurobranding",
+          "html_url": "https://github.com/richardss22/RealDeal-Acessoria-em-Neurobranding",
+          "description": null,
+          "stargazers_count": 0,
+          "updated_at": "2023-10-17T00:47:12Z",
+          "pushed_at": "2023-10-17T01:04:32Z",
+          "archived": false,
+          "license": null
+        }
+      ]
+    },
+    {
+      "query": "upsell downsell funnel",
+      "total_count": 3,
+      "items": [
+        {
+          "full_name": "eric-o-diniz/mns-funnel",
+          "html_url": "https://github.com/eric-o-diniz/mns-funnel",
+          "description": "Funil completo da Missão Novos Sabores: página de vendas, order bumps, upsell, downsell e produtos digitais.",
+          "stargazers_count": 0,
+          "updated_at": "2026-07-16T03:17:13Z",
+          "pushed_at": "2026-07-16T19:08:21Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "Shaisolaris/funnel-launchpad",
+          "html_url": "https://github.com/Shaisolaris/funnel-launchpad",
+          "description": "Five-step sales funnel: landing, order form with order bump, one-click upsell, downsell, thank-you. Live cart tracking. Pure HTML/CSS/JS.",
+          "stargazers_count": 0,
+          "updated_at": "2026-09-26T20:36:38Z",
+          "pushed_at": "2026-08-06T11:59:18Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "masdev94/CartpandaFront-end",
+          "html_url": "https://github.com/masdev94/CartpandaFront-end",
+          "description": "A visual funnel builder where you design upsell/downsell flows by dragging nodes onto a canvas and connecting them. Built with React, React Flow, and Tailwind. Funnels auto-save to the browser; no backend or login. Includes undo/redo, validation rules, theme toggle, and export/import. You can reuse this for a portfolio, cover letter, or repo summar",
+          "stargazers_count": 0,
+          "updated_at": "2026-02-05T14:40:59Z",
+          "pushed_at": "2026-02-05T14:37:11Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        }
+      ]
+    },
+    {
+      "query": "marketing skills copywriting",
+      "total_count": 214,
+      "items": [
+        {
+          "full_name": "coreyhaines31/marketingskills",
+          "html_url": "https://github.com/coreyhaines31/marketingskills",
+          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "stargazers_count": 56209,
+          "updated_at": "2026-10-23T18:35:38Z",
+          "pushed_at": "2026-10-22T16:57:46Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "zubair-trabzada/ai-marketing-claude",
+          "html_url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+          "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
+          "stargazers_count": 2790,
+          "updated_at": "2026-10-23T16:08:22Z",
+          "pushed_at": "2026-03-02T01:18:40Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "mikiarlo3/ai-copywriter",
+          "html_url": "https://github.com/mikiarlo3/ai-copywriter",
+          "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone.",
+          "stargazers_count": 1228,
+          "updated_at": "2026-10-23T14:46:28Z",
+          "pushed_at": "2026-08-01T16:30:08Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        },
+        {
+          "full_name": "LeoYeAI/openclaw-marketing-skills",
+          "html_url": "https://github.com/LeoYeAI/openclaw-marketing-skills",
+          "description": "33 battle-tested marketing skills for OpenClaw agents — Powered by MyClaw.ai",
+          "stargazers_count": 1049,
+          "updated_at": "2026-10-23T04:08:34Z",
+          "pushed_at": "2026-06-02T06:16:24Z",
+          "archived": false,
+          "license": {
+            "key": "other",
+            "name": "Other",
+            "spdx_id": "NOASSERTION",
+            "url": null,
+            "node_id": "MDc6TGljZW5zZTA="
+          }
+        },
+        {
+          "full_name": "Illyism/seo-skills",
+          "html_url": "https://github.com/Illyism/seo-skills",
+          "description": "SEO skills for Claude Code, Cursor and Codex: SEO autopilot, title tags, blog refreshes, backlinks, customer journeys, video transcripts and copywriting.",
+          "stargazers_count": 592,
+          "updated_at": "2026-10-23T18:09:48Z",
+          "pushed_at": "2026-10-15T09:29:40Z",
+          "archived": false,
+          "license": null
+        }
+      ]
+    },
+    {
+      "query": "behavioral economics consumer",
+      "total_count": 26,
+      "items": [
+        {
+          "full_name": "andrewch28/Economics-of-Inequality",
+          "html_url": "https://github.com/andrewch28/Economics-of-Inequality",
+          "description": "This repository analyzes the economics of inequality through the lens of price shocks in the butter market, using econometric models and statistical methods to study their impact on income distribution and consumer behavior.",
+          "stargazers_count": 3,
+          "updated_at": "2025-03-20T14:39:57Z",
+          "pushed_at": "2024-12-20T06:15:58Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "SriyaKatikela/Behavioral-Economics-Simulator",
+          "html_url": "https://github.com/SriyaKatikela/Behavioral-Economics-Simulator",
+          "description": "The Behavioral Economics Simulator models the decisions of agents (consumers/investors) influenced by psychological biases in a dynamic, simplified market environment. It was programmed using Eclipse IDE for Java Developers codespace and uses AI bias modeling.",
+          "stargazers_count": 2,
+          "updated_at": "2026-03-08T08:27:02Z",
+          "pushed_at": "2025-08-11T21:38:40Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "nttuyenks/touyenftu.github.io",
+          "html_url": "https://github.com/nttuyenks/touyenftu.github.io",
+          "description": "International Economics student | Research in policy & consumer behavior | Pasionate about data, impact & comunity projects",
+          "stargazers_count": 1,
+          "updated_at": "2026-03-03T04:48:29Z",
+          "pushed_at": "2026-03-03T04:54:37Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "Analyticsbykawsar/Consumer-Behavioral-Economics-at-Nimb-during-the-Christmas-season.",
+          "html_url": "https://github.com/Analyticsbykawsar/Consumer-Behavioral-Economics-at-Nimb-during-the-Christmas-season.",
+          "description": "Behavioral economics combines psychology and economics to understand economic behaviors, diverging from traditional rationality assumptions. By analyzing factors like Christmas' influence on consumer behavior at Nimb, we aim to inform better economic policies and business strategies.",
+          "stargazers_count": 0,
+          "updated_at": "2024-02-28T06:31:10Z",
+          "pushed_at": "2024-02-28T06:31:56Z",
+          "archived": false,
+          "license": null
+        },
+        {
+          "full_name": "OctavienMaury/Segregation-Model-and-restaurants-consumptions",
+          "html_url": "https://github.com/OctavienMaury/Segregation-Model-and-restaurants-consumptions",
+          "description": "Long-Term Effects of Revealing Ethnicity of Restaurant Owners on Consumer Behavior",
+          "stargazers_count": 0,
+          "updated_at": "2024-05-16T21:32:08Z",
+          "pushed_at": "2024-05-13T15:10:04Z",
+          "archived": false,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          }
+        }
+      ]
+    }
+  ]
+}

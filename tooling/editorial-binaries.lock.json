@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "tool": "typst",
+      "version": "v0.15.1",
+      "url": "https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c",
+      "path": ".data/tools/typst",
+      "integrity": "matches_release_digest"
+    },
+    {
+      "tool": "epubcheck",
+      "version": "v5.4.0",
+      "url": "https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip",
+      "sha256": "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c",
+      "path": ".data/tools/epubcheck",
+      "integrity": "matches_release_digest"
+    }
+  ]
+}

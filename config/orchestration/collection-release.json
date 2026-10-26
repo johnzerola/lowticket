@@ -1,0 +1,11 @@
+{
+  "release": "2.0",
+  "manifest": ".data/artifacts/collection-v2/manifest.json",
+  "qa_report": ".data/artifacts/collection-v2/DELIVERY_STATUS.json",
+  "editorial_status": "five_books_revised_two_child_guides_created",
+  "technical_status": "passed",
+  "clinical_review_status": "pending",
+  "commercial_status": "not_launched",
+  "production_status": "local_companions_only",
+  "previous_release_preserved": ".data/artifacts/collection-v1/manifest.json"
+}

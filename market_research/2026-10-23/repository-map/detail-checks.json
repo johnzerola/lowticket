@@ -1,0 +1,48 @@
+[
+  {
+    "repository": "coreyhaines31/marketingskills",
+    "path": "skills/marketing-psychology/SKILL.md",
+    "url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/marketing-psychology/SKILL.md",
+    "status": 200,
+    "bytes": 21884,
+    "sha256": "573bbe4f6e300e7fb75299e314f56e26382d284782caa2ae0e0f33eb2e646548"
+  },
+  {
+    "repository": "coreyhaines31/marketingskills",
+    "path": "skills/offers/SKILL.md",
+    "url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/offers/SKILL.md",
+    "status": 200,
+    "bytes": 10141,
+    "sha256": "40f4fa702b982dbda83c2592e2546afe6d919e95384eedc0ac8b211c728e05b2"
+  },
+  {
+    "repository": "coreyhaines31/marketingskills",
+    "path": "skills/pricing/SKILL.md",
+    "url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/pricing/SKILL.md",
+    "status": 200,
+    "bytes": 13479,
+    "sha256": "b0318f64140e60a28d0cf71b1a6bf2aa214b96ef2bc3253c60d16ae480367d25"
+  },
+  {
+    "repository": "lppucci/brandy",
+    "path": "reference/01-psicologia-humana.md",
+    "url": "https://raw.githubusercontent.com/lppucci/brandy/main/reference/01-psicologia-humana.md",
+    "status": 200,
+    "bytes": 4183,
+    "sha256": "06c8ea6934239074e835f2f2f2c7047fbd0db8a91536fbb6a17da327b0e1c192"
+  },
+  {
+    "repository": "luckrnx09/abook",
+    "path": "package.json",
+    "url": "https://raw.githubusercontent.com/luckrnx09/abook/main/package.json",
+    "status": 200,
+    "bytes": 1577,
+    "sha256": "7ab830f59bd24b9d36450a51c281b2c6f344c52338e8f4a34b98150d0b9249f9"
+  },
+  {
+    "repository": "Shaisolaris/funnel-launchpad",
+    "path": "index.html",
+    "url": "https://raw.githubusercontent.com/Shaisolaris/funnel-launchpad/main/index.html",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

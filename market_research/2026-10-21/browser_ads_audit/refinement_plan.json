@@ -1,0 +1,6 @@
+{
+ "BR": {"language":"pt-BR","queries":["\"rotina visual\"","\"perguntas para casais\"","\"planner familiar\"","\"devocional casal\""]},
+ "US": {"language":"en-US","queries":["\"visual schedule\""]},
+ "MX": {"language":"es-MX","queries":["\"rutinas visuales\""]},
+ "ES": {"language":"es-ES","queries":["\"rutinas visuales\"","\"devocional para parejas\""]}
+}

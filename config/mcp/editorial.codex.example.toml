@@ -1,0 +1,14 @@
+# Local adapter tested in this workspace; not added to the global client settings.
+[mcp_servers.brandos_editorial_local]
+command = "python"
+args = ["-m", "factory.editorial_mcp"]
+cwd = "/workspace/lowticket"
+
+# Official endpoint from Google Workspace docs. Developer Preview, OAuth and
+# project/API configuration required; Docs read_doc is documented, not editing.
+[mcp_servers.google_docs_preview]
+url = "https://docsmcp.googleapis.com/mcp/v1"
+enabled = false
+
+# Canva design MCP is official, but quickstart/access pages returned 403.
+# No guessed server URL or authentication credentials are installed here.

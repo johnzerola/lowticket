@@ -1,0 +1,177 @@
+[
+  {
+    "repository": "Shaisolaris/funnel-launchpad",
+    "entries": [
+      {
+        "name": "LICENSE",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/Shaisolaris/funnel-launchpad/main/LICENSE"
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/Shaisolaris/funnel-launchpad/main/README.md"
+      },
+      {
+        "name": "docs",
+        "type": "dir",
+        "download_url": null
+      }
+    ]
+  },
+  {
+    "repository": "michaelxu688/Easy-ai-ebook-writer-kdp-generator",
+    "entries": [
+      {
+        "name": "README.md",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/michaelxu688/Easy-ai-ebook-writer-kdp-generator/main/README.md"
+      }
+    ]
+  },
+  {
+    "repository": "eric-o-diniz/mns-funnel",
+    "entries": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/.gitignore"
+      },
+      {
+        "name": ".openai",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/README.md"
+      },
+      {
+        "name": "app",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "build",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "db",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "deliverables",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "drizzle.config.ts",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/drizzle.config.ts"
+      },
+      {
+        "name": "drizzle",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "eslint.config.mjs",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/eslint.config.mjs"
+      },
+      {
+        "name": "examples",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "next.config.ts",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/next.config.ts"
+      },
+      {
+        "name": "offer-assets",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "package-lock.json",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/package-lock.json"
+      },
+      {
+        "name": "package.json",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/package.json"
+      },
+      {
+        "name": "postcss.config.mjs",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/postcss.config.mjs"
+      },
+      {
+        "name": "public",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "tests",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "tools",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "tsconfig.json",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/tsconfig.json"
+      },
+      {
+        "name": "vite.config.ts",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/eric-o-diniz/mns-funnel/main/vite.config.ts"
+      },
+      {
+        "name": "worker",
+        "type": "dir",
+        "download_url": null
+      }
+    ]
+  },
+  {
+    "repository": "lppucci/brandy",
+    "entries": [
+      {
+        "name": ".gitignore",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/lppucci/brandy/main/.gitignore"
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/lppucci/brandy/main/README.md"
+      },
+      {
+        "name": "SKILL.md",
+        "type": "file",
+        "download_url": "https://raw.githubusercontent.com/lppucci/brandy/main/SKILL.md"
+      },
+      {
+        "name": "reference",
+        "type": "dir",
+        "download_url": null
+      },
+      {
+        "name": "templates",
+        "type": "dir",
+        "download_url": null
+      }
+    ]
+  }
+]

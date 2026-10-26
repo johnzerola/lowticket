@@ -1,0 +1,319 @@
+{
+  "repositories": [
+    {
+      "repository": "CasualOffice/docs",
+      "audited_commit": "77e9530dc8ae9629399569fae4638214c39f48d3",
+      "source_status": "downloaded",
+      "source_commit": "77e9530dc8ae9629399569fae4638214c39f48d3",
+      "integration_status": "source_only",
+      "license_notes": "Apache-2.0",
+      "notes": "Editor DOCX/coedição alternativo; sem serviço iniciado."
+    },
+    {
+      "repository": "GraphiteEditor/Graphite",
+      "audited_commit": "bdec449e32b02234275137681e55c5ec262fee6a",
+      "source_status": "reference_only",
+      "source_commit": "bdec449e32b02234275137681e55c5ec262fee6a",
+      "integration_status": "reference_only",
+      "license_notes": "MIT OR Apache-2.0 declarado em README/Cargo",
+      "notes": "Editor gráfico em desenvolvimento; sem aplicação instalada."
+    },
+    {
+      "repository": "ONLYOFFICE/DocumentServer",
+      "audited_commit": "37678343ec4155e1c32d1e9aac9deb02f1036500",
+      "source_status": "reference_only",
+      "source_commit": "37678343ec4155e1c32d1e9aac9deb02f1036500",
+      "integration_status": "reference_only",
+      "license_notes": "AGPL-3.0; recursos por edição",
+      "notes": "Alternativa de editor completo; sem serviço Docker. Conferir recursos da edição antes de integrar."
+    },
+    {
+      "repository": "SVG-Edit/svgedit",
+      "audited_commit": "c44f061d2f9a626d2771cc931298af5a45522d87",
+      "source_status": "downloaded",
+      "source_commit": "c44f061d2f9a626d2771cc931298af5a45522d87",
+      "integration_status": "source_only",
+      "license_notes": "MIT; dependências/ativos com termos próprios",
+      "notes": "Editor SVG disponível em fonte; não conectado à capa."
+    },
+    {
+      "repository": "TypeCellOS/BlockNote",
+      "audited_commit": "3217d7ccdf73afd830c6d91cd2f46a116caca6a4",
+      "source_status": "downloaded",
+      "source_commit": "3217d7ccdf73afd830c6d91cd2f46a116caca6a4",
+      "integration_status": "source_only",
+      "license_notes": "MPL-2.0 no core; XL GPL-3.0 ou comercial",
+      "notes": "Editor de blocos alternativo, sem UI ou extensões XL instaladas."
+    },
+    {
+      "repository": "anthropics/skills",
+      "audited_commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "source_status": "downloaded",
+      "source_commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "integration_status": "three_skills_installed",
+      "license_notes": "Apache-2.0 por pasta selecionada; documentos proprietários excluídos",
+      "notes": "Canvas Design, Frontend Design e Theme Factory instaladas com arquivos/licenças. DOCX/PDF proprietárias não ativadas."
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "audited_commit": "e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "source_status": "downloaded",
+      "source_commit": "e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "integration_status": "existing_source_and_references",
+      "license_notes": "MIT",
+      "notes": "Já disponível; copywriting e marketing são referências, não garantias de conversão."
+    },
+    {
+      "repository": "exa-labs/exa-mcp-server",
+      "audited_commit": "0b499f095c4ca145eee07b09137641c037d58449",
+      "source_status": "downloaded",
+      "source_commit": "0b499f095c4ca145eee07b09137641c037d58449",
+      "integration_status": "source_only",
+      "license_notes": "MIT",
+      "notes": "Pesquisa: sem runtime/chave/conexão Exa ativados."
+    },
+    {
+      "repository": "excalidraw/excalidraw",
+      "audited_commit": "1d4dc2c0e6e476911d0760e9c3cf3694f2d43384",
+      "source_status": "downloaded",
+      "source_commit": "1d4dc2c0e6e476911d0760e9c3cf3694f2d43384",
+      "integration_status": "source_only",
+      "license_notes": "MIT",
+      "notes": "Alternativa para diagramas editáveis; sem aplicação iniciada."
+    },
+    {
+      "repository": "fabricjs/fabric.js",
+      "audited_commit": "b14b8a0f9ea9d7b8eb600e78403e7179517c2e5e",
+      "source_status": "downloaded",
+      "source_commit": "b14b8a0f9ea9d7b8eb600e78403e7179517c2e5e",
+      "integration_status": "source_only",
+      "license_notes": "MIT",
+      "notes": "Biblioteca para editor visual futuro; não cria editor por si só."
+    },
+    {
+      "repository": "firecrawl/firecrawl-mcp-server",
+      "audited_commit": "13246ebd779d77e25db57f8bb892b93c67ecdd22",
+      "source_status": "downloaded",
+      "source_commit": "13246ebd779d77e25db57f8bb892b93c67ecdd22",
+      "integration_status": "source_only",
+      "license_notes": "MIT no wrapper MCP; core/serviço separado",
+      "notes": "Fonte agora baixada; sem API key/instância Firecrawl conectada."
+    },
+    {
+      "repository": "fontsource/fontsource",
+      "audited_commit": "f7706ecae80020e5fd682fb1286a6567018e58e5",
+      "source_status": "reference_only",
+      "source_commit": "f7706ecae80020e5fd682fb1286a6567018e58e5",
+      "integration_status": "selected_font_package_installed",
+      "license_notes": "MIT no projeto; Fraunces SIL OFL-1.1",
+      "notes": "@fontsource/fraunces 5.3.0 instalado com 108 arquivos de fontes; monorepo não baixado integralmente."
+    },
+    {
+      "repository": "gka/chroma.js",
+      "audited_commit": "14e2b8adc753b018718bdfce53cc0dcc1ebb8d91",
+      "source_status": "downloaded",
+      "source_commit": "14e2b8adc753b018718bdfce53cc0dcc1ebb8d91",
+      "integration_status": "runtime_tested",
+      "license_notes": "BSD-3-Clause",
+      "notes": "3.2.0 instalado; contraste da paleta calculado e conferido."
+    },
+    {
+      "repository": "jgm/pandoc",
+      "audited_commit": "d8d35b59cedc4d4e2235f7887811acdf0fec702b",
+      "source_status": "downloaded",
+      "source_commit": "d8d35b59cedc4d4e2235f7887811acdf0fec702b",
+      "integration_status": "existing_runtime_tested",
+      "license_notes": "GPL-2.0-or-later",
+      "notes": "3.1.11.1 já instalado; exportou DOCX/EPUB e corpo Typst."
+    },
+    {
+      "repository": "johannesbrandenburger/typst-mcp",
+      "audited_commit": "c9a1d897712540db5d7a4147f0d648504b4fc246",
+      "source_status": "downloaded",
+      "source_commit": "c9a1d897712540db5d7a4147f0d648504b4fc246",
+      "integration_status": "source_only",
+      "license_notes": "MIT com campos de titular/ano não preenchidos",
+      "notes": "Wrapper comunitário exige documentação gerada via Rust. Não iniciado; motor e adaptador próprio funcionam."
+    },
+    {
+      "repository": "kozea/WeasyPrint",
+      "audited_commit": "da3eb66e207f40d96be8a9fff05a90a4aae5c1a2",
+      "source_status": "downloaded",
+      "source_commit": "da3eb66e207f40d96be8a9fff05a90a4aae5c1a2",
+      "integration_status": "runtime_tested",
+      "license_notes": "BSD-3-Clause",
+      "notes": "66.0 em venv isolada; PDF alternativo gerado e verificado."
+    },
+    {
+      "repository": "languagetool-org/languagetool",
+      "audited_commit": "1e6c90f046b9db8714ec99f4dbd11be810e409bf",
+      "source_status": "reference_only",
+      "source_commit": "1e6c90f046b9db8714ec99f4dbd11be810e409bf",
+      "integration_status": "reference_only",
+      "license_notes": "Consultar seção de licença e componentes antes de uso",
+      "notes": "Revisão pt-BR catalogada; servidor Java não instalado, gramática não foi verificada por LanguageTool."
+    },
+    {
+      "repository": "lucasgaldinos/mcp-server-mcp-pandoc",
+      "audited_commit": "c3d9f7ad982e2bbe9ca9f404de6d3c1f932c88b7",
+      "source_status": "downloaded",
+      "source_commit": "c3d9f7ad982e2bbe9ca9f404de6d3c1f932c88b7",
+      "integration_status": "source_only",
+      "license_notes": "MIT com campos de titular/ano não preenchidos",
+      "notes": "Fonte do wrapper preservada. Adaptador BrandOS usa Pandoc CLI; não habilita filtros/defaults arbitrários do wrapper."
+    },
+    {
+      "repository": "lucide-icons/lucide",
+      "audited_commit": "20aef31db93fe4d9f398dbb15b120d99c48eef95",
+      "source_status": "reference_only",
+      "source_commit": "20aef31db93fe4d9f398dbb15b120d99c48eef95",
+      "integration_status": "selected_icon_package_tested",
+      "license_notes": "ISC",
+      "notes": "lucide-static 1.61.0 instalado; SVG lock localizado. Monorepo só documentado."
+    },
+    {
+      "repository": "mermaid-js/mermaid",
+      "audited_commit": "6d8921f94f9a12b76586eddcf45a566080d4767e",
+      "source_status": "reference_only",
+      "source_commit": "6d8921f94f9a12b76586eddcf45a566080d4767e",
+      "integration_status": "reference_only",
+      "license_notes": "MIT",
+      "notes": "Diagramas Mermaid podem ser escritos no projeto/chat; CLI não instalada nesta rodada."
+    },
+    {
+      "repository": "microsoft/markitdown",
+      "audited_commit": "21d9c1d01ecc12538dab19811fd247ef2f96ef60",
+      "source_status": "downloaded",
+      "source_commit": "21d9c1d01ecc12538dab19811fd247ef2f96ef60",
+      "integration_status": "library_and_local_adapter_tested",
+      "license_notes": "MIT",
+      "notes": "0.1.9 com DOCX/PDF em venv; leitura DOCX via MCP próprio testada. Wrapper oficial atual exige MCP SDK >=2.1.1; não iniciado."
+    },
+    {
+      "repository": "microsoft/playwright-mcp",
+      "audited_commit": "ab6d67cbf8b619338f096980806fdbe29432cc4d",
+      "source_status": "downloaded",
+      "source_commit": "ab6d67cbf8b619338f096980806fdbe29432cc4d",
+      "integration_status": "existing_runtime_tested",
+      "license_notes": "Apache-2.0",
+      "notes": "MCP existente 0.0.83 preservado; auditoria de HEAD não atualiza runtime automaticamente."
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "audited_commit": "623a9a9037d006ea727f8213f084d02a6b6f11b5",
+      "source_status": "downloaded",
+      "source_commit": "623a9a9037d006ea727f8213f084d02a6b6f11b5",
+      "integration_status": "existing_source_reference",
+      "license_notes": "MIT",
+      "notes": "Fonte já disponível; não instalar novamente ou afirmar execução de seus scripts."
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "audited_commit": "841dfdd938bfd4ca052475eb76d6245a356868e0",
+      "source_status": "downloaded",
+      "source_commit": "841dfdd938bfd4ca052475eb76d6245a356868e0",
+      "integration_status": "source_only",
+      "license_notes": "MIT",
+      "notes": "SDK disponível em fonte; sem modelo/chave, tracing, execução de agentes ou novo orquestrador ativo."
+    },
+    {
+      "repository": "pagedjs/pagedjs",
+      "audited_commit": "bbdc7519b458c400ed1880d9d692c9bf0b394a45",
+      "source_status": "downloaded",
+      "source_commit": "bbdc7519b458c400ed1880d9d692c9bf0b394a45",
+      "integration_status": "source_only",
+      "license_notes": "MIT",
+      "notes": "Backend alternativo de paginação; não usado para os PDFs desta rodada."
+    },
+    {
+      "repository": "penpot/penpot",
+      "audited_commit": "6acb360f4ad5dc24faec9d67f1fc8725456755de",
+      "source_status": "reference_only",
+      "source_commit": "6acb360f4ad5dc24faec9d67f1fc8725456755de",
+      "integration_status": "existing_mcp_tested_no_design_file",
+      "license_notes": "MPL-2.0",
+      "notes": "MCP Penpot já inicializado na rodada anterior; sem arquivo/plugin conectado. Monorepo apenas documentado."
+    },
+    {
+      "repository": "pymupdf/PyMuPDF",
+      "audited_commit": "2a25816880b6375d93644c5dba38a0619d7e6006",
+      "source_status": "downloaded",
+      "source_commit": "2a25816880b6375d93644c5dba38a0619d7e6006",
+      "integration_status": "existing_runtime_tested",
+      "license_notes": "AGPL-3.0 ou comercial",
+      "notes": "1.26.6 já presente: PDF inspecionado, texto extraído e página renderizada; conferir licença antes de distribuir serviço proprietário."
+    },
+    {
+      "repository": "radix-ui/colors",
+      "audited_commit": "dbdb85470547c7d34b9001f48fddb08ded335979",
+      "source_status": "downloaded",
+      "source_commit": "dbdb85470547c7d34b9001f48fddb08ded335979",
+      "integration_status": "runtime_tested",
+      "license_notes": "MIT",
+      "notes": "3.0.0 instalado; paleta importada. Não substitui a identidade própria por preset."
+    },
+    {
+      "repository": "richardjlyon/zotero-mcp",
+      "audited_commit": "d57892db395c38d7782f037bc9fc8222e6a429ae",
+      "source_status": "downloaded",
+      "source_commit": "d57892db395c38d7782f037bc9fc8222e6a429ae",
+      "integration_status": "source_only",
+      "license_notes": "MIT OR Apache-2.0 declarado no README",
+      "notes": "Depende de Zotero local/biblioteca e chave para escrita; não conectado ao Zotero do PC."
+    },
+    {
+      "repository": "typst/templates",
+      "audited_commit": "71b01c6b0a828649c7a0a38e8167cd82aab76efc",
+      "source_status": "downloaded",
+      "source_commit": "71b01c6b0a828649c7a0a38e8167cd82aab76efc",
+      "integration_status": "source_only",
+      "license_notes": "MIT-0 no repositório; conferir cada ativo/template",
+      "notes": "Templates baixados; amostra usa template original BrandOS."
+    },
+    {
+      "repository": "typst/typst",
+      "audited_commit": "ddaaa2eeb1857fb1ad72b9122e0c57ba8e293e3f",
+      "source_status": "downloaded",
+      "source_commit": "ddaaa2eeb1857fb1ad72b9122e0c57ba8e293e3f",
+      "integration_status": "runtime_tested",
+      "license_notes": "Apache-2.0",
+      "notes": "Binário oficial 0.15.1 baixado com SHA-256 da release; PDF de nove páginas gerado."
+    },
+    {
+      "repository": "ueberdosis/tiptap",
+      "audited_commit": "6b2ef6cc0b276705651679c634adf0d2b7165f3a",
+      "source_status": "downloaded",
+      "source_commit": "6b2ef6cc0b276705651679c634adf0d2b7165f3a",
+      "integration_status": "source_only",
+      "license_notes": "MIT no core; extensões/serviços adicionais têm termos próprios",
+      "notes": "Alternativa a BlockNote/Casual Docs; sem editor ou serviço iniciado."
+    },
+    {
+      "repository": "vercel/satori",
+      "audited_commit": "074f0b38ed0f5d8fa768f709c0bb072b2d6c99e1",
+      "source_status": "downloaded",
+      "source_commit": "074f0b38ed0f5d8fa768f709c0bb072b2d6c99e1",
+      "integration_status": "runtime_tested",
+      "license_notes": "MPL-2.0",
+      "notes": "0.63.2 instalado; SVG de teste gerado com fonte local licenciada, sem alterar capa."
+    },
+    {
+      "repository": "vivliostyle/vivliostyle-cli",
+      "audited_commit": "9180319e82d3223f65e3bfd4add665ac91e14bf6",
+      "source_status": "downloaded",
+      "source_commit": "9180319e82d3223f65e3bfd4add665ac91e14bf6",
+      "integration_status": "source_only",
+      "license_notes": "AGPL-3.0",
+      "notes": "Backend alternativo de publicação, sem runtime iniciado."
+    },
+    {
+      "repository": "w3c/epubcheck",
+      "audited_commit": "0cc28fb25fdb3cc7455f029e53afe9e00d7ae607",
+      "source_status": "downloaded",
+      "source_commit": "0cc28fb25fdb3cc7455f029e53afe9e00d7ae607",
+      "integration_status": "runtime_tested",
+      "license_notes": "BSD-style conforme COPYING",
+      "notes": "Release 5.4.0 verificada por SHA-256; EPUB aprovado sem erros."
+    }
+  ]
+}

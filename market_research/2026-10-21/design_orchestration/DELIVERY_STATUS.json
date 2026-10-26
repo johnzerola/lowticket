@@ -1,0 +1,47 @@
+{
+  "new_source_trees": 6,
+  "local_skill_count": 19,
+  "paperclip": {
+    "company_id": "4dfc9b8d-d5f9-40b9-89b4-2c052ae43a27",
+    "project_count": 5,
+    "pipeline_task_count": 15,
+    "new_tasks_created": 0,
+    "agents_connected": 0,
+    "model_calls_triggered": 0,
+    "base_url": "http://127.0.0.1:3100",
+    "task_states": "backlog"
+  },
+  "chrome_mcp": {
+    "server": "chrome-devtools-mcp@1.11.0",
+    "transport": "stdio",
+    "tools_count": 32,
+    "new_page_ok": true,
+    "evaluate_result": "Script ran on page and returned:\n```json\n{\"title\":\"Rotina Blindada — amostra editorial\",\"cover\":\"Rotina\\nBlindada\",\"fontLoaded\":true,\"sections\":8}\n```",
+    "screenshot_ok": true,
+    "source": "local editorial sample; no buyer data or personal browser profile"
+  },
+  "penpot": {
+    "package": "@penpot/mcp@2.15.4",
+    "endpoint": "http://127.0.0.1:4401/mcp",
+    "initialize_ok": true,
+    "tools": [
+      "execute_code",
+      "high_level_overview",
+      "penpot_api_info",
+      "export_shape",
+      "import_image"
+    ],
+    "design_file_connected": false,
+    "design_operations_executed": false
+  },
+  "pdf": {
+    "pages": 9,
+    "font_loaded": true,
+    "text_selectable": true,
+    "blank_pages": 0,
+    "pdf_bytes": 86747,
+    "scope": "Same sample manuscript, new layout; not final product"
+  },
+  "penpot_clean_reinstall_verified": false,
+  "regression_tests_passed": 25
+}

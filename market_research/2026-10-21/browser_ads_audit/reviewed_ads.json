@@ -1,0 +1,767 @@
+[
+  {
+    "ad_id": "1628952544326973",
+    "url": "https://www.facebook.com/ads/library/?id=1628952544326973",
+    "advertiser": "Átila Rodrigues / Meu border",
+    "reported_start_date": "2024-12-09",
+    "days_since_reported_start": 681,
+    "active_marker_observed": true,
+    "grouped_creative_count": 3,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [],
+    "country_filter_requested": "BR",
+    "query": "filhote ebook",
+    "observed_at": "2026-10-21T19:28:11.294410+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "BR"
+    ],
+    "observations": [
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "filhote ebook",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=filhote+ebook&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:11.294410+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "pt-BR",
+    "offer_type_review": "Curso/treinamento especializado, não kit de organização",
+    "original_summary": "Anúncio voltado à chegada e educação de filhotes de Border Collie; oferece treinamento e promoção. Grupo de criativos informado pela biblioteca.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1373486638228744",
+    "url": "https://www.facebook.com/ads/library/?id=1373486638228744",
+    "advertiser": "Pawlicy Advisor",
+    "reported_start_date": "2026-08-27",
+    "days_since_reported_start": 55,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "PAWLICY.COM"
+    ],
+    "country_filter_requested": "US",
+    "query": "puppy training ebook",
+    "observed_at": "2026-10-21T19:25:26.493065+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "puppy training ebook",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=puppy+training+ebook&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:25:26.493065+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Lead magnet gratuito",
+    "original_summary": "Anuncia e-book gratuito para novos tutores, com tópicos de cuidados e treinamento; não é evidência de venda de e-book pago.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "2893390087662502",
+    "url": "https://www.facebook.com/ads/library/?id=2893390087662502",
+    "advertiser": "Beyond Behavior K9 Training",
+    "reported_start_date": "2026-06-10",
+    "days_since_reported_start": 133,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "FB.ME"
+    ],
+    "country_filter_requested": "US",
+    "query": "puppy training ebook",
+    "observed_at": "2026-10-21T19:25:26.493065+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "puppy training ebook",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=puppy+training+ebook&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:25:26.493065+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Serviço de treinamento",
+    "original_summary": "Programa de treinamento presencial com e-book como bônus. Oferta de serviço, não produto digital low ticket isolado.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "2114090716187744",
+    "url": "https://www.facebook.com/ads/library/?id=2114090716187744",
+    "advertiser": "Baxter & Bella - The Online Puppy School",
+    "reported_start_date": "2026-07-08",
+    "days_since_reported_start": 105,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "WWW.BAXTERANDBELLA.COM"
+    ],
+    "country_filter_requested": "US",
+    "query": "new puppy guide",
+    "observed_at": "2026-10-21T19:28:51.709620+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "new puppy guide",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=new+puppy+guide&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:51.709620+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Escola online/serviço",
+    "original_summary": "Anuncia ajuda em treinamento de filhotes e escola online; formato e preço final não foram auditados nesta rodada.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1114472224635890",
+    "url": "https://www.facebook.com/ads/library/?id=1114472224635890",
+    "advertiser": "Guiadogsoficial",
+    "reported_start_date": "2026-07-23",
+    "days_since_reported_start": 90,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "API.WHATSAPP.COM"
+    ],
+    "country_filter_requested": "MX",
+    "query": "guía cachorro",
+    "observed_at": "2026-10-21T19:25:31.583932+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "MX"
+    ],
+    "observations": [
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "guía cachorro",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=gu%C3%ADa+cachorro&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:25:31.583932+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Serviço/curso personalizado",
+    "original_summary": "Criativo em espanhol propõe formação de vínculo com filhotes e diagnóstico agendado; usa WhatsApp, sem preço final verificado.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "3164662433707525",
+    "url": "https://www.facebook.com/ads/library/?id=3164662433707525",
+    "advertiser": "Woofz",
+    "reported_start_date": "2026-09-22",
+    "days_since_reported_start": 29,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "ITUNES.APPLE.COM"
+    ],
+    "country_filter_requested": "MX",
+    "query": "guía cachorro",
+    "observed_at": "2026-10-21T19:25:31.583932+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "MX",
+      "ES"
+    ],
+    "observations": [
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "guía cachorro",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=gu%C3%ADa+cachorro&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:25:31.583932+00:00"
+      },
+      {
+        "country_filter": "ES",
+        "country_filter_observed": true,
+        "query": "guía cachorro",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=gu%C3%ADa+cachorro&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:25:40.440066+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "pets",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Aplicativo",
+    "original_summary": "Anuncia aplicativo de treinamento canino; é alternativa digital adjacente, não valida a compra de um PDF.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "2117420505769469",
+    "url": "https://www.facebook.com/ads/library/?id=2117420505769469",
+    "advertiser": "Artful Agenda",
+    "reported_start_date": "2026-06-24",
+    "days_since_reported_start": 119,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "ITUNES.APPLE.COM"
+    ],
+    "country_filter_requested": "US",
+    "query": "family planner",
+    "observed_at": "2026-10-21T19:28:58.370946+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "family planner",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=family+planner&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:58.370946+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "familia",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Aplicativo de agenda",
+    "original_summary": "Anuncia agenda digital com personalização visual e integração à rotina de calendário; oferta de app, não planner PDF confirmado.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1729605724962641",
+    "url": "https://www.facebook.com/ads/library/?id=1729605724962641",
+    "advertiser": "Clara en Casa",
+    "reported_start_date": "2026-09-10",
+    "days_since_reported_start": 41,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "PLANIFICACONCALMA.COM"
+    ],
+    "country_filter_requested": "MX",
+    "query": "rutina visual",
+    "observed_at": "2026-10-21T19:29:37.743428+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "MX",
+      "ES"
+    ],
+    "observations": [
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "rutina visual",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=rutina+visual&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:37.743428+00:00"
+      },
+      {
+        "country_filter": "ES",
+        "country_filter_observed": true,
+        "query": "rutina visual",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=rutina+visual&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:30:02.943818+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "familia",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Planner anunciado",
+    "original_summary": "Criativo em espanhol anuncia planner de limpeza doméstica. Formato de entrega, preço e qualidade não foram verificados.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1489273678708727",
+    "url": "https://www.facebook.com/ads/library/?id=1489273678708727",
+    "advertiser": "Cozy Couples",
+    "reported_start_date": "2025-06-04",
+    "days_since_reported_start": 504,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "COZYCOUPLES.CO"
+    ],
+    "country_filter_requested": "US",
+    "query": "couples journal",
+    "observed_at": "2026-10-21T19:29:05.420062+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "couples journal",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=couples+journal&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:05.420062+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "casais",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Aplicativo de relacionamento",
+    "original_summary": "Anuncia um espaço digital de conexão cotidiana para casais. Adjacente a diários/perguntas, sem conversões conhecidas.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "837009402541873",
+    "url": "https://www.facebook.com/ads/library/?id=837009402541873",
+    "advertiser": "Intimoos",
+    "reported_start_date": "2025-12-19",
+    "days_since_reported_start": 306,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": true,
+    "destination_domains_in_visible_text": [],
+    "country_filter_requested": "ES",
+    "query": "preguntas para parejas",
+    "observed_at": "2026-10-21T19:29:55.956003+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "ES"
+    ],
+    "observations": [
+      {
+        "country_filter": "ES",
+        "country_filter_observed": true,
+        "query": "preguntas para parejas",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=preguntas+para+parejas&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:55.956003+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "casais",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Jogo comercial; indícios de produto físico",
+    "original_summary": "Anuncia perguntas e desafios para casais e disponibilidade em varejistas. A afirmação de liderança em vendas é do anunciante, sem verificação independente.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1970905833593529",
+    "url": "https://www.facebook.com/ads/library/?id=1970905833593529",
+    "advertiser": "Party Games",
+    "reported_start_date": "2026-09-24",
+    "days_since_reported_start": 27,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "PLAYPARTYGAMES.COM.BR"
+    ],
+    "country_filter_requested": "BR",
+    "query": "perguntas para casais",
+    "observed_at": "2026-10-21T19:28:31.038914+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "BR"
+    ],
+    "observations": [
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "perguntas para casais",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=perguntas+para+casais&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:31.038914+00:00"
+      },
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "\"perguntas para casais\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22perguntas+para+casais%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:34:41.737777+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "casais",
+    "language_reviewed_from_creative": "pt-BR",
+    "offer_type_review": "Jogo físico anunciado",
+    "original_summary": "Criativo descreve tabuleiro, lousa, fichas e perguntas. Não é comparável direto a PDF de perguntas; promoção não comprova conversão.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "2093043224667874",
+    "url": "https://www.facebook.com/ads/library/?id=2093043224667874",
+    "advertiser": "Rutinas que Crecen",
+    "reported_start_date": "2026-09-20",
+    "days_since_reported_start": 31,
+    "active_marker_observed": true,
+    "grouped_creative_count": 2,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [],
+    "country_filter_requested": "MX",
+    "query": "rutina visual",
+    "observed_at": "2026-10-21T19:29:37.743428+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "MX"
+    ],
+    "observations": [
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "rutina visual",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=rutina+visual&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:37.743428+00:00"
+      },
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "\"rutinas visuales\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=%22rutinas+visuales%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:35:06.375206+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "rotina",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Material imprimível anunciado",
+    "original_summary": "Anuncia painéis de rotinas visuais com materiais prontos para imprimir. Alegações sobre comportamento/desenvolvimento não foram validadas.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1083156244464292",
+    "url": "https://www.facebook.com/ads/library/?id=1083156244464292",
+    "advertiser": "Aula Mater",
+    "reported_start_date": "2026-10-07",
+    "days_since_reported_start": 14,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "INCLUSION-EDUCATIVA.IMPULTIENDA.AR"
+    ],
+    "country_filter_requested": "ES",
+    "query": "\"rutinas visuales\"",
+    "observed_at": "2026-10-21T19:35:16.572342+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "ES"
+    ],
+    "observations": [
+      {
+        "country_filter": "ES",
+        "country_filter_observed": true,
+        "query": "\"rutinas visuales\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=%22rutinas+visuales%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:35:16.572342+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "rotina",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Pack educativo imprimível anunciado",
+    "original_summary": "Oferta de atividades adaptadas para professores, com recursos visuais e listas para impressão. Conteúdo e alegações pedagógicas não foram auditados.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "4255123188073706",
+    "url": "https://www.facebook.com/ads/library/?id=4255123188073706",
+    "advertiser": "Goally",
+    "reported_start_date": "2026-04-01",
+    "days_since_reported_start": 203,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "GETGOALLY.COM"
+    ],
+    "country_filter_requested": "US",
+    "query": "visual routine",
+    "observed_at": "2026-10-21T19:29:12.297323+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "US"
+    ],
+    "observations": [
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "visual routine",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=visual+routine&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:12.297323+00:00"
+      },
+      {
+        "country_filter": "US",
+        "country_filter_observed": true,
+        "query": "\"visual schedule\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=%22visual+schedule%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:35:00.014355+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "rotina",
+    "language_reviewed_from_creative": "en",
+    "offer_type_review": "Tablet/aparelho, não low ticket",
+    "original_summary": "Anuncia dispositivo dedicado a rotinas por etapas. Serve como referência adjacente de problema, não comparação direta de formato/preço.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "3199797616896961",
+    "url": "https://www.facebook.com/ads/library/?id=3199797616896961",
+    "advertiser": "Cuando Dios Habla",
+    "reported_start_date": "2026-10-19",
+    "days_since_reported_start": 2,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "API.WHATSAPP.COM"
+    ],
+    "country_filter_requested": "MX",
+    "query": "devocional parejas",
+    "observed_at": "2026-10-21T19:29:44.736498+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "MX"
+    ],
+    "observations": [
+      {
+        "country_filter": "MX",
+        "country_filter_observed": true,
+        "query": "devocional parejas",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=devocional+parejas&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:44.736498+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "devocional",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Devocional/percurso anunciado",
+    "original_summary": "Criativo em espanhol propõe percurso religioso para casais via WhatsApp. Promessas de melhora conjugal e entrega não foram verificadas.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1093221876653249",
+    "url": "https://www.facebook.com/ads/library/?id=1093221876653249",
+    "advertiser": "Nathalie Devocionais",
+    "reported_start_date": "2026-10-20",
+    "days_since_reported_start": 1,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "NATHALIEACELERA.COM"
+    ],
+    "country_filter_requested": "BR",
+    "query": "devocional casal",
+    "observed_at": "2026-10-21T19:28:45.074177+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "BR"
+    ],
+    "observations": [
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "devocional casal",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=devocional+casal&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:45.074177+00:00"
+      },
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "\"devocional casal\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22devocional+casal%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:34:54.216083+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "devocional",
+    "language_reviewed_from_creative": "pt-BR",
+    "offer_type_review": "Conteúdo devocional; produto pago não confirmado",
+    "original_summary": "Anuncia reflexão de série devocional para casais. Não concluir que se trata de e-book pago ou campanha rentável.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "4701890056706437",
+    "url": "https://www.facebook.com/ads/library/?id=4701890056706437",
+    "advertiser": "Esperançar",
+    "reported_start_date": "2026-08-25",
+    "days_since_reported_start": 57,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": false,
+    "destination_domains_in_visible_text": [
+      "WWW.PRESENTESCOMSENTIMENTO.COM.BR"
+    ],
+    "country_filter_requested": "BR",
+    "query": "devocional casal",
+    "observed_at": "2026-10-21T19:28:45.074177+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "BR"
+    ],
+    "observations": [
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "devocional casal",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=devocional+casal&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:28:45.074177+00:00"
+      },
+      {
+        "country_filter": "BR",
+        "country_filter_observed": true,
+        "query": "\"devocional casal\"",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=%22devocional+casal%22&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:34:54.216083+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "devocional",
+    "language_reviewed_from_creative": "pt-BR",
+    "offer_type_review": "Livro/devocional; formato não confirmado",
+    "original_summary": "Anuncia devocionais e preço promocional no próprio criativo. Preço anunciado e alegações editoriais não equivalem a checkout ou vendas verificados.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  },
+  {
+    "ad_id": "1394905582280235",
+    "url": "https://www.facebook.com/ads/library/?id=1394905582280235",
+    "advertiser": "Ritualpareja",
+    "reported_start_date": "2026-01-15",
+    "days_since_reported_start": 279,
+    "active_marker_observed": true,
+    "grouped_creative_count": null,
+    "multiple_versions_label_observed": true,
+    "destination_domains_in_visible_text": [
+      "INTIMOOS.ES"
+    ],
+    "country_filter_requested": "ES",
+    "query": "preguntas para parejas",
+    "observed_at": "2026-10-21T19:29:55.956003+00:00",
+    "roi": null,
+    "roas": null,
+    "spend": null,
+    "sales": null,
+    "virality": null,
+    "limitation": "Idade desde a data informada, não duração contínua nem prova de resultado. País é filtro da busca; língua e elegibilidade do produto exigem revisão.",
+    "observed_under_filters": [
+      "ES"
+    ],
+    "observations": [
+      {
+        "country_filter": "ES",
+        "country_filter_observed": true,
+        "query": "preguntas para parejas",
+        "query_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=preguntas+para+parejas&search_type=keyword_unordered&media_type=all",
+        "observed_at": "2026-10-21T19:29:55.956003+00:00"
+      }
+    ],
+    "date_conflict": false,
+    "opportunity_key": "casais",
+    "language_reviewed_from_creative": "es",
+    "offer_type_review": "Jogo adjacente; domínio compartilhado",
+    "original_summary": "Criativo em espanhol remete ao mesmo domínio Intimoos e destaca entrega. Não contar como negócio independente sem verificar a relação entre páginas.",
+    "review_status": "Curadoria de relevância baseada no trecho público, não revisão do produto ou de resultados"
+  }
+]

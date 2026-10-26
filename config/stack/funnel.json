@@ -1,0 +1,9 @@
+{
+  "mode": "local_planning",
+  "checkout": {"provider": null,"enabled": false,"provider_urls": {},"verified_webhooks": false},
+  "journey": ["sales_page","checkout_optional_order_bump","optional_upsell","optional_downsell","confirmed_delivery"],
+  "base_delivery": "Livro e complemento incluídos conforme a oferta de cada produto.",
+  "upsell": {"enabled": false,"product": null,"price": null,"scope": null},
+  "downsell": {"enabled": false,"product": null,"price": null,"scope": null},
+  "rules": ["Não cobrar novamente por algo já incluído.","Cada oferta adicional exige escopo, preço e consentimento explícitos.","Entrega paga só após pagamento verificado; eventos precisam ser idempotentes.","A demo Funnel Launchpad não processa pagamento."]
+}

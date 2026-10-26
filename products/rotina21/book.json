@@ -1,0 +1,267 @@
+{
+  "slug": "rotina21",
+  "title": "Rotina Blindada",
+  "subtitle": "21 dias de prática: uma prioridade por dia",
+  "theme": {
+    "ink": "#163D36",
+    "paper": "#F5F0E7",
+    "accent": "#CF6730",
+    "heading_font": "Fraunces 72pt"
+  },
+  "kind": "daily",
+  "validation": "Conteúdo editorial desenvolvido. Requer piloto com leitores; não há alegação de eficácia ou hábito garantido.",
+  "chapters": [
+    {
+      "title": "Antes de começar",
+      "body": "Uma rotina útil permite reconhecer o que importa hoje e encontrar uma maneira de começar. Ela também precisa sobreviver a um atraso, a uma noite mal dormida e a um compromisso inesperado. Este caderno foi feito para essa realidade: uma prioridade delimitada, um tempo possível e um registro que ajude a decidir o próximo passo.\n\nOs 21 dias são uma estrutura de prática. Não representam um prazo científico para formar hábitos, corrigir sua vida ou eliminar dificuldades de atenção. Você pode repetir um dia, fazer pausas e adaptar a sequência. Um registro vazio não é uma dívida.\n\nUse o PDF como caderno, leia o EPUB ou escreva no complemento digital. No mini-site desta edição, os registros ficam neste navegador; exporte uma cópia para guardá-los ou mudar de aparelho. A cópia digital não envia lembretes nem acompanha você fora da página.\n\nSe uma dificuldade persistente estiver prejudicando sua vida, buscar apoio profissional pode ser mais importante do que acrescentar uma técnica de produtividade. Este material é educativo, não diagnóstico ou tratamento.",
+      "fields": []
+    },
+    {
+      "title": "Prepare um plano que existe na vida real",
+      "body": "Escolha uma área concreta: documentos, estudo, cuidados com a casa ou uma tarefa administrativa, por exemplo. Evite definir como objetivo apenas “ser uma pessoa melhor”. Procure algo que possa ser observado: encontrar seus documentos quando precisar, concluir uma leitura ou preparar o primeiro passo de uma atividade.\n\nAnote quanto tempo costuma estar disponível, considerando descanso, trabalho e responsabilidades. Esse tempo é um limite de planejamento, não uma meta para preencher com o máximo de tarefas. Separe também uma versão menor, para quando o dia sair do previsto.\n\nNão monte o calendário inteiro agora. A primeira semana serve para conhecer sua rotina real. Você vai tomar decisões melhores depois de registrar o que aconteceu, e não precisa prever todas as dificuldades antes de começar.",
+      "fields": [
+        "A área que quero organizar",
+        "Uma mudança observável que desejo",
+        "Tempo possível por dia",
+        "Minha versão mínima para um dia difícil"
+      ]
+    },
+    {
+      "title": "Dia 1 — Escolha uma prioridade pequena",
+      "body": "Uma tarefa ampla esconde várias decisões. “Organizar a casa” pode envolver escolher um cômodo, separar materiais e decidir onde guardar objetos. Quando a prioridade já começa enorme, fica difícil reconhecer progresso. Uma boa unidade de prática tem começo e fim que você consegue explicar em uma frase.\n\n## Experimente hoje\n\nEscolha um verbo e um objeto. Defina onde vai parar antes de começar. Se não couber no tempo escolhido, reduza a área ou a quantidade. Ao terminar, não acrescente automaticamente outra tarefa: registre o resultado e decida com calma se deseja continuar.\n\n## Um exemplo possível\n\nEm vez de organizar todos os documentos, Marina separa as contas desta semana em uma pasta. Terminar a separação é o limite de hoje; digitalizar os papéis fica para outra ocasião.",
+      "fields": [
+        "Minha prioridade de hoje",
+        "Como vou reconhecer que terminei",
+        "O primeiro passo",
+        "O que aconteceu"
+      ],
+      "day": 1
+    },
+    {
+      "title": "Dia 2 — Observe suas interrupções",
+      "body": "Uma interrupção pode vir de fora, como uma chamada, ou de uma condição de trabalho, como não encontrar o material. Também pode existir uma dúvida ainda não resolvida. Nomear a causa ajuda mais do que concluir que você simplesmente não tem disciplina. Nem toda interrupção pode ou deve ser eliminada.\n\n## Experimente hoje\n\nEscolha um momento em que tentou começar. Anote a primeira coisa que impediu a ação e faça apenas um ajuste possível. Não desligue canais necessários a cuidados, trabalho ou emergências; procure uma mudança compatível com suas responsabilidades.\n\n## Um exemplo possível\n\nJoão percebe que interrompe a leitura para procurar uma caneta. Hoje deixa o livro e a caneta juntos. Ele não precisa reorganizar toda a mesa para testar essa pequena alteração.",
+      "fields": [
+        "O que interrompeu meu começo",
+        "O que estava sob meu controle",
+        "Um ajuste para experimentar",
+        "O efeito que observei"
+      ],
+      "day": 2
+    },
+    {
+      "title": "Dia 3 — Reserve um momento possível",
+      "body": "Um horário livre no papel pode não ser um horário disponível na prática. Deslocamento, alimentação e cansaço também ocupam o dia. Planejar a partir da agenda real evita depender de uma janela que nunca aparece. Uma alternativa curta pode proteger o começo sem transformar o plano numa obrigação rígida.\n\n## Experimente hoje\n\nOlhe os compromissos que já existem. Escolha um intervalo e escreva uma alternativa caso ele desapareça. Pode usar um acontecimento como referência: depois do café ou ao voltar de uma atividade, se isso fizer sentido no seu dia.\n\n## Um exemplo possível\n\nAna pretende revisar um texto depois do almoço. Se precisar sair mais cedo, sua alternativa é marcar somente o parágrafo por onde começará amanhã. Ela preserva a referência de retomada sem prometer terminar tudo.",
+      "fields": [
+        "Momento ou contexto escolhido",
+        "Tempo disponível",
+        "Alternativa possível",
+        "O horário funcionou? Por quê?"
+      ],
+      "day": 3
+    },
+    {
+      "title": "Dia 4 — Divida uma tarefa grande",
+      "body": "Algumas prioridades são projetos, não ações de um único dia. Dividir não significa inventar dezenas de subtarefas: significa encontrar uma sequência que permita agir sem tomar todas as decisões ao mesmo tempo. Um passo só é útil quando sua conclusão ajuda o seguinte.\n\n## Experimente hoje\n\nPegue uma tarefa que parece grande e descreva três etapas. Circule a primeira que pode ser executada com o que você já tem. Se depender de outra pessoa, identifique o pedido necessário em vez de fingir que a tarefa está pronta para começar.\n\n## Um exemplo possível\n\n“Preparar a inscrição” vira: conferir os documentos exigidos, reunir os arquivos e preencher o formulário. Hoje, Pedro apenas confere a lista oficial e identifica um documento que precisa solicitar.",
+      "fields": [
+        "A tarefa maior",
+        "Etapa 1",
+        "Etapa 2",
+        "Etapa 3",
+        "Qual etapa cabe hoje"
+      ],
+      "day": 4
+    },
+    {
+      "title": "Dia 5 — Prepare o material",
+      "body": "Começar pode ficar mais simples quando as coisas necessárias estão acessíveis. Preparar o ambiente não exige uma mesa perfeita nem a compra de acessórios. O objetivo é reduzir uma procura concreta, respeitando o espaço e as pessoas com quem você divide a casa.\n\n## Experimente hoje\n\nFaça uma lista de até cinco itens necessários à prioridade. Separe o que já possui e identifique o que falta. Se não puder manter o material montado, use uma pasta, sacola ou caixa que possa ser guardada sem ocupar um espaço compartilhado.\n\n## Um exemplo possível\n\nPara costurar um botão, Luiza reúne a peça, linha, agulha e tesoura em um recipiente seguro. Não usa o tempo reservado para organizar todas as gavetas de costura.",
+      "fields": [
+        "Material necessário",
+        "O que já está pronto",
+        "O que falta resolver",
+        "Onde vou guardar para retomar"
+      ],
+      "day": 5
+    },
+    {
+      "title": "Dia 6 — Encerre uma pendência pequena",
+      "body": "Pendências diferentes pedem esforços diferentes. Uma resposta curta pode ser concluída hoje; uma negociação importante talvez precise de informação, tempo e apoio. Escolher uma pendência pequena não desvaloriza a maior: apenas evita usar uma lista interminável como medida de merecimento.\n\n## Experimente hoje\n\nSelecione algo com limite claro. Confira se você tem as informações necessárias e defina o que significa encerrar. Se perceber que a tarefa é maior do que parecia, registre o próximo passo e ajuste o plano, sem esconder a nova necessidade.\n\n## Um exemplo possível\n\nRenato pretendia resolver um cadastro inteiro. Descobre que falta um comprovante. O resultado de hoje passa a ser solicitar o documento e registrar onde acompanhar a resposta.",
+      "fields": [
+        "Pendência escolhida",
+        "Condição necessária para concluir",
+        "O que consegui encerrar",
+        "Se ficou aberta, qual é o próximo passo"
+      ],
+      "day": 6
+    },
+    {
+      "title": "Dia 7 — Revise a primeira semana",
+      "body": "Revisar é procurar informação nos registros, não dar uma nota à sua personalidade. Observe quais prioridades ficaram claras, quais momentos realmente existiram e quais obstáculos se repetiram. Uma semana com pausas ainda pode revelar algo importante sobre o tamanho das tarefas e as condições de começo.\n\n## Experimente hoje\n\nLeia os dias preenchidos. Escolha uma coisa que ajudou e uma dificuldade recorrente. Faça um ajuste para a próxima semana. Não transfira todas as tarefas que não aconteceram para uma única lista de compensação.\n\n## Um exemplo possível\n\nCamila nota que consegue começar melhor quando prepara o material à noite, mas quase nunca dispõe de meia hora seguida. Mantém a preparação e reduz sua janela inicial de trabalho.",
+      "fields": [
+        "O que ajudou nesta semana",
+        "O que ficou pesado",
+        "Que limite preciso respeitar",
+        "Um ajuste para a próxima semana"
+      ],
+      "day": 7
+    },
+    {
+      "title": "Dia 8 — Simplifique uma exigência",
+      "body": "Às vezes, a dificuldade está no padrão escolhido para considerar uma tarefa aceitável. Nem toda atividade precisa da versão mais elaborada. Há situações em que segurança, precisão ou regra profissional não podem ser reduzidas; em outras, uma solução simples já atende ao objetivo.\n\n## Experimente hoje\n\nEscolha uma tarefa e separe o necessário do desejável. Mantenha os requisitos importantes e retire um detalhe que não muda o resultado essencial. A simplificação deve tornar a tarefa viável, sem transferir um problema para outra pessoa.\n\n## Um exemplo possível\n\nEm vez de preparar uma apresentação com muitos efeitos, Bia organiza os três pontos que precisa explicar e confere os dados. A clareza é necessária; a animação não é.",
+      "fields": [
+        "O que precisa estar correto",
+        "O que é apenas desejável",
+        "O que vou simplificar",
+        "Como isso mudou a tarefa"
+      ],
+      "day": 8
+    },
+    {
+      "title": "Dia 9 — Reduza uma distração específica",
+      "body": "Uma regra ampla como “não me distrair” oferece pouca orientação. É mais útil identificar uma situação: abrir uma rede social ao procurar uma informação, mudar de aba sem necessidade ou deixar um objeto chamativo no meio da tarefa. O ajuste precisa preservar usos importantes do dispositivo.\n\n## Experimente hoje\n\nEscolha uma distração e proponha uma barreira pequena e reversível. Pode fechar uma aba, preparar uma lista do que pesquisar ou combinar um intervalo. Teste durante sua prioridade, sem transformar o recurso em punição.\n\n## Um exemplo possível\n\nAo estudar, Davi abre o navegador para conferir uma palavra e perde a referência do texto. Hoje anota as dúvidas numa folha e pesquisa duas delas depois de terminar o trecho escolhido.",
+      "fields": [
+        "Distração que quero observar",
+        "Situação em que aparece",
+        "Mudança que vou testar",
+        "O que funcionou e o que precisa mudar"
+      ],
+      "day": 9
+    },
+    {
+      "title": "Dia 10 — Combine uma divisão de tarefas",
+      "body": "Uma rotina pode estar sobrecarregada porque o trabalho não está distribuído, e não por falta de organização individual. Um acordo útil define a tarefa, a responsabilidade e como avisar quando houver impedimento. Ele não exige que uma pessoa acompanhe todos os detalhes da execução alheia.\n\n## Experimente hoje\n\nSe houver uma responsabilidade compartilhada, escolha uma parte para conversar. Faça um pedido específico e procure um acordo possível. Quando não houver outra pessoa envolvida, use o dia para identificar um serviço, recurso ou limite que possa reduzir a carga.\n\n## Um exemplo possível\n\nEm vez de pedir ajuda genérica com a cozinha, duas pessoas combinam quem recolhe a louça e quem limpa a bancada após o jantar. Também definem como trocar a tarefa em um dia de imprevisto.",
+      "fields": [
+        "Tarefa ou responsabilidade",
+        "Com quem preciso combinar",
+        "Acordo possível",
+        "O que depende de uma conversa futura"
+      ],
+      "day": 10
+    },
+    {
+      "title": "Dia 11 — Defina o que significa terminar",
+      "body": "Sem um critério de conclusão, uma tarefa tende a crescer. Revisar pode virar reescrever; arrumar uma superfície pode virar reorganizar o cômodo inteiro. Definir um limite ajuda a distinguir cuidado necessário de expansão automática do escopo.\n\n## Experimente hoje\n\nAntes de começar, complete a frase: “Vou considerar esta etapa concluída quando...”. Confira se o critério pode ser observado e se cabe no tempo disponível. Ao chegar a esse ponto, registre o encerramento antes de escolher qualquer tarefa extra.\n\n## Um exemplo possível\n\nPara revisar um e-mail, Paula decide conferir destinatário, informação solicitada e anexos. Não precisa encontrar a frase mais elegante possível para considerar a mensagem pronta.",
+      "fields": [
+        "Etapa escolhida",
+        "Meu critério de conclusão",
+        "Cheguei a esse ponto?",
+        "O que fica fora do escopo de hoje"
+      ],
+      "day": 11
+    },
+    {
+      "title": "Dia 12 — Deixe margem para imprevistos",
+      "body": "Um plano que ocupa todos os intervalos não deixa espaço para a vida acontecer. A margem não é tempo desperdiçado: permite acomodar deslocamentos, cuidados e pequenas mudanças. Sua dimensão depende do contexto, e não existe uma quantidade universal correta.\n\n## Experimente hoje\n\nOlhe o dia e retire uma atividade opcional ou reduza a prioridade. Escolha também o que pode esperar se surgir um imprevisto. Preserve necessidades básicas, como descanso e alimentação, em vez de usá-las como primeira fonte de compensação.\n\n## Um exemplo possível\n\nRafa deixa uma tarefa administrativa curta para outro dia porque precisa acompanhar um familiar. Mantém apenas uma anotação com a informação necessária para retomar depois.",
+      "fields": [
+        "Compromisso que pode mudar meu dia",
+        "O que pode esperar",
+        "Versão mínima da prioridade",
+        "Como usei a margem"
+      ],
+      "day": 12
+    },
+    {
+      "title": "Dia 13 — Retome sem compensar",
+      "body": "Perder alguns dias não apaga o que você já aprendeu. Tentar compensar tudo de uma vez pode tornar o retorno mais difícil. A pergunta útil é onde o processo ficou e qual passo ajuda a voltar com as condições de hoje.\n\n## Experimente hoje\n\nAbra o último registro disponível ou escolha uma atividade que faça sentido agora. Escreva uma frase sobre onde parou e uma ação pequena de retorno. Não é necessário justificar cada dia sem anotação.\n\n## Um exemplo possível\n\nDepois de uma semana ocupada, Júlia encontra a pasta que havia separado e escolhe conferir um único documento. O ponto de retorno é concreto; ela não precisa reorganizar a semana anterior.",
+      "fields": [
+        "Onde parei",
+        "O que mudou desde então",
+        "Meu próximo passo possível",
+        "O que ajudou a voltar"
+      ],
+      "day": 13
+    },
+    {
+      "title": "Dia 14 — Revise a segunda semana",
+      "body": "Nesta altura, você já pode perceber diferenças entre uma tarefa mal definida e uma condição que realmente não está disponível. Essa distinção evita usar uma técnica de planejamento para resolver algo que exige negociação, recurso ou apoio.\n\n## Experimente hoje\n\nLeia os registros da segunda semana e compare com a primeira. Escolha um ajuste que deseja manter e uma expectativa que precisa mudar. Organize a última semana em torno do que foi possível observar, não de uma meta idealizada.\n\n## Um exemplo possível\n\nCaio percebe que diminuir tarefas ajudou, mas a interrupção recorrente vem de um horário de trabalho instável. Seu ajuste é escolher um contexto alternativo, e não insistir sempre no mesmo horário.",
+      "fields": [
+        "Diferença que percebi",
+        "Ajuste que quero manter",
+        "Expectativa que preciso rever",
+        "Prioridade para a última semana"
+      ],
+      "day": 14
+    },
+    {
+      "title": "Dia 15 — Repita o que ajudou",
+      "body": "A busca constante por uma nova técnica pode esconder uma estratégia simples que já funciona em certas condições. Repetir permite observar se ela continua útil. Isso não exige repetir um dia inteiro nem ignorar mudanças na sua rotina.\n\n## Experimente hoje\n\nEscolha um recurso dos registros: preparar o material, definir uma etapa curta ou combinar um horário. Use-o novamente com uma prioridade de hoje e confira se as condições são semelhantes. Se não ajudar, registre a diferença em vez de forçar a repetição.\n\n## Um exemplo possível\n\nMarta notou que escrever o primeiro passo facilita começar uma tarefa administrativa. Hoje repete esse preparo para uma leitura, mas ajusta o tamanho do trecho ao tempo disponível.",
+      "fields": [
+        "Estratégia que escolhi repetir",
+        "Em que situação ajudou antes",
+        "Como usei hoje",
+        "O resultado foi semelhante?"
+      ],
+      "day": 15
+    },
+    {
+      "title": "Dia 16 — Ajuste o tempo ao dia real",
+      "body": "O tempo disponível varia. Uma semana mais leve não define a capacidade das semanas seguintes, assim como um dia difícil não determina todos os outros. O compromisso útil é com uma escolha consciente, e não com uma duração fixa que precisa ser defendida a qualquer custo.\n\n## Experimente hoje\n\nEstime o intervalo que existe hoje e escolha uma tarefa compatível. Se já começou e percebeu que o tempo é menor, encerre num ponto seguro e registre onde retomar. Duração planejada e duração real podem ser diferentes sem invalidar o registro.\n\n## Um exemplo possível\n\nFelipe planeja vinte minutos, mas recebe uma demanda necessária. Faz apenas a triagem inicial e anota quais itens precisam de decisão. A próxima sessão não começa do zero.",
+      "fields": [
+        "Tempo que planejei",
+        "Tempo que realmente tive",
+        "Etapa compatível",
+        "Como deixei a retomada preparada"
+      ],
+      "day": 16
+    },
+    {
+      "title": "Dia 17 — Reveja uma obrigação",
+      "body": "Uma lista pode conter tarefas importantes, pedidos negociáveis e compromissos mantidos apenas por costume. Retirar algo exige considerar consequências e acordos. O objetivo não é abandonar responsabilidades essenciais, e sim identificar uma exigência que possa ser revista de maneira responsável.\n\n## Experimente hoje\n\nEscolha uma obrigação e pergunte quem precisa dela, qual o prazo real e o que acontece se mudar. Quando houver outras pessoas envolvidas, prepare uma conversa. Não anuncie um acordo como resolvido antes que ele exista.\n\n## Um exemplo possível\n\nLia percebe que produz dois relatórios com informações repetidas. Em vez de simplesmente parar um deles, pergunta ao responsável se um formato único atende à necessidade.",
+      "fields": [
+        "Obrigação que quero rever",
+        "O que é necessário preservar",
+        "O que pode ser negociado",
+        "Próxima conversa ou decisão"
+      ],
+      "day": 17
+    },
+    {
+      "title": "Dia 18 — Prepare o primeiro passo de amanhã",
+      "body": "Deixar uma referência pode reduzir o esforço de lembrar onde você parou. Preparar não significa trabalhar antecipadamente até esgotar o tempo de descanso. Uma nota objetiva pode ser suficiente para que o próximo começo seja reconhecível.\n\n## Experimente hoje\n\nAo encerrar a prioridade, escreva o próximo passo, onde estão os materiais e qualquer informação pendente. Pare depois dessa preparação. Amanhã, confira se o plano ainda faz sentido antes de executá-lo.\n\n## Um exemplo possível\n\nAo terminar uma leitura, Nara marca o parágrafo seguinte e anota a pergunta que deseja responder. Não precisa ler outro capítulo para considerar o dia bem encerrado.",
+      "fields": [
+        "Onde encerrei hoje",
+        "Próximo passo sugerido",
+        "Material ou informação necessários",
+        "O que preciso conferir amanhã"
+      ],
+      "day": 18
+    },
+    {
+      "title": "Dia 19 — Reconheça um avanço concreto",
+      "body": "Avanço não precisa ser uma mudança total de comportamento. Pode ser reconhecer um obstáculo mais cedo, delimitar melhor uma tarefa ou voltar depois de uma pausa. Procure um exemplo nos registros, sem transformar a prática em uma comparação com a rotina de outra pessoa.\n\n## Experimente hoje\n\nEscolha uma situação do começo do percurso e uma situação recente. Descreva o que mudou e o que continua difícil. Se não perceber mudança, registre isso com honestidade: a informação também ajuda a decidir o que fazer depois.\n\n## Um exemplo possível\n\nNo início, Alice escrevia “resolver trabalho”. Agora consegue escolher um documento e definir como saberá que terminou. Ainda encontra interrupções, mas sabe identificar uma delas.",
+      "fields": [
+        "Um exemplo do começo",
+        "Um exemplo recente",
+        "Mudança que consigo descrever",
+        "Dificuldade que permanece"
+      ],
+      "day": 19
+    },
+    {
+      "title": "Dia 20 — Escolha o que deseja manter",
+      "body": "Nem todas as atividades deste percurso precisam continuar. Um conjunto pequeno de práticas úteis costuma ser mais fácil de compreender e revisar do que uma lista de regras acumuladas. A escolha deve considerar o benefício percebido e o esforço necessário no seu contexto.\n\n## Experimente hoje\n\nSelecione uma prática para manter, uma para adaptar e uma para deixar de lado. Escreva em que situação a primeira será usada. Se desejar manter várias, escolha qual terá prioridade quando não houver tempo para todas.\n\n## Um exemplo possível\n\nBruno mantém a anotação do próximo passo, adapta o horário fixo para um contexto mais flexível e deixa de usar uma lista longa que não ajudou. Sua rotina não precisa reproduzir todas as páginas do caderno.",
+      "fields": [
+        "O que quero manter",
+        "O que quero adaptar",
+        "O que vou deixar de lado",
+        "Quando vou usar a prática escolhida"
+      ],
+      "day": 20
+    },
+    {
+      "title": "Dia 21 — Escreva seu plano de continuidade",
+      "body": "O fim de um percurso pode ser o começo de uma forma mais simples de acompanhar a vida cotidiana. Você não precisa repetir os 21 dias sem interrupção. Pode manter uma revisão semanal e voltar a uma atividade específica quando uma dificuldade reaparecer.\n\n## Experimente hoje\n\nEscreva um plano para a próxima semana com uma prioridade de atenção, uma prática escolhida e um momento de revisão. Inclua uma maneira de retomar após pausa. O plano deve continuar útil mesmo que um dos dias não aconteça como previsto.\n\n## Um exemplo possível\n\nSofia escolhe manter o registro de uma prioridade nos dias de trabalho e revisar a semana no domingo, quando possível. Se perder alguns registros, vai começar pelo próximo passo disponível, sem completar páginas antigas por obrigação.",
+      "fields": [
+        "Minha prioridade de continuidade",
+        "Prática que vou manter",
+        "Momento possível de revisão",
+        "Como vou retomar depois de uma pausa"
+      ],
+      "day": 21
+    },
+    {
+      "title": "Um caderno para voltar",
+      "body": "Guarde uma referência simples do que ajudou. Você pode voltar ao dia 4 para dividir um projeto, ao dia 10 para preparar um acordo ou ao dia 13 para retomar. Não há necessidade de seguir sempre a mesma sequência.\n\nAo usar o complemento digital, exporte seus registros antes de limpar os dados do navegador ou mudar de aparelho. O arquivo exportado contém informações pessoais escritas por você; escolha onde guardá-lo. A exportação não envia seus registros a outra pessoa.\n\nSe este material não atende ao que você precisa, reconhecer esse limite também é uma decisão válida. Planejamento é uma ferramenta, e não uma medida do seu valor. Para dificuldades persistentes ou sofrimento, considere apoio qualificado e recursos disponíveis no seu contexto.",
+      "fields": []
+    }
+  ]
+}

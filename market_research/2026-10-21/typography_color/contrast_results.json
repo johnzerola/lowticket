@@ -1,0 +1,31 @@
+{
+  "method": "WCAG sRGB relative luminance",
+  "scope": "Opaque token pairs, not full rendered artwork",
+  "results": [
+    {
+      "role": "Texto principal da capa",
+      "foreground": "ivory",
+      "background": "navy",
+      "minimum": 4.5,
+      "ratio": 13.159196889978318,
+      "passes": true
+    },
+    {
+      "role": "Texto do selo cobre",
+      "foreground": "navy",
+      "background": "copper",
+      "minimum": 4.5,
+      "ratio": 4.578185597906465,
+      "passes": true
+    },
+    {
+      "role": "Texto de leitura interna",
+      "foreground": "ink",
+      "background": "ivory",
+      "minimum": 4.5,
+      "ratio": 11.638922083717333,
+      "passes": true
+    }
+  ],
+  "restricted_pair_ratio": 2.8743257800635735
+}

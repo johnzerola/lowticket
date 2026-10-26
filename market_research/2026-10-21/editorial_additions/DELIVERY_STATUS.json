@@ -1,0 +1,34 @@
+{
+  "requested_repositories": 35,
+  "source_snapshots_available": 28,
+  "snapshots_newly_downloaded": 23,
+  "documentation_only": 7,
+  "skills_total": 42,
+  "new_official_skills": [
+    "canvas-design",
+    "frontend-design",
+    "theme-factory"
+  ],
+  "new_original_skill": "brandos-editorial-toolchain",
+  "typst": "0.15.1",
+  "epubcheck": "5.4.0",
+  "markitdown": "0.1.9",
+  "weasyprint": "66.0",
+  "editorial_mcp_runtime": {
+    "status": "passed",
+    "initialized": true,
+    "tools": [
+      "get_sample_build_report",
+      "read_sample_docx_as_markdown",
+      "export_rotina21_sample"
+    ],
+    "read_calls_checked": 2,
+    "export_calls_checked": 1,
+    "export_backend": "PDF/DOCX/EPUB generated through MCP",
+    "cloud_accounts_connected": false
+  },
+  "artifact_checks": "artifact_checks.json",
+  "cloud_accounts_connected": false,
+  "manuscript_completed": false,
+  "pdf_visual_review": "one representative interior page; full per-page visual review outstanding"
+}

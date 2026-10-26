@@ -1,0 +1,271 @@
+{
+  "date": "2026-10-21",
+  "items": [
+    {
+      "request": "GSAP",
+      "repository": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "status": "local_runtime_existing + new_skill",
+      "note": "GSAP 3.14.2 no vídeo HyperFrames. Skill brandos-gsap própria; licença Standard, não MIT."
+    },
+    {
+      "request": "Design DNA",
+      "repository": null,
+      "url": null,
+      "status": "new_local_method",
+      "note": "Skill brandos-design-dna e DNA JSON do Rotina21. Nome externo ambíguo; busca encontrou vários projetos de apresentações."
+    },
+    {
+      "request": "Motion design",
+      "repository": null,
+      "url": null,
+      "status": "new_local_skill",
+      "note": "brandos-motion-design + design/MOTION.md; sem instalar bibliotecas redundantes."
+    },
+    {
+      "request": "Genjutsu",
+      "repository": "AThevon/genjutsu",
+      "url": "https://github.com/AThevon/genjutsu",
+      "status": "identity_found_download_unavailable",
+      "note": "Busca confirma projeto de motion/design. Não confundir com substituição de rostos em vídeos. Download não concluído; licença não verificada."
+    },
+    {
+      "request": "Three.js",
+      "repository": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "status": "new_local_skill_source_unavailable",
+      "note": "Commit identificado, arquivos de código/licença não recuperados nesta rodada. brandos-threejs é skill própria; sem runtime instalado."
+    },
+    {
+      "request": "Firecrawl / scraper",
+      "repository": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "status": "readme_reviewed_not_installed",
+      "note": "README fixado informa AGPL-3.0 no núcleo e MIT em partes; MCP/API sem chave/conexão. Não executar instrução de criar conta do README."
+    },
+    {
+      "request": "Firecrawl MCP",
+      "repository": "firecrawl/firecrawl-mcp-server",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "status": "download_unavailable",
+      "note": "Git retornou 503. Nenhum runtime ou chave instalado; usar navegador já testado para pesquisa pública."
+    },
+    {
+      "request": "Theme factory",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "status": "source_unavailable",
+      "note": "Identidade do catálogo confirmada; skill específica/licença não recuperadas. Não copiada como oficial."
+    },
+    {
+      "request": "Market research reports",
+      "repository": null,
+      "url": null,
+      "status": "new_local_skill",
+      "note": "brandos-marketing-reports e relatórios existentes com fontes, país, idioma e limites."
+    },
+    {
+      "request": "Brand voice",
+      "repository": null,
+      "url": null,
+      "status": "new_local_skill",
+      "note": "brandos-brand-voice + design/BRAND_VOICE.md; referência MIT de copywriting preservada."
+    },
+    {
+      "request": "Serena",
+      "repository": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "status": "source_download_failed",
+      "note": "Commit identificado. Sem runtime. Serve análise/edição de código; não gerencia contas de anúncios."
+    },
+    {
+      "request": "Context7",
+      "repository": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "status": "configuration_example_only",
+      "note": "README e LICENSE MIT recuperados; download e consulta npm 503. Endpoint oficial preparado desativado; não inicializado."
+    },
+    {
+      "request": "Frontend design",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "status": "own_skill_added_official_pending",
+      "note": "brandos-frontend-design é própria. Skill oficial frontend-design não baixada nem atribuída ao BrandOS."
+    },
+    {
+      "request": "Playwright agent / Codex",
+      "repository": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "status": "existing_runtime_tested",
+      "note": "MCP 0.0.83 já testado; não conecta automaticamente navegador do PC. Codex é o agente desta sessão."
+    },
+    {
+      "request": "Agent Reach",
+      "repository": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "status": "source_download_failed",
+      "note": "Commit identificado; README/licença indisponíveis. Sem instalador, cookies ou runtime executados."
+    },
+    {
+      "request": "Scrollcraft",
+      "repository": "singhharsh1708/scrollcraft",
+      "url": "https://github.com/singhharsh1708/scrollcraft",
+      "status": "candidate_identity_found",
+      "note": "Busca encontrou este editor de sites com scroll e outros homônimos. Sem licença/fonte recuperada; confirmar identidade antes de ativar."
+    },
+    {
+      "request": "Web design / agent skills",
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "status": "source_unavailable",
+      "note": "Candidato conhecido para web design/revisão; sem cópia ativa ou auditoria de código concluída."
+    },
+    {
+      "request": "Open SEO",
+      "repository": null,
+      "url": null,
+      "status": "ambiguous",
+      "note": "Busca encontrou vários pacotes SEO, sem identidade única. brandos-seo-blog existente atende o fluxo; não inventar um projeto oficial."
+    },
+    {
+      "request": "Humanizer",
+      "repository": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "status": "installed_from_existing_pinned_source",
+      "note": "Skill oficial MIT copiada para .agents/skills/humanizer com licença/proveniência. Não é detector de IA."
+    },
+    {
+      "request": "Copywriting",
+      "repository": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "status": "reference_installed",
+      "note": "Referência MIT fixada já disponível, incorporada sob brandos-brand-voice; procedimento ativo é próprio."
+    },
+    {
+      "request": "Open generative AI",
+      "repository": null,
+      "url": null,
+      "status": "ambiguous_existing_native_images",
+      "note": "Não identifica repositório único. Ferramenta nativa de imagens já foi usada na capa; nenhuma nova integração paga criada."
+    },
+    {
+      "request": "Camofox browser",
+      "repository": "jo-inc/camofox-browser",
+      "url": "https://github.com/jo-inc/camofox-browser",
+      "status": "candidate_unverified",
+      "note": "URL candidata não recuperada; sem licença ou execução verificadas. Não substituir acesso público autorizado por evasão de controles."
+    },
+    {
+      "request": "DESIGN.md",
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "status": "local_document_existing_external_pending",
+      "note": "design/DESIGN.md já existe; catálogo externo não recuperado. Documento de especificação não é um servidor MCP."
+    },
+    {
+      "request": "Jiro",
+      "repository": null,
+      "url": null,
+      "status": "ambiguous",
+      "note": "Busca jiro design skill sem resultado específico. Não instalar homônimo sem URL."
+    },
+    {
+      "request": "Anime.js",
+      "repository": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "status": "readme_reviewed_download_failed",
+      "note": "Commit e README registrados; fonte integral/licença não recuperadas nesta rodada. Alternativa, não novo runtime."
+    },
+    {
+      "request": "Motion Primitives",
+      "repository": "ibelick/motion-primitives",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "status": "readme_reviewed_download_failed",
+      "note": "README declara MIT; React + Motion. Não inserido no Astro sem necessidade."
+    },
+    {
+      "request": "Microkit UI",
+      "repository": null,
+      "url": null,
+      "status": "ambiguous",
+      "note": "Busca exata sem resultado identificável; não confundir com kits de microcontroladores."
+    },
+    {
+      "request": "Liquid glass",
+      "repository": null,
+      "url": null,
+      "status": "local_design_guidance",
+      "note": "Efeito visual, não projeto único. Regras de contraste/fallback em design/MOTION.md; não aplicado indiscriminadamente."
+    },
+    {
+      "request": "Uiverse",
+      "repository": "uiverse-io/galaxy",
+      "url": "https://github.com/uiverse-io/galaxy",
+      "status": "commit_identified_docs_unavailable",
+      "note": "Coleção de componentes; sem runtime ou componentes copiados. Conferir licença por ativo antes de incorporar."
+    },
+    {
+      "request": "3dicons",
+      "repository": "realvjy/3dicons",
+      "url": "https://github.com/realvjy/3dicons",
+      "status": "candidate_unverified",
+      "note": "URL candidata não recuperada. Não afirmar licença comercial nem copiar ativos sem verificação."
+    },
+    {
+      "request": "Kitbitz",
+      "repository": null,
+      "url": null,
+      "status": "ambiguous",
+      "note": "Busca retornou goodys-svg-drop, editor com elementos Kitbitz; insuficiente para identificar o kit pretendido."
+    },
+    {
+      "request": "Paperclip",
+      "repository": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "status": "existing_runtime_tested",
+      "note": "Instalação local e backlog já preparados; sem modelos/agentes conectados. Não equivale a campanhas autônomas ativas."
+    },
+    {
+      "request": "OpenMAIC",
+      "repository": "THU-MAIC/OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "status": "identity_found_download_unavailable",
+      "note": "Busca confirma sala de aula interativa multiagente; não é gerenciador de mídia. Sem runtime/modelos conectados."
+    },
+    {
+      "request": "MCP de tráfego Meta",
+      "repository": "pipeboard-co/meta-ads-mcp",
+      "url": "https://github.com/pipeboard-co/meta-ads-mcp",
+      "status": "not_connected_license_review_needed",
+      "note": "Commit identificado; docs atuais não recuperados. Avaliação anterior apontou BSL-1.1: conferir termos antes de uso comercial."
+    },
+    {
+      "request": "MetaDS / proteção de operações",
+      "repository": "codegobrrrr9/metads-handbrake",
+      "url": "https://github.com/codegobrrrr9/metads-handbrake",
+      "status": "prior_research_not_connected",
+      "note": "Referência anterior, não MCP ativo. Auditoria atual indisponível; sem hooks globais."
+    },
+    {
+      "request": "Biblioteca de anúncios MCP",
+      "repository": "thenavidm/facebook-ad-library-mcp-cli",
+      "url": "https://github.com/thenavidm/facebook-ad-library-mcp-cli",
+      "status": "prior_research_not_connected",
+      "note": "Alternativa avaliada antes, sem runtime novo. Não revela receita/ROI privado."
+    },
+    {
+      "request": "Gestão de campanha / MCP BrandOS",
+      "repository": null,
+      "url": null,
+      "status": "new_local_mcp",
+      "note": "factory.marketing_mcp: três ferramentas locais read-only para rascunhos, economia unitária e índice de pesquisa. Sem transporte Meta."
+    },
+    {
+      "request": "Neuromarketing / psicologia / vieses / economia comportamental",
+      "repository": null,
+      "url": null,
+      "status": "new_local_skill",
+      "note": "brandos-consumer-psychology + docs/CONSUMER_BEHAVIOR.md. Referência profissional MIT; sem alegar revisão científica concluída."
+    }
+  ]
+}

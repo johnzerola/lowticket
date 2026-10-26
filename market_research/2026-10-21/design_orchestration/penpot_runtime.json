@@ -1,0 +1,14 @@
+{
+  "package": "@penpot/mcp@2.15.4",
+  "endpoint": "http://127.0.0.1:4401/mcp",
+  "initialize_ok": true,
+  "tools": [
+    "execute_code",
+    "high_level_overview",
+    "penpot_api_info",
+    "export_shape",
+    "import_image"
+  ],
+  "design_file_connected": false,
+  "design_operations_executed": false
+}

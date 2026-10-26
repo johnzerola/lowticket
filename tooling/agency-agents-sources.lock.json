@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "repository": "msitarzewski/agency-agents",
+      "commit": "4e3ac3ca6604c75113f52c695dbddcc7af928b46",
+      "archive_url": "https://codeload.github.com/msitarzewski/agency-agents/tar.gz/4e3ac3ca6604c75113f52c695dbddcc7af928b46",
+      "source_path": ".data/vendor/msitarzewski--agency-agents-4e3ac3ca6604c75113f52c695dbddcc7af928b46",
+      "archive_path": ".data/vendor/msitarzewski--agency-agents-4e3ac3ca6604c75113f52c695dbddcc7af928b46.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "67e79b67a0c2f2a60238ea171949e1f045065accb7b06773c13666f3d464fb25",
+      "archive_bytes": 1675027,
+      "file_count": 383,
+      "downloaded_at": "2026-10-21T23:59:34.689120+00:00",
+      "status": "downloaded"
+    }
+  ]
+}

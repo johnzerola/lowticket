@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "note": "Source snapshots only. Article corpus licenses are per article, not covered by repository MIT license.",
+  "sources": [
+    {
+      "repository": "MADEVAL/MindFluence",
+      "commit": "da1ba8997aafad708188bab19069904fa40fc477",
+      "archive_url": "https://codeload.github.com/MADEVAL/MindFluence/tar.gz/da1ba8997aafad708188bab19069904fa40fc477",
+      "source_path": ".data/vendor/MADEVAL--MindFluence-da1ba8997aafad708188bab19069904fa40fc477",
+      "archive_path": ".data/vendor/MADEVAL--MindFluence-da1ba8997aafad708188bab19069904fa40fc477.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "cd4ea0e61f3b102152752e7fc17bbffb8e090dfcb12c483d9ebcd3a6508e3515",
+      "archive_bytes": 124744,
+      "file_count": 29,
+      "downloaded_at": "2026-10-22T00:25:35.824277+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "giladenterprises/neuro-marketing-skill",
+      "commit": "c2f7147fa2d56c56454cfc3058b7065c53c06d3a",
+      "archive_url": "https://codeload.github.com/giladenterprises/neuro-marketing-skill/tar.gz/c2f7147fa2d56c56454cfc3058b7065c53c06d3a",
+      "source_path": ".data/vendor/giladenterprises--neuro-marketing-skill-c2f7147fa2d56c56454cfc3058b7065c53c06d3a",
+      "archive_path": ".data/vendor/giladenterprises--neuro-marketing-skill-c2f7147fa2d56c56454cfc3058b7065c53c06d3a.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "e5efe1a575ca5851ae860f910f8db1996e59ded490cf32872e1ebd16884f4192",
+      "archive_bytes": 9561210,
+      "file_count": 15,
+      "downloaded_at": "2026-10-22T00:25:36.564428+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "budaykumar754/behavioral-economics-ux",
+      "commit": "48da15a581c5c083e0f05eb03bd37eda90be2a69",
+      "archive_url": "https://codeload.github.com/budaykumar754/behavioral-economics-ux/tar.gz/48da15a581c5c083e0f05eb03bd37eda90be2a69",
+      "source_path": ".data/vendor/budaykumar754--behavioral-economics-ux-48da15a581c5c083e0f05eb03bd37eda90be2a69",
+      "archive_path": ".data/vendor/budaykumar754--behavioral-economics-ux-48da15a581c5c083e0f05eb03bd37eda90be2a69.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "cb056c7f6d2753fc610765e5af5ee4855c183084d78f7caf2fbe168316ccfe48",
+      "archive_bytes": 11697,
+      "file_count": 7,
+      "downloaded_at": "2026-10-22T00:25:35.720429+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "mikusnuz/meta-ads-mcp",
+      "commit": "ccb44893acbe860b3b4d239de9ea829b75e50d9b",
+      "archive_url": "https://codeload.github.com/mikusnuz/meta-ads-mcp/tar.gz/ccb44893acbe860b3b4d239de9ea829b75e50d9b",
+      "source_path": ".data/vendor/mikusnuz--meta-ads-mcp-ccb44893acbe860b3b4d239de9ea829b75e50d9b",
+      "archive_path": ".data/vendor/mikusnuz--meta-ads-mcp-ccb44893acbe860b3b4d239de9ea829b75e50d9b.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "9a93f030326765edc102d99e3293ae00b8130e24ebf340b021318057d6eaea1f",
+      "archive_bytes": 61037,
+      "file_count": 49,
+      "downloaded_at": "2026-10-22T00:25:36.096177+00:00",
+      "status": "downloaded"
+    },
+    {
+      "repository": "Dataslayer-AI/Marketing-skills",
+      "commit": "b12f0b93db3401f45e58f2e3d092cff50c615b86",
+      "archive_url": "https://codeload.github.com/Dataslayer-AI/Marketing-skills/tar.gz/b12f0b93db3401f45e58f2e3d092cff50c615b86",
+      "source_path": ".data/vendor/Dataslayer-AI--Marketing-skills-b12f0b93db3401f45e58f2e3d092cff50c615b86",
+      "archive_path": ".data/vendor/Dataslayer-AI--Marketing-skills-b12f0b93db3401f45e58f2e3d092cff50c615b86.tar.gz",
+      "dependencies_installed": false,
+      "executed": false,
+      "archive_sha256": "6c059393a1240356ecf38827432c49566058200b14f3c13258707b6c6691c73b",
+      "archive_bytes": 364957,
+      "file_count": 38,
+      "downloaded_at": "2026-10-22T00:25:36.160090+00:00",
+      "status": "downloaded"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import {articles,products} from '../../data';
+export function getStaticPaths(){return articles.map(article=>({params:{slug:article.slug},props:{article}}));}
+const {article:a}=Astro.props;const product=products.find(p=>p.slug===a.product);
+---
+<Base title={`${a.title} — BrandOS`} description={a.description}><article class="article"><a href="/blog/">← Blog</a><p class="eyebrow">Rascunho editorial · Revisão pendente</p><h1>{a.title}</h1><p class="lead">{a.description}</p>{a.sections.map(s=><section><h2>{s.heading}</h2><p>{s.text}</p></section>)}<aside class="notice">Produto relacionado em desenvolvimento: <a href={`/produto/${product.slug}/`}>{product.name}</a>.</aside></article></Base>

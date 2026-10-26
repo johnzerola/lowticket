@@ -1,0 +1,175 @@
+{
+  "slug": "cada-crianca",
+  "title": "Cada Criança, Um Caminho",
+  "subtitle": "Apoio cotidiano para crianças com TDAH ou autismo: família e escola",
+  "kind": "education",
+  "theme": {
+    "ink": "#49384F",
+    "paper": "#FAF4E9",
+    "accent": "#276765",
+    "heading_font": "DejaVu Serif"
+  },
+  "validation": "Guia educativo para adultos que acompanham crianças aproximadamente entre 3 e 12 anos. TDAH e autismo são condições distintas e podem coexistir. O material não faz rastreio, diagnóstico ou prescrição. Revisão especializada e teste com famílias, crianças e educadores ainda pendentes.",
+  "planner_fields": [
+    "Interesses e forma de comunicação preferida, sem identificação",
+    "Situação concreta em que precisamos de apoio",
+    "Uma adaptação escolhida com a criança",
+    "Combinado entre família e escola e momento de revisar"
+  ],
+  "chapters": [
+    {
+      "title": "A criança vem antes do rótulo",
+      "body": "Este guia se destina a adultos que acompanham crianças da pré-escola e dos primeiros anos escolares, aproximadamente entre 3 e 12 anos. As propostas precisam acompanhar a comunicação, o desenvolvimento e a realidade de cada criança. A idade indicada não serve para estabelecer um diagnóstico. O guia do recém-nascido é um material separado, com outros cuidados.\n\nTDAH é a sigla de transtorno do déficit de atenção com hiperatividade. Autismo também é chamado de transtorno do espectro autista, ou TEA. São condições distintas, que podem coexistir. Uma dificuldade de atenção não basta para concluir TDAH; um interesse intenso ou uma preferência por brincar sozinho não confirma autismo. A avaliação reúne informações do desenvolvimento, do cotidiano e de diferentes contextos, por profissionais habilitados. [E1, E3, E4]\n\nVamos falar de necessidades de apoio, barreiras e participação. Algumas pessoas preferem “criança autista”; outras, “criança com autismo”. Respeite a preferência da pessoa e da família, preservando a voz da criança conforme ela puder se expressar. O objetivo das atividades é facilitar comunicação, segurança e aprendizagem, sem prometer que todas as crianças passarão a agir da mesma maneira.",
+      "fields": [
+        "Uma força ou interesse que reconheço",
+        "Uma situação em que a criança precisa de apoio"
+      ]
+    },
+    {
+      "title": "TDAH: apoios para atenção e organização",
+      "body": "No TDAH, dificuldades persistentes de atenção, impulsividade e/ou atividade podem interferir na vida diária. A forma de apresentação varia. Uma criança pode parecer muito inquieta; outra pode perder etapas de uma instrução e passar despercebida. Cansaço, ansiedade, dificuldades de aprendizagem e outras condições também precisam ser considerados na avaliação. [E1, E4]\n\nEm casa ou na escola, experimente uma instrução curta, material já separado e uma referência visível de onde começar. Pergunte o que ajuda e observe uma mudança por vez. Permitir movimento, reduzir distrações e dividir tarefas são possibilidades, com utilidade variável conforme a criança. Acomodação não é garantia universal. [E2]\n\n**Exemplo fictício, anos iniciais:** em vez de “arrume tudo para estudar”, o adulto combina “coloque o caderno na mesa”. Depois confere se a criança sabe qual página abrir. Na pré-escola, a mesma ideia pode ser oferecer um objeto por vez na brincadeira, com apoio próximo e pausas.\n\nTDAH não se resolve com bronca ou força de vontade. Programas de orientação e treinamento de responsáveis, apoio escolar e tratamentos clínicos têm papéis que dependem da idade e da avaliação. Este livro oferece organização cotidiana, sem substituir esses cuidados. [E1]",
+      "fields": [
+        "Etapa que costuma se perder",
+        "Primeira instrução que vamos simplificar"
+      ]
+    },
+    {
+      "title": "Autismo: compreender comunicação e ambiente",
+      "body": "Crianças autistas podem apresentar diferenças na comunicação, interação, interesses e processamento sensorial, com necessidades de apoio muito diversas. Algumas falam bastante; outras usam gestos, imagens, escrita ou comunicação aumentativa e alternativa. Falar não informa sozinho quanto a pessoa compreende ou qual apoio precisa. [E3, E5]\n\nProcure saber como a criança expressa escolha, desconforto, recusa e pedido de ajuda. Observe se o ruído, a luz, o tempo de espera ou uma mudança inesperada dificulta sua participação. Recursos visuais e ajustes do espaço podem ajudar quando fazem sentido para ela. [E3, seção 1.1.9]\n\n**Exemplo fictício:** uma criança cobre os ouvidos ao entrar no refeitório. O adulto verifica o barulho e combina um lugar menos movimentado, em vez de interpretar o gesto como provocação. A criança pode aceitar ou indicar outra preferência. O ajuste precisa ser revisto se aumentar desconforto ou isolamento.\n\nNão exija contato visual como prova de atenção e não retire movimentos repetitivos inofensivos apenas para tornar a aparência mais típica. Apoios devem favorecer bem-estar, autonomia e acesso ao convívio. Dor, dificuldade de sono ou mudança de comportamento também merecem avaliação; não atribua tudo ao autismo. [E3]",
+      "fields": [
+        "Como a criança mostra desconforto",
+        "Uma barreira do ambiente a investigar"
+      ]
+    },
+    {
+      "title": "Observar sem fazer diagnóstico",
+      "body": "Escolha uma situação específica e descreva o que alguém poderia ver ou ouvir. “Na hora de copiar três linhas, levantou duas vezes e disse que a mão doía” é mais útil que “não quer nada”. A descrição abre espaço para verificar dor, exigência motora, compreensão da tarefa e ambiente.\n\nRegistre o que aconteceu antes, como a criança se comunicou e o que mudou depois de um apoio. Não é preciso vigiar todos os comportamentos nem contar cada movimento. Um registro breve ajuda a levar uma pergunta concreta a professores e profissionais. [E2, E3]\n\nInclua o que a própria criança relata. Pergunte de modo acessível: “O que ficou difícil?”, “Quer mostrar?”, “Qual destas opções ajuda?” Se ela usa outro sistema de comunicação, mantenha-o disponível. Silêncio ou ausência de fala não equivalem a concordância.\n\nPerda de habilidades que já existiam, mudança importante e persistente, dor, dificuldades de alimentação ou sono e prejuízo que preocupa justificam avaliação. Diante de perigo imediato, lesão grave, dificuldade para respirar ou risco de autoagressão, procure urgência; no Brasil, SAMU 192 em emergência. Nenhuma ficha deste livro interpreta sinais como diagnóstico nem substitui atendimento.",
+      "fields": [
+        "Situação observável, sem nome completo",
+        "O que a criança comunicou",
+        "Pergunta para a equipe"
+      ]
+    },
+    {
+      "title": "Conhecer interesses e possibilidades de escolha",
+      "body": "Comece pelo que a criança gosta e consegue fazer com conforto. Ela pode gostar de trens e preferir desenhar a brincar com miniaturas; pode gostar de histórias e precisar de uma forma diferente de acompanhar a leitura. Um interesse não precisa virar prêmio condicionado a obedecer.\n\nOfereça escolhas verdadeiras e manejáveis. “Quer começar desenhando ou escolhendo as figuras?” dá duas possibilidades que o adulto pode cumprir. Evite perguntar se quer fazer algo quando a única resposta aceita é sim. Em tarefas necessárias, explique o motivo e ofereça escolha sobre como participar, sem ameaças.\n\n**Pré-escola:** separar dois materiais seguros e deixar a criança indicar qual usar, pelo gesto, olhar espontâneo, fala ou seu recurso habitual. **Anos escolares:** combinar se prefere responder por escrito, oralmente ou com apoio visual, quando a tarefa e os acordos pedagógicos permitirem.\n\nRegistre também o que ela prefere não fazer e por quê, quando for possível compreender. Interesses e limites mudam. A participação na decisão deve continuar ao longo do tempo, conforme recomenda o NICE para o cuidado de crianças autistas. Não presuma que uma escolha feita uma vez vale para todas as situações. [E3, seção 1.1.13]",
+      "fields": [
+        "Interesse atual",
+        "Duas opções reais para oferecer",
+        "Como a criança poderá escolher"
+      ]
+    },
+    {
+      "title": "Comunicar uma instrução de cada vez",
+      "body": "Aproxime-se de forma respeitosa e verifique se é um momento possível. Diga a ação com palavras concretas: “guarde o lápis nesta caixa”. Evite várias ordens na mesma frase, perguntas vagas ou ironia. Dê tempo para processar e responder, sem repetir mais alto a cada segundo. [E2, E3]\n\nSe a criança não começar, confira se entendeu a palavra, localizou o material e consegue executar o movimento. Mostre a primeira etapa ou use um apoio visual significativo. Pergunte se quer ajuda; sempre que possível, prefira demonstrar a conduzir fisicamente o corpo dela.\n\nComunicação aumentativa e alternativa, também chamada CAA, inclui recursos que complementam ou substituem a fala conforme a necessidade. O sistema individual deve ser planejado com profissionais e pessoas que conhecem a criança. Não retire pranchas ou dispositivos de comunicação como castigo. [E5]\n\n**Exemplo fictício:** a professora diz “vamos começar”, mas a criança não sabe qual material usar. Ela troca por “pegue a folha com seu desenho” e aponta o local. Se ainda houver dificuldade, verifica a compreensão e a proposta, sem concluir que a criança está desafiando. Entender uma instrução não exige olhar nos olhos.",
+      "fields": [
+        "Instrução longa que vou simplificar",
+        "Palavra ou imagem que faz sentido para a criança"
+      ]
+    },
+    {
+      "title": "Rotina visual com espaço para mudar",
+      "body": "Uma rotina visual pode usar objetos, desenhos, fotografias ou palavras, conforme o que a criança compreende. Ela serve para antecipar o que vem a seguir e permitir consulta, sem exigir uma agenda cheia. Um painel com informação demais pode criar outra barreira. [E2, E3]\n\nPara começar, escolha dois ou três momentos conhecidos. Por exemplo: “chegar, guardar a mochila, escolher uma atividade”. Mostre a sequência e confira se os símbolos são reconhecidos. A criança pode apontar, mover um cartão ou apenas consultar. Não é obrigatório completar todas as etapas da mesma forma todos os dias.\n\nInclua uma maneira de representar mudança ou pausa. Se o passeio for cancelado, explique com antecedência quando possível e mostre a alternativa. Reconheça a frustração; anunciar uma mudança não garante que ela será fácil.\n\n**Exemplo fictício:** na pré-escola, uma foto do parque é substituída por desenho de brincadeira interna porque está chovendo. O adulto avisa, oferece duas atividades possíveis e acompanha a transição. Nos anos escolares, uma lista curta na agenda pode cumprir a mesma função. Evite usar relógios ou contagens regressivas se eles aumentarem ansiedade; escolha o recurso com a criança.",
+      "fields": [
+        "Sequência curta que vamos mostrar",
+        "Como representar uma mudança",
+        "Sinal acessível de pausa"
+      ]
+    },
+    {
+      "title": "Transições: encerrar e começar com apoio",
+      "body": "Sair de uma atividade interessante para outra pode exigir ajuda, especialmente quando a próxima etapa está pouco clara. Antecipe a mudança com uma referência que faça sentido: “vamos guardar depois desta parte” ou um aviso visual combinado. Nem toda criança compreende minutos da mesma maneira. [E2, E3]\n\nAjude a preservar o ponto de retorno. Uma foto de uma construção, uma marca no desenho ou uma nota sobre onde parou pode ser útil, com consentimento. Explique o destino do material para evitar que guardar pareça perder o que estava fazendo.\n\nSe a transição travar, verifique cansaço, fome, ruído, dificuldade da próxima tarefa e compreensão do aviso. Em vez de acumular ordens, reduza a fala e ofereça um primeiro passo viável. A criança pode precisar de mais tempo ou de uma adaptação diferente.\n\n**Exemplo fictício:** ao sair da biblioteca, uma criança quer terminar o livro. A professora marca a página, combina onde ele ficará e oferece levar a ficha até a porta. O apoio não depende de ameaçar retirar a biblioteca no dia seguinte. Depois, a equipe revê se o tempo de leitura e o aviso foram adequados. Uma transição difícil informa algo sobre a situação; não define o caráter da criança.",
+      "fields": [
+        "Transição que costuma ser difícil",
+        "Aviso que a criança compreende",
+        "Como preservar o ponto de retorno"
+      ]
+    },
+    {
+      "title": "Aprender em etapas e poder se mover",
+      "body": "Divida uma tarefa longa em partes com começo e fim reconhecíveis. Mostre apenas a etapa necessária naquele momento quando isso reduzir a confusão. Confira se a divisão mantém o objetivo pedagógico e se a criança consegue demonstrar o que sabe por um meio acessível. [E2]\n\n**Pré-escola:** numa atividade de colagem, o adulto pode separar poucos materiais e demonstrar uma ação, permitindo exploração e pausa. **Anos escolares:** em uma folha com muitas questões, a professora pode apresentar um grupo menor por vez e combinar como pedir esclarecimento. Não existe um número universal de minutos de atenção válido para todas as crianças.\n\nPausas e oportunidades de movimento podem fazer parte do planejamento. Elas não devem ser retiradas como punição. Algumas crianças aprendem melhor mudando de posição ou manipulando um objeto seguro; para outras isso distrai. Observe junto com elas, sem impor um acessório por causa do diagnóstico. [E2]\n\nDê retorno concreto: “você encontrou os dois materiais que faltavam” informa mais que elogios genéricos. A aprendizagem precisa ser revisada por educadores, sobretudo quando há dificuldade persistente de leitura, escrita ou matemática. Reduzir uma folha não substitui ensino adequado nem avaliação das barreiras.",
+      "fields": [
+        "Objetivo de aprendizagem",
+        "Primeira etapa acessível",
+        "Pausa ou movimento que vamos combinar"
+      ]
+    },
+    {
+      "title": "Ajustes sensoriais sem uma receita única",
+      "body": "Barulho, claridade, cheiros, tecidos e proximidade física podem ser vividos de maneiras diferentes. Observe o que a criança relata e em quais situações aparece desconforto. Um recurso útil para uma pessoa pode ser desagradável para outra. Ajustes do ambiente devem respeitar essas diferenças. [E3, seção 1.1.9]\n\nVocê pode testar um lugar menos barulhento, retirar uma luz direta ou oferecer distância durante uma conversa. Mude uma condição possível e veja se a participação fica mais confortável. Registre também quando a tentativa não ajuda. Não provoque desconforto intencional para “acostumar” a criança sem avaliação e acompanhamento adequados.\n\nProtetores de ouvido, objetos de manipulação e outros recursos precisam ser escolhidos com atenção à segurança, à idade e à capacidade de ouvir avisos importantes. Cobertores com peso e equipamentos não são soluções universais nem precisam fazer parte deste guia. Dor, problemas auditivos ou visuais e mudanças novas exigem avaliação, sem atribuição automática à sensibilidade sensorial.\n\n**Exemplo fictício:** uma criança aceita ficar na sala quando pode sentar longe de uma caixa de som. A equipe mantém o acesso à atividade e combina como ela sinaliza se quiser sair por um momento, com supervisão adequada. O objetivo é participação com conforto, sem isolamento obrigatório.",
+      "fields": [
+        "Estímulo ou situação a observar",
+        "Ajuste possível e seguro",
+        "Como saberemos se foi confortável"
+      ]
+    },
+    {
+      "title": "Sobrecarga: reduzir exigências e proteger",
+      "body": "Em uma situação de sobrecarga, a criança pode chorar, gritar, se afastar, ficar imóvel ou perder temporariamente a capacidade de responder como costuma. Evite exigir explicações imediatas. Dor, doença, medo e outras causas também precisam ser consideradas. Não use o rótulo de crise para deixar de avaliar uma alteração importante. [E3, seção 1.4]\n\nReduza ruído, público e fala. Ofereça uma saída para um lugar mais tranquilo quando isso for seguro e aceito, com acompanhamento adequado. Preserve acesso à comunicação e observe distância e toque: algumas crianças querem companhia próxima; outras precisam de espaço. Retire riscos do entorno sem encurralar, trancar ou humilhar.\n\nEste guia não ensina contenção física. Não use punição, ameaça ou exigência de contato visual para interromper a situação. Em risco imediato de lesão grave, dificuldade para respirar ou impossibilidade de manter segurança, peça ajuda de emergência. No Brasil, SAMU 192. Um plano individual para situações recorrentes deve ser construído com profissionais e a escola.\n\nDepois que a criança se recuperar, ofereça descanso e escuta acessível. A equipe pode revisar o que antecedeu a situação e qual apoio faltou. O registro deve servir para prevenir sofrimento, sem expor a criança em vídeos ou transformar o episódio em exemplo público.",
+      "fields": [
+        "Sinais de que precisamos reduzir exigências",
+        "O que costuma acolher, segundo a criança",
+        "Com quem elaborar um plano seguro"
+      ]
+    },
+    {
+      "title": "Brincadeira, convivência e consentimento",
+      "body": "Brincar pode incluir conversar, construir, alinhar, observar, repetir movimentos ou explorar materiais. Conheça o interesse da criança antes de propor outra forma de participação. Entrar na brincadeira exige perceber se ela aceita companhia. Um adulto pode oferecer uma possibilidade e esperar, sem controlar todo o enredo. [E3]\n\nNa escola, combine oportunidades de convívio com acesso a pausas. Não obrigue abraço, toque, apresentação em público ou participação em grupo como prova de socialização. Ensine colegas a respeitar recusas e formas diferentes de comunicação. A responsabilidade por impedir bullying pertence aos adultos e à instituição, sem exigir que a criança esconda suas diferenças.\n\n**Exemplo fictício:** uma criança gosta de organizar carrinhos. Um colega pergunta se pode escolher uma cor para a próxima fila; ela pode aceitar ou recusar. A interação pode ser curta e ainda ter valor. O adulto observa acesso e respeito, em vez de avaliar se a brincadeira parece típica.\n\nSituações de violência, humilhação ou exclusão precisam ser registradas e levadas à coordenação pelos canais adequados. Preserve informações pessoais e procure a rede de proteção quando necessário. Não atribua o problema apenas a uma suposta falta de habilidade social da criança.",
+      "fields": [
+        "Brincadeira que a criança escolhe",
+        "Como ela pode aceitar ou recusar companhia",
+        "Barreira de convivência a conversar com a escola"
+      ]
+    },
+    {
+      "title": "Alimentação, sono e autocuidado",
+      "body": "Dificuldades de sono, alimentação, uso do banheiro e cuidados pessoais merecem acolhimento e investigação quando prejudicam saúde ou participação. Dor, constipação, condições médicas, ansiedade e barreiras sensoriais podem estar envolvidas. Não conclua que uma recusa é teimosia nem atribua tudo a TDAH ou autismo. [E3, E4]\n\nOrganize uma etapa acessível de cada vez e proteja a privacidade. Uma sequência visual pode ajudar a lembrar lavar as mãos; roupas mais fáceis de manejar podem facilitar autonomia. Peça consentimento para ajudar e explique o que vai fazer. Cuidados íntimos exigem proteção e adultos responsáveis, sem exposição para ensinar outras pessoas.\n\nNão force alimentação, não retenha água, comida, banheiro ou comunicação para conseguir uma resposta. Engasgos, perda de peso, ingestão muito restrita ou sofrimento intenso precisam de avaliação. Não inicie dietas de exclusão, suplementos ou medicamentos com promessa de tratar autismo ou TDAH. O NICE não recomenda dietas de exclusão para características centrais do autismo. [E3, seção 1.3.2]\n\nProblemas persistentes de sono devem ser discutidos com a equipe. O guia não recomenda melatonina nem outras substâncias por conta própria. A prioridade é compreender a dificuldade e elaborar um plano individual seguro.",
+      "fields": [
+        "Etapa de autocuidado que precisa de adaptação",
+        "Pergunta sobre saúde para levar à equipe"
+      ]
+    },
+    {
+      "title": "Família e escola: uma reunião com decisões",
+      "body": "Leve uma situação concreta, um interesse da criança e a pergunta que deseja responder. Se houver relatórios profissionais, compartilhe apenas o necessário pelos canais adequados. Uma conversa produtiva termina com um acordo pequeno, quem vai colocá-lo em prática e quando rever. [E1, E2, E3]\n\n**Exemplo fictício:** a família relata sofrimento na chegada. A escola observa barulho e espera no portão. Com participação da criança, combinam um ponto de entrada mais tranquilo, um adulto de referência e uma imagem da primeira atividade. Definem uma data de conversa para verificar conforto e presença, sem estabelecer que ela precisa parar de demonstrar incômodo.\n\nNo Brasil, a Lei 14.254/2021 trata de acompanhamento integral a educandos com dislexia, TDAH ou outro transtorno de aprendizagem, articulando educação e saúde. Consulte o texto e os procedimentos da rede. Ela não significa que todas as condições têm os mesmos critérios de acesso a todo serviço. Direitos relacionados ao autismo e à deficiência têm outros marcos; a orientação individual deve vir dos canais competentes. [E6]\n\nAs páginas do CDC descrevem serviços e leis dos Estados Unidos. As ideias pedagógicas podem informar uma conversa, mas os programas IEP e 504 citados nessas páginas não são nomes de direitos brasileiros. O plano deste livro é um registro de apoio, sem substituir documentos oficiais da escola.",
+      "fields": [
+        "Situação para a reunião",
+        "Acordo, responsável e data de revisão",
+        "Pergunta sobre os recursos da rede"
+      ]
+    },
+    {
+      "title": "Tratamentos e promessas: o que perguntar",
+      "body": "Antes de aceitar uma proposta, pergunte qual necessidade ela pretende atender, quais evidências existem para aquela idade e como serão acompanhados benefícios e efeitos indesejados. Peça que expliquem a participação da criança e como sua comunicação e recusa serão respeitadas. O nome de uma técnica, sozinho, não garante qualidade. [E1, E3, E4]\n\nNo TDAH, recomendações de tratamento variam com a idade. O CDC, citando a AAP, destaca treinamento de responsáveis como primeira linha para menores de seis anos; crianças maiores podem ter combinação de apoios e tratamento medicamentoso conforme avaliação. O NICE tem diretrizes próprias. Essas referências informam a conversa com o profissional no Brasil e não autorizam iniciar, interromper ou ajustar medicamentos. [E1, E4]\n\nNo autismo, apoios devem considerar comunicação, participação, autonomia e condições associadas. Não existe uma intervenção única adequada a todas as crianças. Desconfie de cura garantida, desintoxicação, restrições alimentares universais, pressão para comprar imediatamente ou orientação para abandonar cuidado de saúde. [E3, E5]\n\nUma boa pergunta é: “Qual mudança de bem-estar ou acesso esperamos observar, e como saberemos se esta proposta está causando sofrimento?” Guarde a resposta e discuta dúvidas com profissionais habilitados, sem basear a decisão apenas em depoimentos de redes sociais.",
+      "fields": [
+        "Objetivo que quero compreender",
+        "Pergunta sobre evidência e riscos",
+        "Como a criança participará da decisão"
+      ]
+    },
+    {
+      "title": "Plano de apoio: um exemplo preenchido",
+      "body": "Este exemplo é fictício e não descreve tratamento individual. Ele mostra como um acordo pode ser específico sem usar dados de identificação ou transformar comportamento em pontuação.\n\n**Situação:** uma criança dos anos iniciais fica angustiada ao receber uma folha cheia de exercícios. Ela relata que “não sabe por onde começar”. Gosta de desenhar e consegue explicar ideias oralmente.\n\n**Barreira a investigar:** quantidade de informação apresentada e clareza da primeira etapa. A equipe também observa se há dificuldade de leitura, sem presumir um diagnóstico pelo episódio.\n\n**Adaptação combinada:** a professora mostra uma questão por vez, explica o objetivo e oferece resposta oral quando isso for compatível com a atividade. A criança escolhe um sinal para pedir pausa ou ajuda. A pausa não depende de atingir um número de acertos.\n\n**Como rever:** família, criança e professora conversam na data combinada sobre conforto, compreensão e acesso à tarefa. Se não ajudar, mudam a proposta e verificam outras barreiras. O registro não conclui que a criança “melhorou o autismo” ou “controlou o TDAH”. Ele descreve uma situação de aprendizagem e o apoio experimentado. Profissionais responsáveis decidem se é necessária avaliação adicional.",
+      "fields": [
+        "Situação e interesse da criança",
+        "Adaptação e escolha possível",
+        "Quem acompanha e quando revisar"
+      ]
+    },
+    {
+      "title": "Um percurso flexível de quatro encontros",
+      "body": "Você pode organizar a leitura em quatro encontros curtos, sem prazo obrigatório e sem promessa de resultado. Pause sempre que a conversa ficar cansativa. A criança participa de forma acessível, conforme sua vontade e possibilidade, sem precisar ouvir todas as discussões adultas.\n\n**Primeiro encontro:** identifiquem interesses e uma situação concreta de dificuldade. Releiam os capítulos sobre observação e comunicação. Escolham uma pergunta que ainda precisa de resposta.\n\n**Segundo encontro:** proponham uma adaptação pequena, como uma instrução mais clara ou um lugar menos ruidoso. Confiram se a criança aceita e se há condições de segurança e recursos para aplicá-la.\n\n**Terceiro encontro:** escutem como foi. O registro pode dizer que nada ajudou. Isso orienta a revisão e não significa falha da criança ou da família. Procurem apoio especializado quando a necessidade ultrapassar o ajuste cotidiano.\n\n**Quarto encontro:** decidam o que manter, mudar ou interromper e quem vai acompanhar. Reorganizar os encontros é permitido. A conclusão das leituras no mini-site marca apenas páginas que você leu; não representa desenvolvimento, adesão ao tratamento ou avaliação de uma criança.",
+      "fields": [
+        "Encontro que faz sentido agora",
+        "Pergunta pendente",
+        "Próxima conversa de revisão"
+      ]
+    },
+    {
+      "title": "Fontes, linguagem e revisão pendente",
+      "body": "As fontes abaixo foram consultadas na elaboração editorial em outubro de 2026. Os códigos usados nos capítulos identificam recomendações de saúde, ajustes escolares e o texto legal brasileiro. As adaptações e exemplos são propostas educativas, cuja utilidade precisa ser observada com cada criança. Não constituem um programa clínico validado.\n\n- **E1** — [CDC — tratamento do TDAH](https://www.cdc.gov/adhd/treatment/index.html)\n\n- **E2** — [CDC — TDAH na sala de aula](https://www.cdc.gov/adhd/treatment/classroom.html)\n\n- **E3** — [NICE CG170 — apoio a crianças e jovens autistas](https://www.nice.org.uk/guidance/cg170/chapter/recommendations)\n\n- **E4** — [NICE NG87 — reconhecimento e manejo do TDAH](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)\n\n- **E5** — [CDC — apoios e tratamentos no autismo](https://www.cdc.gov/autism/treatment/index.html)\n\n- **E6** — [Brasil — Lei 14.254/2021, acompanhamento de educandos com TDAH e transtornos de aprendizagem](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14254.htm)\n\nO texto original do BrandOS ainda precisa de revisão por profissionais habilitados em desenvolvimento infantil e educação inclusiva, com participação de famílias e pessoas com experiência vivida. Não houve diagnóstico, atendimento, teste de eficácia ou revisão clínica independente nesta produção. A conferência de arquivos e fontes não substitui essas etapas. Evitamos a expressão “problemas especiais” para descrever crianças; necessidades de apoio são específicas e podem mudar. A capa é uma ilustração editorial.",
+      "fields": []
+    }
+  ],
+  "edition": "2.0"
+}

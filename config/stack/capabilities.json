@@ -1,0 +1,176 @@
+{
+  "client_date": "2026-10-24",
+  "components": [
+    {
+      "repository": "luckrnx09/abook",
+      "source_path": ".data/vendor/luckrnx09--abook-3a8a46a282c855c69a1ff50a3e3bd3de22e13ee6",
+      "commit": "3a8a46a282c855c69a1ff50a3e3bd3de22e13ee6",
+      "role": "manuscript",
+      "state": "CLI local verificado; geração por API não executada",
+      "source_available": true
+    },
+    {
+      "repository": "typst/typst",
+      "source_path": ".data/vendor/typst--typst-ddaaa2eeb1857fb1ad72b9122e0c57ba8e293e3f",
+      "commit": "ddaaa2eeb1857fb1ad72b9122e0c57ba8e293e3f",
+      "role": "layout",
+      "state": "Runtime em uso nos sete PDFs",
+      "source_available": true
+    },
+    {
+      "repository": "jgm/pandoc",
+      "source_path": ".data/vendor/jgm--pandoc-d8d35b59cedc4d4e2235f7887811acdf0fec702b",
+      "commit": "d8d35b59cedc4d4e2235f7887811acdf0fec702b",
+      "role": "exports",
+      "state": "Runtime em uso em EPUB/DOCX/Markdown",
+      "source_available": true
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "source_path": ".data/vendor/pbakaus--impeccable-89097b912d714e1324691be46e1ff513bf597f25",
+      "commit": "89097b912d714e1324691be46e1ff513bf597f25",
+      "role": "design",
+      "state": "Skill e referências locais; engine opcional não ativado",
+      "source_available": true
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "source_path": ".data/vendor/coreyhaines31--marketingskills-e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "commit": "e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "role": "marketing",
+      "state": "Doze roteiros importados no adaptador",
+      "source_available": true
+    },
+    {
+      "repository": "mikiarlo3/ai-copywriter",
+      "source_path": ".data/vendor/mikiarlo3--ai-copywriter-08b53b1ad39887cd94cbaab61cac3b6aae2d8518",
+      "commit": "08b53b1ad39887cd94cbaab61cac3b6aae2d8518",
+      "role": "copy",
+      "state": "Skill importada com controle de fatos",
+      "source_available": true
+    },
+    {
+      "repository": "giladenterprises/neuro-marketing-skill",
+      "source_path": ".data/vendor/giladenterprises--neuro-marketing-skill-c2f7147fa2d56c56454cfc3058b7065c53c06d3a",
+      "commit": "c2f7147fa2d56c56454cfc3058b7065c53c06d3a",
+      "role": "consumer-research",
+      "state": "Busca local do corpus executada; não valida todas as recomendações",
+      "source_available": true
+    },
+    {
+      "repository": "MADEVAL/MindFluence",
+      "source_path": ".data/vendor/MADEVAL--MindFluence-da1ba8997aafad708188bab19069904fa40fc477",
+      "commit": "da1ba8997aafad708188bab19069904fa40fc477",
+      "role": "consumer-psychology",
+      "state": "Referência importada; hipóteses e revisão factual obrigatórias",
+      "source_available": true
+    },
+    {
+      "repository": "budaykumar754/behavioral-economics-ux",
+      "source_path": ".data/vendor/budaykumar754--behavioral-economics-ux-48da15a581c5c083e0f05eb03bd37eda90be2a69",
+      "commit": "48da15a581c5c083e0f05eb03bd37eda90be2a69",
+      "role": "behavioral-ux",
+      "state": "Frameworks importados no adaptador",
+      "source_available": true
+    },
+    {
+      "repository": "lppucci/brandy",
+      "source_path": ".data/vendor/lppucci--brandy-39e620c48aa02df1dd2443d316b6d8abee163669",
+      "commit": "39e620c48aa02df1dd2443d316b6d8abee163669",
+      "role": "branding-reference",
+      "state": "Apenas referência; licença indefinida, não ativado",
+      "source_available": true
+    },
+    {
+      "repository": "withastro/astro",
+      "source_path": ".data/vendor/withastro--astro-8ea79a282e53b83c65f69c9013f5eeb5d97aadb1",
+      "commit": "8ea79a282e53b83c65f69c9013f5eeb5d97aadb1",
+      "role": "pages-blog",
+      "state": "Build existente e prévia local",
+      "source_available": true
+    },
+    {
+      "repository": "Shaisolaris/funnel-launchpad",
+      "source_path": ".data/vendor/Shaisolaris--funnel-launchpad-4018d11ba7100394c0ebf8412f9cfa80104d66e0",
+      "commit": "4018d11ba7100394c0ebf8412f9cfa80104d66e0",
+      "role": "funnel",
+      "state": "Fonte de exemplo e adaptador; cobrança simulada",
+      "source_available": true
+    },
+    {
+      "repository": "gntrs/swipefile",
+      "source_path": ".data/vendor/gntrs--swipefile-9f1767d6bb76d8e6acca813e573ccc515375c7b3",
+      "commit": "9f1767d6bb76d8e6acca813e573ccc515375c7b3",
+      "role": "ad-research",
+      "state": "Dependências instaladas e build executado; modo demo sem Supabase",
+      "source_available": true
+    },
+    {
+      "repository": "sergebulaev/instagram-skills",
+      "source_path": ".data/vendor/sergebulaev--instagram-skills-6a124481d0ebe9b6d3ac1323ed2a2abc40c7e1d7",
+      "commit": "6a124481d0ebe9b6d3ac1323ed2a2abc40c7e1d7",
+      "role": "instagram",
+      "state": "Nove skills importadas; sem conta ou publicação",
+      "source_available": true
+    },
+    {
+      "repository": "AutomateLab-tech/publishing-skills",
+      "source_path": ".data/vendor/AutomateLab-tech--publishing-skills-43fbe3d700d0c658ed71acf51b8a26188b719e11",
+      "commit": "43fbe3d700d0c658ed71acf51b8a26188b719e11",
+      "role": "seo-blog",
+      "state": "Quatro skills importadas; saída local Astro",
+      "source_available": true
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "source_path": ".data/vendor/heygen-com--hyperframes-4371981b740d92f70e520cfbec34db68a1c93434",
+      "commit": "4371981b740d92f70e520cfbec34db68a1c93434",
+      "role": "video",
+      "state": "Runtime já instalado; renderização anterior preservada",
+      "source_available": true
+    },
+    {
+      "repository": "gitroomhq/postiz-app",
+      "source_path": ".data/vendor/gitroomhq--postiz-app-c06abc3d786b8f719ced5716ccc70dd8a7251a05",
+      "commit": "c06abc3d786b8f719ced5716ccc70dd8a7251a05",
+      "role": "social-publishing",
+      "state": "Compose preparado e validado; imagem/runtime não instalados após falha de disco",
+      "source_available": true
+    },
+    {
+      "repository": "mautic/mautic",
+      "source_path": ".data/vendor/mautic--mautic-93ea82b21f937334731ecb299de1f1f92ef01882",
+      "commit": "93ea82b21f937334731ecb299de1f1f92ef01882",
+      "role": "email-automation",
+      "state": "Compose preparado e validado; imagem/runtime não instalados após falha de disco",
+      "source_available": true
+    },
+    {
+      "repository": "n8n-io/n8n",
+      "source_path": ".data/vendor/n8n-io--n8n-9a489b65ed539a042e819012558cfc6985aab78d",
+      "commit": "9a489b65ed539a042e819012558cfc6985aab78d",
+      "role": "workflow-executor",
+      "state": "Runtime npm 2.44.6 e SQLite funcionando; workflow manual de contexto executado e conferido; sem publicação automática",
+      "source_available": true
+    },
+    {
+      "repository": "PostHog/posthog",
+      "source_path": ".data/vendor/PostHog--posthog-1a4af3f454390e50909956d5e7143c82295d59d1",
+      "commit": "1a4af3f454390e50909956d5e7143c82295d59d1",
+      "role": "analytics",
+      "state": "Receita upstream de 39 serviços resolvida; runtime não iniciado, implantação pendente",
+      "source_available": true
+    },
+    {
+      "repository": "growthbook/growthbook",
+      "source_path": ".data/vendor/growthbook--growthbook-7c856b5c2a80ceb88ce782b6f94ef4dc20efc9aa",
+      "commit": "7c856b5c2a80ceb88ce782b6f94ef4dc20efc9aa",
+      "role": "experiments",
+      "state": "Compose preparado e validado; imagem/runtime não instalados após falha de disco",
+      "source_available": true
+    }
+  ],
+  "orchestrator": "paperclip",
+  "n8n_execution": "manual_inactive_workflows",
+  "external_accounts_connected": false
+}

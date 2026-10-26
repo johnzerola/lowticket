@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import {articles} from '../../data';
+---
+<Base title="Blog — BrandOS" description="Guias práticos de organização, artesanato e rotina."><p class="eyebrow">Biblioteca em construção</p><h1>Leituras para começar.</h1><div class="grid">{articles.map(a=><article class="card"><h2><a href={`/blog/${a.slug}/`}>{a.title}</a></h2><p>{a.description}</p><a href={`/blog/${a.slug}/`}>Ler o rascunho</a></article>)}</div></Base>

@@ -1,0 +1,11 @@
+{
+  "running_server_mcp_test": true,
+  "clean_reinstall_verified": false,
+  "target_package_manager": "pnpm@10.31.0",
+  "package_manager_download_http_status": 503,
+  "local_packaging_patches": [
+    "add exact packageManager",
+    "remove unused dangling file:.. server dependency"
+  ],
+  "notes": "MCP server was built and tested. Clean dependency restoration remains pending; no verification bypass used."
+}

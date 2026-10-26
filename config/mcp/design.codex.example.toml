@@ -1,0 +1,13 @@
+# Exemplo para este ambiente Linux; não sobrescreve configuração global do cliente.
+# A descoberta pelo cliente exige adicionar o exemplo à configuração suportada e recarregar.
+[mcp_servers.chrome_design]
+command = "node"
+args = ["/workspace/lowticket/.data/tools/design-mcp/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js", "--headless", "--isolated", "--executablePath", "/usr/bin/chromium", "--no-usage-statistics", "--no-performance-crux"]
+[mcp_servers.chrome_design.env]
+NO_UPDATE_CHECKS = "1"
+DO_NOT_TRACK = "1"
+
+[mcp_servers.penpot_design]
+url = "http://127.0.0.1:4401/mcp"
+# O serviço e o plugin de Penpot precisam estar ativos na mesma máquina/contexto de rede.
+# Esta configuração não conecta automaticamente arquivos, navegador pessoal ou contas.

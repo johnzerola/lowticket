@@ -1,0 +1,61 @@
+{
+  "resolved_at": "2026-10-24T23:01:40.266800+00:00",
+  "checked_at": "2026-10-24T23:20:58.129846+00:00",
+  "note": "Public registry metadata only. Existing digests reused without auto-updating tags. Images not necessarily downloaded or runtime-tested.",
+  "images": [
+    {
+      "requested": "ghcr.io/gitroomhq/postiz-app:latest",
+      "pinned": "ghcr.io/gitroomhq/postiz-app@sha256:1e376ff2cb781022d528f171719cf174cf693a985a30cb40eefb13eae3ddda13",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "growthbook/growthbook@sha256:be1af67cb48feb76953214847716805b6bed4c9b43b5b08b834ebd29d4a6bbf8",
+      "pinned": "growthbook/growthbook@sha256:be1af67cb48feb76953214847716805b6bed4c9b43b5b08b834ebd29d4a6bbf8",
+      "status": "already_pinned",
+      "reused_lock": true
+    },
+    {
+      "requested": "mongo:7.0",
+      "pinned": "library/mongo@sha256:c53852c00c23ca9f23fc39690350ffa9a80e3642fe8f96879726d8da0abe80a7",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "mysql:8.4",
+      "pinned": "library/mysql@sha256:76f0358884cb92d9a086d24e5671c38048d3fef40f2588703d73eb55392d6b69",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "postgres:17-alpine",
+      "pinned": "library/postgres@sha256:eee6c6e1b0894fa4fe0075eb054af9fd1cf39a35321c2d4110626cfe506411fb",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "redis:7.2-alpine",
+      "pinned": "library/redis@sha256:f8548b29a1f1cb358b5fcfec1e0126beab57ad15776c1e87623f865579f16c5a",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "mautic/mautic@sha256:02b53787b0ba437216ea0c5d7ed121a4e418041ae0617d5d115ca3f0ab987b74",
+      "pinned": "mautic/mautic@sha256:02b53787b0ba437216ea0c5d7ed121a4e418041ae0617d5d115ca3f0ab987b74",
+      "status": "already_pinned",
+      "reused_lock": true
+    },
+    {
+      "requested": "docker.n8n.io/n8nio/n8n:2.44.6",
+      "pinned": "n8nio/n8n@sha256:d02752c6ab446ae9db8deec2f9cc887c378f77cdcad31650814df936b7386dfb",
+      "status": "resolved",
+      "reused_lock": true
+    },
+    {
+      "requested": "temporalio/auto-setup:1.28.1",
+      "pinned": "temporalio/auto-setup@sha256:607d68caa111338d754771efb876c92dfcdae06d056e4530bb31cd0f37406e6a",
+      "status": "resolved",
+      "reused_lock": true
+    }
+  ]
+}

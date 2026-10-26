@@ -1,0 +1,32 @@
+[
+  {
+    "id": "food_safety",
+    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "status": 200,
+    "bytes": 50042
+  },
+  {
+    "id": "leftovers",
+    "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+    "status": 200,
+    "bytes": 53893
+  },
+  {
+    "id": "crochet",
+    "url": "https://www.craftyarncouncil.com/standards/crochet-abbreviations",
+    "status": 200,
+    "bytes": 44502
+  },
+  {
+    "id": "cleaning",
+    "url": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+    "status": 200,
+    "bytes": 53758
+  },
+  {
+    "id": "food_steps",
+    "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+    "status": 200,
+    "bytes": 56506
+  }
+]

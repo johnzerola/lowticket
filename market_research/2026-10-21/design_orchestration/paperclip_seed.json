@@ -1,0 +1,10 @@
+{
+  "company_id": "4dfc9b8d-d5f9-40b9-89b4-2c052ae43a27",
+  "project_count": 5,
+  "pipeline_task_count": 15,
+  "new_tasks_created": 0,
+  "agents_connected": 0,
+  "model_calls_triggered": 0,
+  "base_url": "http://127.0.0.1:3100",
+  "task_states": "backlog"
+}

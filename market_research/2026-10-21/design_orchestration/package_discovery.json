@@ -1,0 +1,94 @@
+[
+  {
+    "name": "paperclipai",
+    "version": "2026.1012.0",
+    "bin": {
+      "paperclipai": "dist/index.js"
+    },
+    "engines": {
+      "node": ">=24.11.0"
+    },
+    "scripts": null,
+    "dependencies": {
+      "ws": "^8.21.3",
+      "zod": "^4.4.3",
+      "three": "0.185.1",
+      "dotenv": "^17.4.2",
+      "postgres": "^3.4.9",
+      "commander": "^15.0.0",
+      "picocolors": "^1.1.1",
+      "drizzle-orm": "0.45.2",
+      "@clack/prompts": "^1.7.0",
+      "@anthropic-ai/sdk": "0.129.0",
+      "@paperclipai/server": "2026.1012.0",
+      "@agentclientprotocol/codex-acp": "^1.6.2",
+      "@agentclientprotocol/claude-agent-acp": "^0.73.0"
+    }
+  },
+  {
+    "name": "@penpot/mcp",
+    "version": "2.15.4",
+    "bin": {
+      "penpot-mcp": "bin/mcp-local.js"
+    },
+    "engines": null,
+    "scripts": {
+      "fmt": "prettier --write packages/",
+      "build": "pnpm -r run build",
+      "start": "pnpm -r --parallel run start",
+      "bootstrap": "pnpm -r install && pnpm run build && pnpm run start",
+      "fmt:check": "prettier --check packages/",
+      "build:types": "bash ./scripts/build-types",
+      "build:multi-user": "pnpm -r run build:multi-user",
+      "start:multi-user": "pnpm -r --parallel run start:multi-user",
+      "bootstrap:multi-user": "pnpm -r install && pnpm run build && pnpm run start:multi-user"
+    },
+    "dependencies": null
+  },
+  {
+    "name": "@penpot/mcp-server",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "chrome-devtools-mcp",
+    "version": "1.11.0",
+    "bin": {
+      "chrome-devtools": "build/src/bin/chrome-devtools.js",
+      "chrome-devtools-mcp": "build/src/bin/chrome-devtools-mcp.js"
+    },
+    "engines": {
+      "node": "^20.19.0 || ^22.12.0 || >=23"
+    },
+    "scripts": {
+      "gen": "npm run build && npm run cli:generate && npm run docs:generate && npm run update-metrics && npm run format",
+      "eval": "npm run build && node scripts/eval_gemini.ts",
+      "sync": "npm ci && git submodule update --init",
+      "test": "npm run build && node scripts/test.js --test-skip-pattern=THIRD_PARTY_NOTICES",
+      "build": "tsc && node scripts/post-build.ts",
+      "clean": "node -e \"require('fs').rmSync('build', {recursive: true, force: true})\"",
+      "start": "npm run build && node build/src/bin/chrome-devtools-mcp.js",
+      "bundle": "npm run clean && npm run build && rollup -c rollup.config.js && node -e \"require('fs').rmSync('build/node_modules', {recursive: true, force: true})\" && node scripts/append-lighthouse-notices.ts",
+      "format": "eslint --cache --fix . && prettier --write --cache .",
+      "prepare": "node scripts/prepare.ts",
+      "profile": "npm run build && node scripts/profile/profile_mcp.ts",
+      "test:only": "npm run build && node scripts/test.js --test-only",
+      "typecheck": "tsc --noEmit",
+      "start-debug": "NODE_DEBUG=mcp:* npm run build && node build/src/bin/chrome-devtools-mcp.js",
+      "test:memory": "npm run build && node scripts/profile/profile_mcp.ts --threshold-percentage 1",
+      "check-format": "eslint --cache . && prettier --check --cache .",
+      "cli:generate": "node scripts/generate-cli.ts",
+      "count-tokens": "node scripts/count_tokens.ts",
+      "test:notices": "npm run bundle && node scripts/test.js tests/third_party_notices.test.ts",
+      "docs:generate": "node scripts/generate-docs.ts",
+      "test:no-build": "node scripts/test.js --test-skip-pattern=THIRD_PARTY_NOTICES",
+      "update-metrics": "node scripts/update_metrics.ts",
+      "clean:submodules": "node scripts/clean-submodules.ts",
+      "update-lighthouse": "node scripts/update-lighthouse.ts",
+      "verify-npm-package": "node scripts/verify-npm-package.js",
+      "test:notices:no-build": "node scripts/test.js tests/third_party_notices.test.ts",
+      "test:update-snapshots": "npm run build && node scripts/test.js --test-update-snapshots",
+      "verify-server-json-version": "node scripts/verify-server-json-version.ts"
+    },
+    "dependencies": null
+  }
+]

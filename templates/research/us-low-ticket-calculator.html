@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>BrandOS — Economia de uma oferta</title>
+<style>
+:root{color-scheme:light;font:16px/1.6 system-ui,sans-serif;color:#173e36;background:#f5f0e7}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}main{max-width:1180px;margin:auto;padding:40px 28px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.15}h1{font-size:clamp(2rem,5vw,3.4rem);max-width:19ch;margin:.5em 0}h2{font-size:1.6rem}.eyebrow{font-size:.75rem;letter-spacing:.13em;font-weight:700}.notice{background:#fff9;border-left:4px solid #173e36;padding:16px 20px;max-width:90ch}.layout{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:32px}.inputs{background:#fff9;padding:24px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-size:.85rem;font-weight:650;margin:12px 0}input{display:block;width:100%;padding:11px;border:1px solid #708279;border-radius:3px;margin-top:5px;font:inherit;color:#173e36;background:white;min-height:44px}button{font:inherit;background:#173e36;color:#fff;border:0;border-radius:3px;padding:12px 18px;cursor:pointer}input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #a55531;outline-offset:3px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{padding:20px;border-top:3px solid #173e36;background:#fff9}.card h3{margin:0;font-size:1rem}.number{font:2rem Georgia,serif;margin:.4em 0}.small{font-size:.82rem}.metric{margin:15px 0;border-top:1px solid #c9cec9;padding-top:10px}.metric strong{display:block;font-size:1.3rem}table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.88rem}td,th{text-align:left;padding:10px 5px;border-bottom:1px solid #c3cbc5}td:last-child,th:last-child{text-align:right}.error{color:#852a31;background:#fff;padding:16px;border:1px solid #852a31}.explain{max-width:85ch;margin-top:36px}a{color:inherit;text-underline-offset:3px}footer{margin-top:32px;border-top:1px solid #b5c1b8;padding-top:16px;font-size:.82rem}@media(max-width:800px){main{padding:24px 18px}.layout{grid-template-columns:1fr;gap:20px}.inputs{padding:18px}.cards{gap:10px}.card{padding:15px}.number{font-size:1.65rem}}@media(max-width:400px){.pair{gap:10px}.card{padding:12px}.number{font-size:1.4rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head>
+<body><main>
+<p class="eyebrow">BRANDOS · LABORATÓRIO DE OFERTAS</p>
+<h1>Quanto sobra para adquirir uma compra?</h1>
+<p class="notice"><strong>Simulação educativa.</strong> Os valores iniciais e as taxas de aceitação são hipotéticos. Não são resultados do BrandOS, previsão de vendas ou autorização de verba. Esta página funciona localmente e não envia seus dados.</p>
+<div class="layout"><section class="inputs" aria-labelledby="inputs-title"><h2 id="inputs-title">Monte o cenário</h2>
+<div class="pair"><label>Produto principal — R$<input id="base" type="number" min="0.01" step="0.01" value="37"></label><label>Bump — R$<input id="bump" type="number" min="0" step="0.01" value="9.90"></label></div>
+<div class="pair"><label>Aceitação do bump — %<input id="bumpRate" type="number" min="0" max="100" step="0.1" value="20"></label><label>Upsell — R$<input id="upsell" type="number" min="0" step="0.01" value="67"></label></div>
+<div class="pair"><label>Aceitação do upsell — %<input id="upsellRate" type="number" min="0" max="100" step="0.1" value="10"></label><label>Downsell — R$<input id="downsell" type="number" min="0" step="0.01" value="37"></label></div>
+<label>Downsell — % entre compradores que não levaram o upsell<input id="downsellRate" type="number" min="0" max="100" step="0.1" value="20"></label>
+<p class="small">A taxa do downsell usa todos os compradores iniciais sem upsell como denominador, incluindo quem não chegou à oferta. Se seus dados usam só quem viu a página, ajuste o modelo antes de comparar.</p>
+<div class="pair"><label>Reserva para taxas/impostos — %<input id="costRate" type="number" min="0" max="100" step="0.1" value="15"></label><label>Perdas esperadas — %<input id="refundRate" type="number" min="0" max="100" step="0.1" value="5"></label></div>
+<div class="pair"><label>Entrega/suporte por comprador — R$<input id="fixed" type="number" min="0" step="0.01" value="3"></label><label>Lucro pretendido por comprador — R$<input id="profit" type="number" min="0" step="0.01" value="8"></label></div>
+<button id="reset" type="button">Repor exemplo hipotético</button></section>
+<section aria-labelledby="results-title"><h2 id="results-title">Compare as hipóteses</h2><p id="error" class="error" role="alert" hidden></p>
+<div id="results" aria-live="polite"><div class="cards">
+<article class="card"><h3>Só o produto principal</h3><p class="small">Sem receita de adicionais</p><p class="number" id="baseGross"></p><p class="small">Receita bruta por comprador</p><p class="metric">Contribuição antes da mídia<strong id="baseContribution"></strong></p><p class="metric">CPA-alvo máximo no modelo<strong id="baseCpa"></strong></p></article>
+<article class="card"><h3>Com os adicionais</h3><p class="small">Com as taxas hipotéticas informadas</p><p class="number" id="funnelGross"></p><p class="small">Receita bruta por comprador inicial</p><p class="metric">Contribuição antes da mídia<strong id="funnelContribution"></strong></p><p class="metric">CPA-alvo máximo no modelo<strong id="funnelCpa"></strong></p></article>
+</div><table><caption>De onde vem a receita média do cenário completo</caption><thead><tr><th>Componente</th><th>Receita por comprador inicial</th></tr></thead><tbody><tr><td>Produto principal</td><td id="partBase"></td></tr><tr><td>Order bump</td><td id="partBump"></td></tr><tr><td>Upsell</td><td id="partUpsell"></td></tr><tr><td>Downsell, após não levar upsell</td><td id="partDownsell"></td></tr></tbody></table>
+<p class="notice">As receitas adicionais só ajudam a decidir sobre mídia depois de medidas. Até o cenário sem adicionais depende de confirmar os custos reais. Nenhum número desta página preenche uma campanha automaticamente.</p></div></section></div>
+<section class="explain"><h2>Como interpretar</h2><p>O CPA-alvo exibido desconta as reservas percentuais, entrega/suporte e lucro pretendido. Se não houver margem para esse lucro, o resultado indica inviabilidade em vez de sugerir um gasto.</p><p>O modelo trata custos como percentuais da receita e um valor por comprador inicial. Taxas fixas por pedido extra, reembolsos diferentes por produto, impostos efetivos, caixa e efeitos entre ofertas podem exigir outra conta. Receita por comprador inicial também pode diferir do AOV se o upsell gerar outro pedido.</p><p>Não conte downsell como oferta independente para quem já comprou upsell. Compare sempre os mesmos denominadores, janela e moeda.</p></section>
+<footer>Material original do BrandOS. Consulte o playbook para fontes, hipóteses e aplicação aos cinco produtos. Nenhuma conta, pagamento ou rastreador conectado.</footer>
+</main><script>
+(() => {
+ 'use strict';
+ const defaults={base:37,bump:9.9,bumpRate:20,upsell:67,upsellRate:10,downsell:37,downsellRate:20,costRate:15,refundRate:5,fixed:3,profit:8};
+ const $=id=>document.getElementById(id),money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n);
+ function model(x){
+  for(const key of Object.keys(defaults))if(!Number.isFinite(x[key])||x[key]<0)throw new Error('Preencha todos os campos com valores não negativos.');
+  if(x.base<=0)throw new Error('Informe um preço principal maior que zero.');
+  for(const key of ['bumpRate','upsellRate','downsellRate','costRate','refundRate'])if(x[key]>100)throw new Error('Percentuais devem ficar entre zero e cem.');
+  if(x.costRate+x.refundRate>100)throw new Error('As reservas percentuais somadas ultrapassam 100% da receita.');
+  const parts={base:x.base,bump:x.bump*x.bumpRate/100,upsell:x.upsell*x.upsellRate/100,downsell:x.downsell*(1-x.upsellRate/100)*x.downsellRate/100};
+  const gross=Object.values(parts).reduce((a,b)=>a+b,0),net=r=>r*(1-x.costRate/100-x.refundRate/100)-x.fixed;
+  return {parts,gross,baseContribution:net(x.base),funnelContribution:net(gross),baseCpa:net(x.base)-x.profit,funnelCpa:net(gross)-x.profit};
+ }
+ function render(){
+  try{
+   const x=Object.fromEntries(Object.keys(defaults).map(key=>[key,$(key).value.trim()===''?NaN:Number($(key).value)])),r=model(x);
+   $('error').hidden=true;$('results').hidden=false;
+   for(const [id,n]of Object.entries({baseGross:x.base,funnelGross:r.gross,baseContribution:r.baseContribution,funnelContribution:r.funnelContribution,partBase:r.parts.base,partBump:r.parts.bump,partUpsell:r.parts.upsell,partDownsell:r.parts.downsell}))$(id).textContent=money(n);
+   for(const id of ['baseCpa','funnelCpa'])$(id).textContent=r[id]>0?money(r[id]):'Sem margem para o lucro proposto';
+  }catch(e){$('results').hidden=true;$('error').hidden=false;$('error').textContent=e.message;}
+ }
+ for(const key of Object.keys(defaults))$(key).addEventListener('input',render);
+ $('reset').addEventListener('click',()=>{for(const [key,v]of Object.entries(defaults))$(key).value=v;render();});
+ window.brandosOfferModel=model;render();
+})();
+</script></body></html>

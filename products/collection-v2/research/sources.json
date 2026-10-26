@@ -1,0 +1,145 @@
+[
+  {
+    "id": "safe_sleep",
+    "url": "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment",
+    "resolved_url": "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:46.318648+00:00",
+    "sha256": "f34a5adc480a8ab4dc21c0c41c2977fde3018ceb24a5740bdb6350b4091186d1",
+    "text_chars": 7438
+  },
+  {
+    "id": "newborn_illness",
+    "url": "https://www.nhs.uk/conditions/baby/health/is-your-baby-or-toddler-seriously-ill/",
+    "resolved_url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:46.948471+00:00",
+    "sha256": "6ad552fc8377a392341c55e496ab6a2f5115ec5f4b82e578dc60234219392199",
+    "text_chars": 7476
+  },
+  {
+    "id": "fever",
+    "url": "https://www.nhs.uk/conditions/fever-in-children/",
+    "resolved_url": "https://www.nhs.uk/symptoms/fever-in-children/",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:46.903306+00:00",
+    "sha256": "4efd91f3d3a5f006d7b142ff9d9064bd4d9a656955cf25a72ced157b13cefac4",
+    "text_chars": 4396
+  },
+  {
+    "id": "newborn_care",
+    "url": "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
+    "resolved_url": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:46.717497+00:00",
+    "sha256": "e89a9e53b0c9f5d72190db94f925c9de753425afb0ae5cd051317818b50fbf47",
+    "text_chars": 4702
+  },
+  {
+    "id": "adhd_treatment",
+    "url": "https://www.cdc.gov/adhd/treatment/index.html",
+    "resolved_url": "https://www.cdc.gov/adhd/treatment/index.html",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:46.717448+00:00",
+    "sha256": "759ec32baeaa5b3833dcc696cf67df71c0a4d1f3f5b5d5357dc67cdd08bd9602",
+    "text_chars": 7431
+  },
+  {
+    "id": "adhd_classroom",
+    "url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+    "resolved_url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:47.288710+00:00",
+    "sha256": "9e0b7b0bc9f3393f6713266d619771d91a129782ddda06d9cc852bfb67c30280",
+    "text_chars": 12824
+  },
+  {
+    "id": "autism_support",
+    "url": "https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
+    "resolved_url": "https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:47.496497+00:00",
+    "sha256": "c34361e91cceb93b43da26a447a2931c14adb93b1ce189ba3ddfc412d58e9118",
+    "text_chars": 24375
+  },
+  {
+    "id": "adhd_nice",
+    "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations",
+    "resolved_url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:48.114714+00:00",
+    "sha256": "e9f4e293126f410337c028511773d60b62c9757e9a65e8320c0126dfd58656a8",
+    "text_chars": 51752
+  },
+  {
+    "id": "autism_cdc",
+    "url": "https://www.cdc.gov/autism/treatment/index.html",
+    "resolved_url": "https://www.cdc.gov/autism/treatment/index.html",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:47.493733+00:00",
+    "sha256": "6952ec529bcd1b35510bc46bea1b12108ce76ad835dd967b58455ee983e33441",
+    "text_chars": 7798
+  },
+  {
+    "id": "lei_inclusao",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14254.htm",
+    "resolved_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14254.htm",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:48.634443+00:00",
+    "sha256": "ace85e8b7f5cd4fe4ff5fa586fb46ef6661f3390a413a26f27b385d8a6a621db",
+    "text_chars": 3167
+  },
+  {
+    "id": "caderneta",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/caderneta",
+    "resolved_url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/caderneta",
+    "status": 200,
+    "retrieved": "2026-10-23T18:24:48.897087+00:00",
+    "sha256": "4d8fb7b6d6a11c0d37cb8d59f832631b70e6f7aa35374f73577763dead9ffcc6",
+    "text_chars": 2311
+  },
+  {
+    "id": "breastfeeding",
+    "url": "https://www.nhs.uk/conditions/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+    "resolved_url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+    "status": 200,
+    "retrieved": "2026-10-23T18:31:55.941315+00:00",
+    "sha256": "851505c3cd692409b92b6015528309b2b695de4194bfc441b093d470e457c748",
+    "text_chars": 7345
+  },
+  {
+    "id": "breastfeeding_who",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "resolved_url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "status": 200,
+    "retrieved": "2026-10-23T18:31:55.440511+00:00",
+    "sha256": "13b7bea81da19b97ea1dad1af504d32cc593535e4cab402f15d5f48ef8e026da",
+    "text_chars": 13864
+  },
+  {
+    "id": "crying",
+    "url": "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+    "resolved_url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+    "status": 200,
+    "retrieved": "2026-10-23T18:31:56.396567+00:00",
+    "sha256": "a98df77efb43a3da7448ee22e2674e3ff24f12093a3ffea469d2c0d6b91e6940",
+    "text_chars": 5816
+  },
+  {
+    "id": "samu",
+    "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+    "resolved_url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+    "status": 200,
+    "retrieved": "2026-10-23T18:31:57.085067+00:00",
+    "sha256": "d892a68432e481258100a3fc77f6215d0efa8e73c40e1efba28790eec2375863",
+    "text_chars": 4215
+  },
+  {
+    "id": "safe_sleep_overview",
+    "url": "https://safetosleep.nichd.nih.gov/reduce-risk/reduce",
+    "status": 200,
+    "retrieved": "2026-10-23T18:33:28.428674+00:00",
+    "sha256": "41bd6a4ad1c4c70acbb0d72fc4e0436cebfafa34ed0ad26eb25381c44bffc35f",
+    "text_chars": 13017
+  }
+]

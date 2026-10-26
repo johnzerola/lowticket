@@ -1,0 +1,9 @@
+{
+  "storefront_cards": 5,
+  "blog_static_text": true,
+  "mobile_no_horizontal_overflow": true,
+  "planner_persistence": true,
+  "buyer_isolation_browser": true,
+  "carousel_preview": true,
+  "pdf_bytes": 39548
+}

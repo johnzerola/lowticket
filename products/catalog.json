@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "croche-do-zero",
+    "name": "Crochê do Zero",
+    "tag": "Seu primeiro projeto",
+    "headline": "Do primeiro ponto ao seu primeiro cesto.",
+    "description": "Um projeto pequeno para aprender os pontos básicos, entender o molde e acompanhar cada etapa.",
+    "price_hypothesis": "R$29,90",
+    "items": [
+      "Guia de materiais, correntinhas e ponto baixo",
+      "Projeto escrito de um cesto, com execução prática pendente",
+      "Contador manual de pontos e voltas e caderno preenchível"
+    ],
+    "status": "Edição 1.0 produzida em arquivos e complemento local. Guia e contagens escritos/revisados editorialmente; o cesto não foi executado nesta produção. Revisão por crocheteira e teste com iniciante pendentes. Ilustração da capa não é fotografia da peça executada.",
+    "sample": "Para a primeira prática, procure um fio de cor clara e superfície relativamente lisa, em que as laçadas possam ser vistas. Fios muito escuros, peludos ou com efeitos podem dificultar a observação. A cor não altera a regra do ponto; é uma escolha para enxergar melhor o trabalho.",
+    "blog_topic": "Como escolher seu primeiro projeto de crochê",
+    "variants": [
+      "Termine seu primeiro cesto com um passo por vez.",
+      "Aprenda os pontos básicos criando uma peça útil."
+    ],
+    "review": "Execução real e revisão do molde antes da venda.",
+    "cover": "/covers/croche-do-zero.png",
+    "theme": {
+      "ink": "#50354A",
+      "paper": "#F6EFE3",
+      "accent": "#306C68",
+      "heading_font": "DejaVu Serif"
+    },
+    "edition": "1.0",
+    "checkout_available": false
+  },
+  {
+    "slug": "rainha-da-casa",
+    "name": "Rainha da Casa",
+    "tag": "Organização possível",
+    "headline": "Uma casa mais organizada começa com uma rotina que cabe no seu dia.",
+    "description": "Divida as tarefas da semana e cuide de um ambiente por vez, sem precisar resolver tudo de uma vez.",
+    "price_hypothesis": "R$24,90",
+    "items": [
+      "Guia de organização e divisão de tarefas",
+      "Planejador digital com dias, responsáveis e conclusão",
+      "PDF, EPUB, Word e caderno PDF preenchível"
+    ],
+    "status": "Edição 1.0 produzida em arquivos e complemento local. Guia editorial completo. A adequação a diferentes casas e famílias precisa de teste de uso; produtos e superfícies seguem seus fabricantes.",
+    "sample": "Observe a casa sem começar uma faxina. Identifique os ambientes usados com mais frequência e anote onde a falta de organização gera uma dificuldade concreta. Talvez você perca tempo procurando chaves, não encontre espaço para cozinhar ou acumule roupas porque falta um lugar para separá-las.",
+    "blog_topic": "Como dividir tarefas domésticas sem concentrar tudo em uma pessoa",
+    "variants": [
+      "Saiba o que fazer hoje sem limpar a casa inteira.",
+      "Distribua as tarefas e libere espaço na sua semana."
+    ],
+    "review": "Testar a rotina em casas com tempos e necessidades diferentes.",
+    "cover": "/covers/rainha-da-casa.png",
+    "theme": {
+      "ink": "#6D2838",
+      "paper": "#FBF5E9",
+      "accent": "#A54E38",
+      "heading_font": "DejaVu Serif"
+    },
+    "edition": "1.0",
+    "checkout_available": false
+  },
+  {
+    "slug": "receitas-faceis",
+    "name": "Receitas Fáceis",
+    "tag": "Cozinha do dia a dia",
+    "headline": "Escolha o que cozinhar antes de a fome chegar.",
+    "description": "Refeições para uma ou duas pessoas, com ingredientes acessíveis e uma lista de compras que acompanha o cardápio.",
+    "price_hypothesis": "R$29,90",
+    "items": [
+      "20 formulações culinárias completas para testar",
+      "Cardápio digital e lista de compras com escala",
+      "PDF, EPUB, Word e caderno de testes culinários"
+    ],
+    "status": "Edição 1.0 produzida em arquivos e complemento local. 20 formulações culinárias completas com tempos e rendimentos estimados, não testadas em cozinha nesta produção. Teste de preparo e revisão culinária pendentes; não vender como receitas testadas.",
+    "sample": "Lave as mãos e use superfícies e utensílios limpos. Separe alimentos crus de alimentos prontos para consumo. Cuide de tábuas e facas depois de manipular carnes, aves e peixe. Não lave frango cru: os respingos podem espalhar microrganismos pela cozinha.",
+    "blog_topic": "Como planejar duas refeições usando ingredientes em comum",
+    "variants": [
+      "Menos dúvida na cozinha, uma refeição de cada vez.",
+      "Planeje refeições pequenas sem comprar ingredientes para uma família inteira."
+    ],
+    "review": "Teste de preparo, rendimento e segurança alimentar antes da venda.",
+    "cover": "/covers/receitas-faceis.png",
+    "theme": {
+      "ink": "#3D3027",
+      "paper": "#FFF6DC",
+      "accent": "#B43E29",
+      "heading_font": "DejaVu Sans"
+    },
+    "edition": "1.0",
+    "checkout_available": false
+  },
+  {
+    "slug": "rotina21",
+    "name": "Rotina Blindada",
+    "tag": "21 dias de prática",
+    "headline": "Planeje o dia que você consegue cumprir.",
+    "description": "Escolha uma prioridade, reserve um tempo possível e registre seu avanço. Se precisar parar, retome de onde estiver.",
+    "price_hypothesis": "R$37",
+    "items": [
+      "Guia desenvolvido com 21 dias de prática",
+      "Planner digital com registros e progresso neste navegador",
+      "PDF, EPUB, Word e caderno PDF preenchível"
+    ],
+    "status": "Edição 1.0 produzida em arquivos e complemento local. Conteúdo editorial desenvolvido. Requer piloto com leitores; não há alegação de eficácia ou hábito garantido.",
+    "sample": "Escolha uma área concreta: documentos, estudo, cuidados com a casa ou uma tarefa administrativa, por exemplo. Evite definir como objetivo apenas “ser uma pessoa melhor”. Procure algo que possa ser observado: encontrar seus documentos quando precisar, concluir uma leitura ou preparar o primeiro passo de uma atividade.",
+    "blog_topic": "Como retomar uma rotina depois de perder alguns dias",
+    "variants": [
+      "Uma prioridade por dia. Um lugar para acompanhar seu avanço.",
+      "Organize sua semana sem depender de um dia perfeito."
+    ],
+    "review": "Testar usabilidade e compreensão; não prometer formação garantida de hábito em 21 dias.",
+    "cover": "/covers/rotina21.png",
+    "theme": {
+      "ink": "#163D36",
+      "paper": "#F5F0E7",
+      "accent": "#CF6730",
+      "heading_font": "Fraunces 72pt"
+    },
+    "edition": "1.0",
+    "checkout_available": false
+  },
+  {
+    "slug": "21-dias-com-deus",
+    "name": "21 Dias para se Reconectar com Deus",
+    "tag": "Um momento de reflexão",
+    "headline": "Reserve um momento do seu dia para ler, orar e refletir.",
+    "description": "Um percurso devocional com espaço para registrar suas reflexões e escolher uma ação para o dia.",
+    "price_hypothesis": "R$29,90",
+    "items": [
+      "21 reflexões originais com propostas de oração",
+      "Diário digital e referências para leitura bíblica",
+      "PDF, EPUB, Word e caderno PDF preenchível"
+    ],
+    "status": "Edição 1.0 produzida em arquivos e complemento local. Reflexões originais de abordagem cristã geral, sem reprodução de tradução bíblica. Revisão de adequação religiosa e leitura com o público ainda não realizadas.",
+    "sample": "Escolha um momento possível, leia a passagem no contexto e observe o que ela desperta. O roteiro diário oferece uma reflexão, uma ação pequena, uma proposta de oração e perguntas. Você não precisa concordar imediatamente com todas as interpretações; anote também dúvidas e leve-as a uma leitura mais cuidadosa ou a uma conversa de confiança.",
+    "blog_topic": "Como reservar um momento de reflexão na rotina",
+    "variants": [
+      "Uma pausa diária para sua leitura, oração e reflexão.",
+      "Registre suas reflexões em uma jornada devocional de 21 dias."
+    ],
+    "review": "Revisão de adequação religiosa e direitos das traduções; sem promessas de bênçãos garantidas.",
+    "cover": "/covers/21-dias-com-deus.png",
+    "theme": {
+      "ink": "#303B5B",
+      "paper": "#F8F2E9",
+      "accent": "#876332",
+      "heading_font": "DejaVu Serif"
+    },
+    "edition": "1.0",
+    "checkout_available": false
+  }
+]

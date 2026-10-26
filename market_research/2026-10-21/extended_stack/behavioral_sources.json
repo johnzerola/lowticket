@@ -1,0 +1,17 @@
+[
+  {
+    "name": "kahneman",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "wcag_motion",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "ftc_dark_patterns",
+    "url": "https://www.ftc.gov/reports/bringing-dark-patterns-light",
+    "error": "HTTP Error 503: Service Unavailable"
+  }
+]

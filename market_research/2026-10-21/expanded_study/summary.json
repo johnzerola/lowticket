@@ -1,0 +1,50 @@
+{
+  "query_count": 69,
+  "unique_ids_country_confirmed": 1499,
+  "active_and_older_than_30_days_unique": 850,
+  "countries": {
+    "BR": {
+      "queries": 15,
+      "confirmed_queries": 15,
+      "cards": 345,
+      "eligible_card_occurrences": 264
+    },
+    "US": {
+      "queries": 15,
+      "confirmed_queries": 15,
+      "cards": 358,
+      "eligible_card_occurrences": 231
+    },
+    "MX": {
+      "queries": 15,
+      "confirmed_queries": 15,
+      "cards": 357,
+      "eligible_card_occurrences": 173
+    },
+    "ES": {
+      "queries": 15,
+      "confirmed_queries": 15,
+      "cards": 379,
+      "eligible_card_occurrences": 141
+    },
+    "PL": {
+      "queries": 3,
+      "confirmed_queries": 3,
+      "cards": 66,
+      "eligible_card_occurrences": 31
+    },
+    "DE": {
+      "queries": 3,
+      "confirmed_queries": 3,
+      "cards": 79,
+      "eligible_card_occurrences": 33
+    },
+    "AT": {
+      "queries": 3,
+      "confirmed_queries": 3,
+      "cards": 43,
+      "eligible_card_occurrences": 20
+    }
+  },
+  "limitation": "Amostra dos primeiros cards; contagens brutas incluem irrelevantes, não medem demanda nem competição. Data antiga + ativo não prova continuidade ou vendas."
+}

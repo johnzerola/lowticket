@@ -1,0 +1,12 @@
+[
+  {
+    "repository": "MADEVAL/MindFluence",
+    "commit": "da1ba8997aafad708188bab19069904fa40fc477",
+    "source_path": ".data/vendor/MADEVAL--MindFluence-da1ba8997aafad708188bab19069904fa40fc477"
+  },
+  {
+    "repository": "budaykumar754/behavioral-economics-ux",
+    "commit": "48da15a581c5c083e0f05eb03bd37eda90be2a69",
+    "source_path": ".data/vendor/budaykumar754--behavioral-economics-ux-48da15a581c5c083e0f05eb03bd37eda90be2a69"
+  }
+]

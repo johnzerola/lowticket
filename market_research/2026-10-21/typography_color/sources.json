@@ -1,0 +1,19 @@
+[
+  {
+    "key": "contrast",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "status": 200,
+    "excerpt": "Understanding Success Criterion 1.4.3: Contrast (Minimum) | WAI | W3C\nSkip to content\nWCAG 2.2 Understanding Docs\nInformative explanations, not required to meet WCAG\nAbout WCAG Understanding Docs\nW3C homepage\nWeb Accessibility Initiative (WAI) homepage\nAll Understanding Docs\nGuideline: Distinguishable\nPrevious SC: Audio Control\nNext SC: Resize Text\nPage Contents\nIn Brief\nSuccess Criterion\nIntent\nBenefits\nRelated Resources\nTechniques\nKey Terms\nReferences\nTest Rules\nUnderstanding\nSC 1.4.3\nContrast (Minimum) (Level AA)\nIn Brief\nGoal\nText can be seen by more people.\nWhat to do\nProvide sufficient c"
+  },
+  {
+    "key": "use_of_color",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+    "status": 200,
+    "excerpt": "Understanding Success Criterion 1.4.1: Use of Color | WAI | W3C\nSkip to content\nWCAG 2.2 Understanding Docs\nInformative explanations, not required to meet WCAG\nAbout WCAG Understanding Docs\nW3C homepage\nWeb Accessibility Initiative (WAI) homepage\nAll Understanding Docs\nGuideline: Distinguishable\nNext SC: Audio Control\nPage Contents\nIn Brief\nSuccess Criterion\nIntent\nBenefits\nExamples\nRelated Resources\nTechniques\nUnderstanding\nSC 1.4.1\nUse of Color (Level A)\nIn Brief\nGoal\nColor is not the only way of distinguishing information.\nWhat to do\nUse information in addition to color, such as shape or te"
+  },
+  {
+    "key": "color_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4383146/",
+    "error": "HTTP Error 503: Service Unavailable"
+  }
+]

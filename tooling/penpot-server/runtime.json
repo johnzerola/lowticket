@@ -1,0 +1,10 @@
+{
+  "source_package": "@penpot/mcp",
+  "version": "2.15.4",
+  "package_manager": "pnpm@10.31.0",
+  "note": "Original npm artifact omitted workspace lock; separately resolved and saved for local build. Matching Penpot file/plugin required.",
+  "local_packaging_patches": [
+    "Set packageManager=pnpm@10.31.0",
+    "Remove unused dangling penpot-mcp:file:.. dependency from server package"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "bin": {
+    "hyperframes": "bin/hyperframes.mjs",
+    "hyperframes-localize-fonts": "bin/hyperframes-localize-fonts.mjs"
+  },
+  "bugs": {
+    "url": "https://github.com/heygen-com/hyperframes/issues"
+  },
+  "dist": {
+    "shasum": "d0758eb6b8bedb70185c03d4867b1e2e0441e479",
+    "tarball": "https://registry.npmjs.org/hyperframes/-/hyperframes-0.8.185.tgz",
+    "fileCount": 643,
+    "integrity": "sha512-bYXG0eU+Jrzw9T/NHturAbtSNYvYfoqsLrWRkhhgCwJTtoOAa/Jr5CyqHEewSQcQRO5HbOzubI8yGtIFCiaLJA==",
+    "signatures": [
+      {
+        "sig": "MEUCIQDex0aqsT0R8iVkd+75UfuDrCR7htEYZm23t7I0ozb9PwIgH3pmbo/OXpm4+5lXyOjFsnu59GQh+qIXd3TBa8pb7jo=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "sig": "MEQCIGMFbku/OsfEXEra0oPeNBDVrqv1Y8eau1SqiX8urodKAiATQseLlZ+W68AeqBfamUq7+nQcTBxt9JzQ939yD2If1g==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/hyperframes@0.8.185",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 22579664
+  },
+  "name": "hyperframes",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    "./api": {
+      "types": "./dist/api.d.ts",
+      "import": "./dist/api.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "gitHead": "11023821c6e75d0b5581bbe1c1c57161a9c3de72",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "build": "bun run build:fonts && tsup && bun run build:runtime && bun run build:copy",
+    "typecheck": "tsc --noEmit",
+    "build:copy": "node scripts/build-copy.mjs",
+    "build:fonts": "node scripts/build-fonts.mjs",
+    "bench:startup": "node scripts/bench-startup.mjs",
+    "build:runtime": "tsx scripts/build-runtime.ts",
+    "gen:agent-dirs": "tsx scripts/sync-agent-dirs.ts",
+    "gen:skills-manifest": "tsx scripts/gen-skills-manifest.ts"
+  },
+  "_npmUser": {
+    "name": "GitHub Actions",
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+      "id": "github",
+      "oidcConfigId": "02d1fd6e-aed1-47c8-8ada-42dc1077ea45"
+    }
+  },
+  "homepage": "https://github.com/heygen-com/hyperframes#readme",
+  "repository": {
+    "url": "git+https://github.com/heygen-com/hyperframes.git",
+    "type": "git",
+    "directory": "packages/cli"
+  },
+  "_npmVersion": "11.19.1",
+  "description": "HyperFrames CLI \u2014 create, preview, and render HTML video compositions",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "jrusso1020",
+      "email": "jdrusso1020@gmail.com"
+    },
+    {
+      "name": "vancejs",
+      "email": "vance@heygen.com"
+    }
+  ],
+  "_nodeVersion": "24.22.0",
+  "dependencies": {
+    "hono": "^4.0.0",
+    "open": "^10.0.0",
+    "citty": "^0.2.1",
+    "debug": "^4.4.0",
+    "giget": "^3.2.0",
+    "yauzl": "^3.4.0",
+    "ignore": "^5.3.2",
+    "adm-zip": "^0.6.0",
+    "esbuild": "^0.25.12",
+    "fontkit": "^2.0.4",
+    "postcss": "^8.5.8",
+    "css-tree": "^3.2.1",
+    "puppeteer-core": "^25.10.0",
+    "compare-versions": "^6.1.1",
+    "@hono/node-server": "^2.0.5",
+    "@puppeteer/browsers": "^3.2.2"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "tsx": "^4.0.0",
+    "tsup": "^8.0.0",
+    "vitest": "^4.1.11",
+    "linkedom": "^0.18.12",
+    "picocolors": "^1.1.1",
+    "typescript": "^5.0.0",
+    "@types/node": "^25.0.10",
+    "@google/genai": "1.52.0",
+    "@clack/prompts": "^1.1.0",
+    "@types/fontkit": "^2.0.9",
+    "@types/css-tree": "^3.2.0",
+    "onnxruntime-node": "1.21.1",
+    "@hyperframes/core": "workspace:*",
+    "@hyperframes/lint": "workspace:*",
+    "@types/mime-types": "^3.0.1",
+    "@hyperframes/engine": "workspace:*",
+    "@hyperframes/studio": "workspace:*",
+    "@hyperframes/parsers": "workspace:*",
+    "@hyperframes/producer": "workspace:*",
+    "@hyperframes/aws-lambda": "workspace:*",
+    "@hyperframes/gcp-cloud-run": "workspace:*",
+    "@hyperframes/studio-server": "workspace:*"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.0"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/hyperframes_0.8.185_1792612425117_0.6111060006255327",
+    "host": "s3://npm-registry-packages-npm-production"
+  },
+  "_id": "hyperframes@0.8.185",
+  "version": "0.8.185"
+}

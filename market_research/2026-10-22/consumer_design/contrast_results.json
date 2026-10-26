@@ -1,0 +1,30 @@
+{
+  "method": "WCAG sRGB relative luminance",
+  "scope": "Opaque nominal tokens, not full raster image",
+  "results": [
+    {
+      "foreground": "forest",
+      "background": "ivory",
+      "role": "text",
+      "minimum": 4.5,
+      "ratio": 10.54227702751481,
+      "passes": true
+    },
+    {
+      "foreground": "orange",
+      "background": "ivory",
+      "role": "large_icon",
+      "minimum": 3.0,
+      "ratio": 3.2826292753282296,
+      "passes": true
+    },
+    {
+      "foreground": "forest",
+      "background": "orange",
+      "role": "icon_detail",
+      "minimum": 3.0,
+      "ratio": 3.2115344570734963,
+      "passes": true
+    }
+  ]
+}

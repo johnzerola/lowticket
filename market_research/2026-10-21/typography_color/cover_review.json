@@ -1,0 +1,18 @@
+{
+  "stage": "cover_concept_not_final",
+  "generator": "ChatGPT native image generation tool",
+  "generated_image_original": "/workspace/generated_images/exec-8a59218d-ebb8-42d4-991f-764778b836cb.png",
+  "preserved_copy": ".data/artifacts/covers/rotina21-navy-study-v1.png",
+  "sha256": "22cc59da34e03d27e767adeafd1a0323706878d6e01434fb87b01efbd1e7f9f8",
+  "review": {
+    "title_correct": true,
+    "21_days_visible": true,
+    "subtitle_accents_reviewed": true,
+    "format_footer_present": true,
+    "draft_label_present": true,
+    "draft_label_small_low_contrast": true,
+    "whole_image_wcag_certified": false,
+    "applied_to_pdf": false
+  },
+  "notes": "Título forte para miniatura; selo 21 dias e metáfora de próximo passo. Letra condensada só na capa. Rótulo de estudo pequeno/baixo contraste precisa ser reforçado se a peça for usada fora deste contexto. Texto final de produção deverá ser tipograficamente revisado; interior e capa anterior preservados."
+}

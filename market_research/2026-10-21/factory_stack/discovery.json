@@ -1,0 +1,315 @@
+[
+  {
+    "query": "hyperframe video",
+    "url": "https://api.github.com/search/repositories?q=hyperframe+video&per_page=5&sort=stars",
+    "total": 983,
+    "items": [
+      {
+        "full_name": "heygen-com/hyperframes",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "description": "Write HTML. Render video. Built for agents.",
+        "stargazers_count": 69182,
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      {
+        "full_name": "nateherkai/herk-edit-kit",
+        "html_url": "https://github.com/nateherkai/herk-edit-kit",
+        "description": "Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates.",
+        "stargazers_count": 1955,
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "feicaiclub/video-spec-builder",
+        "html_url": "https://github.com/feicaiclub/video-spec-builder",
+        "description": "video-spec-builder —— 把我想做个视频逼成一份精确到秒的分镜脚本 video-spec.md,交给 HyperFrames 渲染。一条命令装到 Claude Code / Cursor / Codex:npx skills add feicaiclub/video-spec-builder",
+        "stargazers_count": 1032,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "xiejunjie524/handdraw-story-video",
+        "html_url": "https://github.com/xiejunjie524/handdraw-story-video",
+        "description": "Turn hand-drawn story illustrations into 35–45 second line-reveal and gradual-coloring videos with HyperFrames.",
+        "stargazers_count": 789,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "heygen-com/hyperframes-launches",
+        "html_url": "https://github.com/heygen-com/hyperframes-launches",
+        "description": "Open-source HyperFrames compositions behind HeyGen's product launch videos.",
+        "stargazers_count": 622,
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      }
+    ]
+  },
+  {
+    "query": "ebook agent skill",
+    "url": "https://api.github.com/search/repositories?q=ebook+agent+skill&per_page=5&sort=stars",
+    "total": 35,
+    "items": [
+      {
+        "full_name": "jaccen/Awesome-Gaussian-Skills",
+        "html_url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+        "description": "900 arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research",
+        "stargazers_count": 166,
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      {
+        "full_name": "arturseo-geo/claude-code-skills",
+        "html_url": "https://github.com/arturseo-geo/claude-code-skills",
+        "description": "12 production-tested skills for Claude Code CLI — SEO/GEO, WordPress, content creation, marketing, ebook publishing, VPS management, AI agents, context engineering, token optimization, memory persistence, distribution. By TheGEOLab.net",
+        "stargazers_count": 13,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "ludengz/awesome-epub-translator-skill",
+        "html_url": "https://github.com/ludengz/awesome-epub-translator-skill",
+        "description": "AI-powered ePub translator for Claude Code — translate ebooks to any language with automatic style matching, parallel agents, and checkpoint resumability",
+        "stargazers_count": 11,
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "soluna/zlib-skill",
+        "html_url": "https://github.com/soluna/zlib-skill",
+        "description": "Self-contained Agent Skill for Z-Library and Anna's Archive ebook search and downloads",
+        "stargazers_count": 5,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "hevangel/media-agent-skills",
+        "html_url": "https://github.com/hevangel/media-agent-skills",
+        "description": "agent skills for media servers (Plex, Jellyfin), library managers (Kavita, Audiobookshelf), torrent tools (qBittorrent, nyaa, yify), and ebook/audiobook workflows",
+        "stargazers_count": 5,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  },
+  {
+    "query": "copywiz",
+    "url": "https://api.github.com/search/repositories?q=copywiz&per_page=5&sort=stars",
+    "total": 6,
+    "items": [
+      {
+        "full_name": "lmharriet/CopyWizard",
+        "html_url": "https://github.com/lmharriet/CopyWizard",
+        "description": "Copy wizard of legend by team yellow carrot",
+        "stargazers_count": 2,
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "lycis/copywiz",
+        "html_url": "https://github.com/lycis/copywiz",
+        "description": "A simple copy wizard for improved file copy",
+        "stargazers_count": 0,
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "Dabrowskiiii/copywizard-ai",
+        "html_url": "https://github.com/Dabrowskiiii/copywizard-ai",
+        "description": null,
+        "stargazers_count": 0,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "roshanxbot/copywizard-plus",
+        "html_url": "https://github.com/roshanxbot/copywizard-plus",
+        "description": null,
+        "stargazers_count": 0,
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "tanish303/CopyWizz",
+        "html_url": "https://github.com/tanish303/CopyWizz",
+        "description": null,
+        "stargazers_count": 0,
+        "archived": false,
+        "license": null
+      }
+    ]
+  },
+  {
+    "query": "ebook generator epub interactive",
+    "url": "https://api.github.com/search/repositories?q=ebook+generator+epub+interactive&per_page=5&sort=stars",
+    "total": 0,
+    "items": []
+  },
+  {
+    "query": "\"magic link\" \"purchase\"",
+    "url": "https://api.github.com/search/repositories?q=%22magic+link%22+%22purchase%22&per_page=5&sort=stars",
+    "total": 2,
+    "items": [
+      {
+        "full_name": "frameless-at/StripePaymentLinks",
+        "html_url": "https://github.com/frameless-at/StripePaymentLinks",
+        "description": "Manage Stripe payment-link redirects, purchase mapping, magic-link soft login,  consolidated access emails and Bootstrap modals",
+        "stargazers_count": 4,
+        "archived": false,
+        "license": null
+      },
+      {
+        "full_name": "FrostspireKaelin81/marketplace-magic-link-handoff",
+        "html_url": "https://github.com/FrostspireKaelin81/marketplace-magic-link-handoff",
+        "description": "Typed magic-link sign-in that hands a purchased seller asset to a verified buyer.",
+        "stargazers_count": 0,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  },
+  {
+    "query": "marketing skills copywriting",
+    "url": "https://api.github.com/search/repositories?q=marketing+skills+copywriting&per_page=5&sort=stars",
+    "total": 213,
+    "items": [
+      {
+        "full_name": "coreyhaines31/marketingskills",
+        "html_url": "https://github.com/coreyhaines31/marketingskills",
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "stargazers_count": 55831,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "zubair-trabzada/ai-marketing-claude",
+        "html_url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+        "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
+        "stargazers_count": 2777,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "mikiarlo3/ai-copywriter",
+        "html_url": "https://github.com/mikiarlo3/ai-copywriter",
+        "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone.",
+        "stargazers_count": 1232,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      {
+        "full_name": "LeoYeAI/openclaw-marketing-skills",
+        "html_url": "https://github.com/LeoYeAI/openclaw-marketing-skills",
+        "description": "33 battle-tested marketing skills for OpenClaw agents — Powered by MyClaw.ai",
+        "stargazers_count": 1048,
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      {
+        "full_name": "Yuzzyuk/marketing-os",
+        "html_url": "https://github.com/Yuzzyuk/marketing-os",
+        "description": "An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor.",
+        "stargazers_count": 560,
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      }
+    ]
+  }
+]

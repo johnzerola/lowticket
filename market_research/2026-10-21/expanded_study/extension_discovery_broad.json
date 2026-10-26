@@ -1,0 +1,122 @@
+[
+  {
+    "query": "\"ad library\" \"extension\"",
+    "url": "https://api.github.com/search/repositories?q=%22ad+library%22+%22extension%22&per_page=15&sort=updated",
+    "items": [
+      {
+        "full_name": "GiginoGigetto1/longrunner",
+        "description": "Longrunner – Chrome extension for the Meta Ad Library (website)",
+        "updated_at": "2026-10-20T15:30:06Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "ferdous-nahid/adlens-extension",
+        "description": "Chrome extension to scan, analyze, save and export ads from Meta Ad Library",
+        "updated_at": "2026-10-14T11:08:34Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "Smart-WP-Plugins/unwan-address-library-for-woocommerce",
+        "description": "An extension for WooCommerce which gives customers a reusable address book for My Account, classic checkout, and Checkout Blocks.",
+        "updated_at": "2026-10-05T17:29:24Z",
+        "stargazers_count": 2
+      },
+      {
+        "full_name": "connradolisboa/ad-library-clipboard",
+        "description": "Extension for chrome to copy ad copy, CTAs, links and ad creative (videos are downloaded)",
+        "updated_at": "2026-08-24T22:30:42Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "Rudyy75/Titan-AdHunter",
+        "description": "A Chrome extension that automates the analysis of ads from the Meta Ad Library to identify websites with user registration (sign-up) forms.",
+        "updated_at": "2026-07-11T17:17:31Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "PegasusTech-VN/ads-library-extension",
+        "description": null,
+        "updated_at": "2026-07-10T04:22:51Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "hexmeds/fb-ad-library-scraper",
+        "description": "Facebook Ad Library Scraper Chrome Extension to find winning products in Morocco",
+        "updated_at": "2026-06-23T19:39:41Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "Envisionxperts/Meta-Ads-Library-Video-Downloader-Extension",
+        "description": "Meta Ads Library Video Downloader Extension – A lightweight browser extension that allows users to quickly download videos directly from the Meta Ads Library in MP4 format with a simple one-click download experience. Designed for speed, reliability, and easy access to ad creatives without unnecessary features.",
+        "updated_at": "2026-06-18T12:34:52Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "rashedoz/ad-library-downloader-chrome-extension",
+        "description": null,
+        "updated_at": "2026-04-27T16:33:09Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "ricardosanabriark-sudo/master-escala-extension",
+        "description": "Chrome Extension Spy Ad Library - Solo extension",
+        "updated_at": "2026-04-07T04:20:50Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "rassul-red/facebook-adslibrary-parser",
+        "description": "A powerful Chrome Extension for scraping Facebook Ad Library at scale.",
+        "updated_at": "2026-09-27T15:32:57Z",
+        "stargazers_count": 2
+      },
+      {
+        "full_name": "leizhiguang1/fb-ads-library-downloader",
+        "description": "chrome extension to get data from ads in FB ads library . Then upload to Supabase",
+        "updated_at": "2025-04-30T09:33:24Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "leizhiguang1/facebook-ads-library-privacy",
+        "description": "Privacy Policy for Facebook Ads Library Downloader Chrome Extension",
+        "updated_at": "2025-04-28T12:12:05Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "arasateser/Tiktok-Filter-Extension",
+        "description": "A Chrome extension that automatically loads ads on Tiktok Ad Library, removes duplicate ads, filters to make product analysis faster and more efficient.",
+        "updated_at": "2025-03-01T15:50:29Z",
+        "stargazers_count": 1
+      },
+      {
+        "full_name": "Jaider45/gc-dowload-ads-library",
+        "description": "Extensión que te permite descargar anuncios de la biblioteca de Meta Ads con un solo clic. ¡Facilita tu investigación de anuncios y ahorra tiempo!",
+        "updated_at": "2025-01-28T03:55:28Z",
+        "stargazers_count": 1
+      }
+    ]
+  },
+  {
+    "query": "\"ads library\" \"filter\"",
+    "url": "https://api.github.com/search/repositories?q=%22ads+library%22+%22filter%22&per_page=15&sort=updated",
+    "items": [
+      {
+        "full_name": "ot2dz/adscloud",
+        "description": "Meta Ads Library dashboard (HTTP engine) with launch-date filtering",
+        "updated_at": "2026-10-21T06:04:01Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "mighty-programmer/AdVault",
+        "description": "Download and research public Facebook Ads Library creatives with EU reach filtering and reach-aware filenames.",
+        "updated_at": "2026-08-20T18:58:45Z",
+        "stargazers_count": 0
+      },
+      {
+        "full_name": "VARUN-KUSH/facebook-ads-library-chrome-extension",
+        "description": "chrome extension for facebook ads library for filtering duplicated ads",
+        "updated_at": "2024-07-22T21:50:11Z",
+        "stargazers_count": 1
+      }
+    ]
+  }
+]

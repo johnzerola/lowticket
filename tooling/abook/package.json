@@ -1,0 +1,8 @@
+{
+  "name": "brandos-abook-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@luckrnx09/abook": "1.0.2"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "enabled": false,
+  "sink": null,
+  "events": {
+    "page_view": {
+      "source": "client",
+      "financial": false
+    },
+    "checkout_started": {
+      "source": "client",
+      "financial": false
+    },
+    "upsell_viewed": {
+      "source": "client",
+      "financial": false
+    },
+    "payment_confirmed": {
+      "source": "verified_provider_webhook",
+      "financial": true
+    },
+    "refund_confirmed": {
+      "source": "verified_provider_webhook",
+      "financial": true
+    }
+  },
+  "rules": [
+    "Compras e reembolsos exigem webhook verificado e idempotência.",
+    "Não registrar nome de criança, laudo, diário ou informação de saúde.",
+    "Cliques e aceites de oferta não equivalem a receita."
+  ]
+}

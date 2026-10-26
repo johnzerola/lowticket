@@ -1,0 +1,1069 @@
+{
+  "slug": "receitas-faceis",
+  "title": "Receitas Fáceis",
+  "subtitle": "20 ideias para cozinhar com ingredientes do cotidiano",
+  "kind": "recipes",
+  "theme": {
+    "ink": "#3D3027",
+    "paper": "#FFF6DC",
+    "accent": "#B43E29",
+    "heading_font": "DejaVu Sans"
+  },
+  "validation": "20 formulações culinárias completas com tempos e rendimentos estimados, não testadas em cozinha nesta produção. Teste de preparo e revisão culinária pendentes; não vender como receitas testadas.",
+  "recipes": [
+    {
+      "title": "Arroz com cenoura e ervilha",
+      "time": "25–35 minutos",
+      "portions": 2,
+      "equipment": "Panela com tampa",
+      "ingredients": [
+        {
+          "name": "arroz cru",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "ervilha cozida ou congelada",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 320,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Lave os vegetais e prepare a cenoura em cubos pequenos e a cebola picada. Use ervilha pronta para cozinhar conforme sua embalagem.",
+        "Aqueça o azeite em fogo médio e refogue a cebola sem queimar. Junte a cenoura e mexa por alguns minutos; acrescente o arroz.",
+        "Adicione a água e cozinhe em fogo baixo, com a tampa parcialmente fechada conforme a panela. Junte a ervilha perto do final, respeitando o tempo de cocção indicado na embalagem.",
+        "Confira se o arroz está cozido. Se faltar líquido e o grão ainda estiver firme, acrescente um pouco de água quente e continue. Desligue e deixe repousar brevemente antes de soltar com um garfo."
+      ],
+      "note": "A absorção depende do tipo de arroz. As porções são estimadas; sirva com um acompanhamento de sua escolha. Sal e temperos são opcionais e devem ser ajustados ao paladar."
+    },
+    {
+      "title": "Macarrão com molho de tomate simples",
+      "time": "20–30 minutos",
+      "portions": 2,
+      "equipment": "Duas panelas e escorredor",
+      "ingredients": [
+        {
+          "name": "macarrão seco",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "alho",
+          "quantity": 1,
+          "unit": "dente"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 1500,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Lave e corte os tomates. Pique a cebola e o alho. Se usar molho pronto no lugar do tomate, confira a embalagem e ajuste o líquido.",
+        "Refogue cebola e alho no azeite em fogo médio. Acrescente o tomate e cozinhe até amaciar, mexendo e adicionando pequenas quantidades de água se necessário.",
+        "Cozinhe o macarrão em água fervente pelo tempo indicado na embalagem. Prove a textura com utensílio limpo, sem usar o mesmo utensílio já levado à boca.",
+        "Escorra e misture ao molho quente. Se precisar, use um pouco da água de cozimento para ajustar a consistência. Sirva logo após o preparo."
+      ],
+      "note": "O tipo de macarrão muda o tempo de cocção. A receita pode conter trigo e ovos conforme o produto escolhido; confira os ingredientes da embalagem."
+    },
+    {
+      "title": "Omelete de abobrinha",
+      "time": "15–25 minutos",
+      "portions": 2,
+      "equipment": "Frigideira antiaderente com tampa",
+      "ingredients": [
+        {
+          "name": "ovos",
+          "quantity": 4,
+          "unit": "unidade"
+        },
+        {
+          "name": "abobrinha",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Lave a abobrinha e corte em pedaços pequenos. Quebre cada ovo primeiro em um recipiente separado, confira e transfira para uma tigela limpa. Bata com um garfo.",
+        "Refogue cebola e abobrinha no azeite até amaciarem. Distribua os vegetais pela frigideira e acrescente os ovos batidos.",
+        "Cozinhe em fogo baixo com tampa, sem deixar a base queimar. Vire com cuidado somente se isso for seguro com sua frigideira e utensílios.",
+        "O centro deve ficar completamente cozido. Para conferir com termômetro culinário, pratos com ovos devem alcançar 71 °C. Não use apenas a cor da base para decidir."
+      ],
+      "note": "Contém ovos. Uma frigideira menor produz uma omelete mais alta e pode exigir mais tempo para cozinhar o centro."
+    },
+    {
+      "title": "Frango de panela com cenoura",
+      "time": "30–45 minutos",
+      "portions": 2,
+      "equipment": "Panela com tampa e termômetro culinário",
+      "ingredients": [
+        {
+          "name": "frango cru sem osso",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 180,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Use tábua e utensílios separados para o frango cru. Não lave o frango cru: respingos podem espalhar contaminação. Corte os vegetais lavados antes de manipular a carne, ou higienize as superfícies entre etapas.",
+        "Refogue a cebola no azeite e adicione o frango em pedaços. Mexa para aquecer as superfícies, sem considerar essa etapa suficiente para torná-lo seguro.",
+        "Junte tomate, cenoura e água. Tampe e cozinhe em fogo moderado, mexendo e acrescentando líquido se necessário para não secar.",
+        "Confira o maior pedaço com termômetro: frango deve alcançar pelo menos 74 °C no interior. Continue cozinhando se não alcançar. Use utensílio limpo para servir."
+      ],
+      "note": "A duração varia com o tamanho dos pedaços e a panela. Cor e ausência de líquido rosado não substituem a conferência de temperatura."
+    },
+    {
+      "title": "Lentilha com legumes",
+      "time": "35–50 minutos",
+      "portions": 2,
+      "equipment": "Panela com tampa",
+      "ingredients": [
+        {
+          "name": "lentilha seca",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "alho",
+          "quantity": 1,
+          "unit": "dente"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 650,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Escolha a lentilha, retire eventuais resíduos e lave conforme as orientações do fabricante. Confira se a embalagem pede demolho ou outro preparo.",
+        "Refogue cebola e alho no azeite. Junte a cenoura em cubos, a lentilha e a água.",
+        "Cozinhe em fervura moderada até a lentilha ficar macia e bem cozida. Mexa e observe o líquido; acrescente água quente se necessário.",
+        "Ajuste a consistência ao final, deixando mais caldo ou cozinhando brevemente sem tampa. Sirva com um acompanhamento que combine com sua refeição."
+      ],
+      "note": "O tipo e a idade da lentilha alteram o tempo. Não use a duração sugerida como único critério de cocção."
+    },
+    {
+      "title": "Salada de grão-de-bico",
+      "time": "15–20 minutos com grão já cozido",
+      "portions": 2,
+      "equipment": "Tigela, faca e escorredor",
+      "ingredients": [
+        {
+          "name": "grão-de-bico cozido e escorrido",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "pepino",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "suco de limão",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Use grão-de-bico já cozido corretamente e conservado sob refrigeração ou produto enlatado pronto para uso. Confira validade e integridade da embalagem.",
+        "Lave os vegetais e faça a higienização adequada aos que serão consumidos crus, seguindo orientação sanitária e rótulo de produto próprio para alimentos quando utilizado.",
+        "Corte os vegetais e misture ao grão-de-bico em tigela limpa. Acrescente azeite e limão e misture delicadamente.",
+        "Sirva em seguida ou mantenha em recipiente fechado sob refrigeração. O limão dá sabor, mas não substitui higienização nem conservação refrigerada."
+      ],
+      "note": "A receita começa com grão cozido; o tempo não inclui demolho e cocção do grão seco. É uma preparação fria."
+    },
+    {
+      "title": "Sopa de abóbora e batata",
+      "time": "30–45 minutos",
+      "portions": 2,
+      "equipment": "Panela e amassador ou mixer apropriado",
+      "ingredients": [
+        {
+          "name": "abóbora descascada",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "batata",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 650,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Corte abóbora e batata em cubos de tamanho semelhante. Se a casca da abóbora for difícil, escolha uma versão já preparada por fornecedor adequado em vez de forçar o corte.",
+        "Refogue a cebola no azeite. Junte os legumes e a água e cozinhe até ficarem macios.",
+        "Amasse na própria panela ou use equipamento apropriado seguindo as instruções para líquidos quentes. Não feche líquido muito quente em um liquidificador inadequado.",
+        "Volte ao aquecimento se necessário e ajuste a consistência com água quente. Sirva em temperatura segura para quem vai consumir."
+      ],
+      "note": "O ponto pode ficar rústico, com pedaços, sem perder a proposta. Equipamentos e variedade de abóbora alteram a textura e o tempo."
+    },
+    {
+      "title": "Cuscuz de milho com ovo",
+      "time": "25–35 minutos",
+      "portions": 2,
+      "equipment": "Cuscuzeira ou equipamento indicado na embalagem e panela",
+      "ingredients": [
+        {
+          "name": "flocos de milho para cuscuz",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "água",
+          "quantity": 90,
+          "unit": "ml"
+        },
+        {
+          "name": "ovos",
+          "quantity": 2,
+          "unit": "unidade"
+        },
+        {
+          "name": "azeite",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Hidrate os flocos com a água e deixe descansar pelo período indicado pelo fabricante. A proporção pode variar: siga a embalagem se ela indicar outra medida.",
+        "Prepare a cuscuzeira sem deixar a água tocar a parte do cuscuz. Distribua os flocos sem compactar e cozinhe no vapor conforme as instruções do equipamento.",
+        "Em outra panela, cozinhe os ovos até clara e gema ficarem firmes. Resfrie o suficiente para manipular e descasque com mãos e utensílios limpos.",
+        "Solte o cuscuz, distribua o ovo e finalize com o azeite. Sirva logo após o preparo, cuidando do vapor ao abrir o equipamento."
+      ],
+      "note": "Contém ovos. Não improvise uma montagem instável de panelas para produzir vapor; use equipamento apropriado."
+    },
+    {
+      "title": "Sanduíche de atum e pepino",
+      "time": "10–15 minutos",
+      "portions": 2,
+      "equipment": "Tigela e faca",
+      "ingredients": [
+        {
+          "name": "atum em conserva escorrido",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "pão de forma",
+          "quantity": 4,
+          "unit": "fatia"
+        },
+        {
+          "name": "pepino",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "iogurte natural",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "suco de limão",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Confira o atum, abra a embalagem e escorra. Separe o que será usado com utensílio limpo; cuide do restante conforme a orientação da embalagem.",
+        "Lave e higienize o pepino para consumo cru. Corte em fatias finas. Misture o atum ao iogurte e ao limão.",
+        "Distribua a mistura em duas fatias de pão, acrescente o pepino e feche com as outras duas.",
+        "Consuma em seguida ou mantenha refrigerado até servir. Para transportar, use condição adequada de refrigeração; não deixe o recheio perecível em uma bolsa comum por horas."
+      ],
+      "note": "Contém peixe e leite; o pão pode conter trigo, soja e outros ingredientes. Confira rótulos em caso de alergia."
+    },
+    {
+      "title": "Panqueca de banana e aveia",
+      "time": "15–25 minutos",
+      "portions": 2,
+      "equipment": "Tigela e frigideira com tampa",
+      "ingredients": [
+        {
+          "name": "banana sem casca",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "ovos",
+          "quantity": 2,
+          "unit": "unidade"
+        },
+        {
+          "name": "aveia em flocos finos",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Amasse a banana com um garfo. Quebre e confira os ovos em recipiente separado e misture à fruta.",
+        "Junte a aveia e deixe a mistura repousar brevemente enquanto aquece a frigideira em fogo baixo com uma pequena quantidade de azeite.",
+        "Faça panquecas pequenas e não muito espessas. Cozinhe dos dois lados, com cuidado ao virar, até o interior ficar cozido.",
+        "Para conferir com termômetro, a preparação com ovos deve alcançar 71 °C. Não retire apenas porque a superfície dourou; reduza o fogo se o exterior estiver queimando antes do centro cozinhar."
+      ],
+      "note": "Contém ovos. Aveia pode apresentar contaminação por cereais com glúten; quem precisa de restrição deve conferir certificação e orientação individual."
+    },
+    {
+      "title": "Aveia cremosa com banana",
+      "time": "10–20 minutos",
+      "portions": 2,
+      "equipment": "Panela pequena",
+      "ingredients": [
+        {
+          "name": "leite",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "aveia em flocos",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "banana sem casca",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Coloque leite e aveia em uma panela com espaço para mexer. Aqueça em fogo baixo a médio, mexendo para não grudar.",
+        "Cozinhe até a aveia ficar macia e o líquido engrossar. Se espessar demais antes de cozinhar, acrescente um pouco de leite ou água e continue mexendo.",
+        "Amasse parte da banana e misture perto do final. Use o restante em pedaços sobre a porção servida.",
+        "Deixe amornar o suficiente para consumir sem queimadura. Não deixe a panela sem atenção, pois o leite pode subir durante a fervura."
+      ],
+      "note": "Contém leite. Bebida vegetal pode mudar textura, ingredientes e alergênicos; não é uma substituição nutricional equivalente por padrão."
+    },
+    {
+      "title": "Legumes assados do cotidiano",
+      "time": "40–60 minutos",
+      "portions": 2,
+      "equipment": "Assadeira e forno",
+      "ingredients": [
+        {
+          "name": "batata",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "abobrinha",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Preaqueça o forno a aproximadamente 200 °C. Lave os vegetais e corte batata e cenoura em pedaços menores que os da abobrinha, para aproximar os tempos.",
+        "Misture com azeite e distribua na assadeira sem amontoar demais. Use temperos de sua preferência, se desejar.",
+        "Asse, mexendo na metade do processo com utensílio adequado. Observe o forno: tempo, posição e quantidade na assadeira alteram o resultado.",
+        "Retire quando os legumes estiverem cozidos e a batata puder ser perfurada com facilidade. Use proteção térmica e apoie a assadeira em superfície resistente ao calor."
+      ],
+      "note": "O tempo inclui uma estimativa de aquecimento e cocção. Uma assadeira muito cheia pode cozinhar no próprio vapor em vez de dourar."
+    },
+    {
+      "title": "Arroz de forno com legumes",
+      "time": "30–45 minutos com arroz pronto",
+      "portions": 2,
+      "equipment": "Tigela, refratário e forno",
+      "ingredients": [
+        {
+          "name": "arroz cozido",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura ralada",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "ervilha cozida ou congelada",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "queijo ralado",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "água",
+          "quantity": 50,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Use arroz preparado e refrigerado corretamente, preferencialmente do mesmo dia ou do anterior. Não reaproveite arroz que ficou fora da refrigeração por tempo inadequado ou cuja conservação é desconhecida.",
+        "Misture o arroz com cenoura, ervilha e tomate em pedaços. Acrescente a água para evitar ressecamento e transfira para um refratário próprio para forno.",
+        "Cubra com o queijo e aqueça em forno preaquecido a aproximadamente 180 °C. Proteja com tampa apropriada ou papel indicado para esse uso se estiver ressecando.",
+        "Confira o centro: sobras reaquecidas devem alcançar 74 °C. O queijo derretido na superfície não comprova que o interior aqueceu o suficiente."
+      ],
+      "note": "Contém leite. Reaquecimento não torna seguro um alimento que foi conservado de maneira inadequada."
+    },
+    {
+      "title": "Feijão com caldo e tomate",
+      "time": "20–30 minutos com feijão pronto",
+      "portions": 2,
+      "equipment": "Panela",
+      "ingredients": [
+        {
+          "name": "feijão cozido com caldo",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "alho",
+          "quantity": 1,
+          "unit": "dente"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 150,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Comece com feijão corretamente cozido e conservado, ou produto pronto para uso. Esta receita não descreve o preparo de grãos crus.",
+        "Refogue cebola e alho no azeite. Junte tomate picado e deixe amaciar.",
+        "Acrescente o feijão e água conforme a consistência desejada. Amasse uma pequena parte dos grãos para engrossar, se quiser.",
+        "Aqueça de maneira uniforme, mexendo. Quando usar feijão refrigerado como sobra, confira 74 °C no centro do preparo antes de servir. Não deixe a panela morna por longo período."
+      ],
+      "note": "A quantidade de água depende do caldo inicial. O tempo não inclui cocção do feijão seco; siga instruções seguras específicas para esse preparo."
+    },
+    {
+      "title": "Salada de batata, cenoura e ovo",
+      "time": "30–45 minutos",
+      "portions": 2,
+      "equipment": "Panela, escorredor e tigela",
+      "ingredients": [
+        {
+          "name": "batata",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "ovos",
+          "quantity": 2,
+          "unit": "unidade"
+        },
+        {
+          "name": "iogurte natural",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Lave, descasque quando necessário e corte os vegetais. Cozinhe em água até ficarem macios, sem desmanchar. Escorra com cuidado.",
+        "Cozinhe os ovos separadamente até clara e gema firmes. Resfrie para manipular e corte com utensílio limpo.",
+        "Misture os ingredientes numa tigela limpa quando os vegetais tiverem perdido o excesso de calor. Acrescente iogurte e azeite.",
+        "Refrigere prontamente em recipiente adequado se não for servir. Não espere uma grande quantidade esfriar por horas na bancada; divida em recipientes rasos e cuide da refrigeração."
+      ],
+      "note": "Contém ovos e leite. Não é preparação para ficar exposta ao calor numa mesa por tempo prolongado."
+    },
+    {
+      "title": "Creme rústico de milho",
+      "time": "20–30 minutos",
+      "portions": 2,
+      "equipment": "Panela e garfo ou amassador",
+      "ingredients": [
+        {
+          "name": "milho cozido e escorrido",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "leite",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "aveia em flocos finos",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Amasse parte do milho com um garfo, mantendo alguns grãos inteiros. Pique a cebola.",
+        "Refogue a cebola no azeite e acrescente o milho. Junte o leite e a aveia aos poucos, mexendo para distribuir.",
+        "Cozinhe em fogo baixo até a aveia amaciar e o creme engrossar. Mexa o fundo para evitar que grude.",
+        "Ajuste com um pouco de líquido se necessário e sirva quente, em temperatura confortável para consumo. A textura desta versão é rústica, não completamente lisa."
+      ],
+      "note": "Contém leite. O milho deve estar cozido ou pronto para consumo conforme a embalagem; não utilizar espiga crua sem adaptar a cocção."
+    },
+    {
+      "title": "Tofu com brócolis e cenoura",
+      "time": "25–35 minutos",
+      "portions": 2,
+      "equipment": "Frigideira ampla",
+      "ingredients": [
+        {
+          "name": "tofu firme",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "brócolis",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "molho de soja",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "água",
+          "quantity": 50,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Confira a conservação e as orientações da embalagem do tofu. Escorra e corte em cubos. Lave os vegetais e corte em pedaços pequenos para facilitar a cocção.",
+        "Aqueça o azeite e doure o tofu com cuidado, sem mexer o tempo inteiro. Retire para um recipiente limpo se precisar de espaço.",
+        "Acrescente cenoura, brócolis e água à frigideira. Tampe por alguns minutos, cuidando para não secar, até os vegetais ficarem cozidos no ponto desejado.",
+        "Junte o tofu e o molho de soja e aqueça de maneira uniforme. Prove antes de acrescentar outro tempero salgado."
+      ],
+      "note": "Contém soja; muitos molhos de soja também contêm trigo. Confira os rótulos e não trate esta preparação como garantia de dieta específica."
+    },
+    {
+      "title": "Peixe de forno com tomate",
+      "time": "25–40 minutos",
+      "portions": 2,
+      "equipment": "Refratário, forno e termômetro culinário",
+      "ingredients": [
+        {
+          "name": "filé de peixe cru",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "tomate",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "suco de limão",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "azeite",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Mantenha o peixe refrigerado até o preparo. Se estiver congelado, descongele de forma segura, conforme embalagem e orientação sanitária, sem deixá-lo por horas na bancada.",
+        "Disponha cebola e tomate cortados num refratário próprio para forno. Acrescente o peixe, limão e azeite. Confira e retire espinhas quando possível, sem prometer ausência total.",
+        "Asse em forno preaquecido a aproximadamente 200 °C. Observe a espessura dos filés e evite que o fundo seque; adicione um pouco de água se necessário.",
+        "Confira o ponto com termômetro: o interior do peixe deve atingir 63 °C. Retire com proteção térmica e sirva com cuidado para eventuais espinhas."
+      ],
+      "note": "Contém peixe. O tempo muda bastante com espessura e temperatura inicial; limão não substitui cocção segura."
+    },
+    {
+      "title": "Iogurte com fruta e aveia",
+      "time": "10–15 minutos",
+      "portions": 2,
+      "equipment": "Tigela e faca",
+      "ingredients": [
+        {
+          "name": "iogurte natural",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "banana sem casca",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "aveia em flocos",
+          "quantity": 40,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Confira validade e conservação do iogurte. Separe tigelas e utensílios limpos.",
+        "Prepare a banana perto da hora de servir e corte ou amasse conforme preferência.",
+        "Distribua o iogurte, a fruta e a aveia entre as duas porções. Se a aveia precisar de preparo específico indicado na embalagem, siga essa orientação.",
+        "Consuma em seguida ou mantenha refrigerado. Para transportar, preserve a cadeia de frio e use recipiente apropriado."
+      ],
+      "note": "Contém leite. Esta é uma combinação culinária, não uma recomendação nutricional personalizada nem promessa de controle de peso."
+    },
+    {
+      "title": "Farofa de cenoura",
+      "time": "15–25 minutos",
+      "portions": 2,
+      "equipment": "Frigideira ou panela ampla",
+      "ingredients": [
+        {
+          "name": "farinha de mandioca pronta para uso",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "cenoura",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "name": "cebola",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "azeite",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Lave e rale a cenoura. Pique a cebola. Use farinha de mandioca própria para uso culinário conforme o rótulo, não produto cru sem preparo indicado.",
+        "Refogue a cebola no azeite em fogo médio. Acrescente a cenoura e mexa até amaciar parcialmente.",
+        "Reduza o fogo e acrescente a farinha aos poucos, mexendo para distribuir o azeite e evitar que queime.",
+        "Cozinhe brevemente até obter a textura desejada e sirva como acompanhamento. Se preferir uma farofa mais úmida, reduza a farinha em um próximo teste e registre o ajuste."
+      ],
+      "note": "As porções são de acompanhamento, não de refeição completa. Observe as características da farinha escolhida, que alteram a absorção."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Uma cozinha possível",
+      "body": "Este caderno reúne vinte ideias de preparo, pensadas para duas porções estimadas e ingredientes do cotidiano. Ele combina receitas, planejamento de refeições e uma lista de compras. A proposta é reduzir decisões na hora da fome, sem exigir que você cozinhe todas as opções ou compre uma despensa inteira.\n\nAs formulações desta edição foram desenvolvidas editorialmente e ainda precisam de teste em cozinha. Tempos, quantidades finais e desempenho dos equipamentos são estimativas, não medições de uma rodada culinária. As ilustrações não são fotografias das receitas preparadas. Use os registros de teste para ajustar o material antes de apresentar a coleção como validada.\n\nLeia uma receita inteira antes de começar. Confira equipamento, quantidade, cocção de ingredientes prévios e alergênicos. Algumas opções partem de arroz, feijão ou grão-de-bico já cozidos; os tempos dessas receitas não incluem preparar o ingrediente seco.\n\nNão há promessa de emagrecimento, dieta terapêutica ou equivalência nutricional entre substituições. Necessidades alimentares específicas podem exigir orientação individual e produtos adequados.",
+      "fields": []
+    },
+    {
+      "title": "Prepare a bancada e cuide dos alimentos",
+      "body": "Lave as mãos e use superfícies e utensílios limpos. Separe alimentos crus de alimentos prontos para consumo. Cuide de tábuas e facas depois de manipular carnes, aves e peixe. Não lave frango cru: os respingos podem espalhar microrganismos pela cozinha.\n\nVegetais consumidos crus precisam de higienização apropriada. Siga orientação sanitária e o rótulo de produto próprio para alimentos, quando usado. Detergente e produtos de limpeza doméstica não são substitutos. Limão e vinagre usados para dar sabor não garantem higienização.\n\nUse um termômetro culinário quando a segurança depende da temperatura interna. Referências consultadas indicam 74 °C para aves e sobras reaquecidas, 71 °C para pratos com ovos e 63 °C para peixe. Cor, crosta ou vapor visível não comprovam sozinhos que o centro atingiu uma temperatura segura.\n\nRefrigere perecíveis prontamente, em geral dentro de duas horas, ou uma hora quando a temperatura ambiente ultrapassar aproximadamente 32 °C. Mantenha a geladeira a 4 °C ou menos e consulte a conservação específica do alimento. O tempo passado fora de refrigeração durante preparo, transporte e serviço também importa.",
+      "fields": []
+    },
+    {
+      "title": "Escolha duas refeições antes de comprar",
+      "body": "Comece verificando o que já existe e suas condições de conservação. Escolha duas refeições que usem algum ingrediente em comum, sem exigir que você repita exatamente o mesmo prato. Cenoura, tomate e cebola aparecem em várias opções, mas alimentos comprados não precisam entrar em todas as receitas.\n\nSepare ingredientes secos dos perecíveis e observe o que precisa estar cozido antecipadamente. Uma lista útil distingue “arroz cru” de “arroz cozido”: são entradas diferentes nas receitas, não pesos intercambiáveis. O planejador digital mantém essa distinção.\n\nNo mini-site, escolha refeições e a escala de duas, quatro ou seis porções estimadas. A lista soma quantidades com o mesmo nome e unidade, excluindo a água. Ela não converte automaticamente um ingrediente pronto para peso cru, nem arredonda embalagens ou verifica estoque. Confira a lista antes de comprar.\n\nEscalar ingredientes não garante o mesmo tempo de preparo: mais alimento pode exigir outra panela, várias etapas ou mais tempo de cocção. Prefira testar uma quantidade pequena antes de preparar uma porção maior para outras pessoas.",
+      "fields": [
+        "Duas receitas que quero experimentar",
+        "Ingredientes que já tenho",
+        "O que precisa de preparo antecipado"
+      ]
+    },
+    {
+      "title": "Receita 1 — Arroz com cenoura e ervilha",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 25–35 minutos.\n\n**Equipamento:** Panela com tampa.\n\n## Ingredientes\n\n- 140 g de arroz cru\n- 100 g de cenoura\n- 80 g de ervilha cozida ou congelada\n- 40 g de cebola\n- 10 ml de azeite\n- 320 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Lave os vegetais e prepare a cenoura em cubos pequenos e a cebola picada. Use ervilha pronta para cozinhar conforme sua embalagem.\n\n2. Aqueça o azeite em fogo médio e refogue a cebola sem queimar. Junte a cenoura e mexa por alguns minutos; acrescente o arroz.\n\n3. Adicione a água e cozinhe em fogo baixo, com a tampa parcialmente fechada conforme a panela. Junte a ervilha perto do final, respeitando o tempo de cocção indicado na embalagem.\n\n4. Confira se o arroz está cozido. Se faltar líquido e o grão ainda estiver firme, acrescente um pouco de água quente e continue. Desligue e deixe repousar brevemente antes de soltar com um garfo.\n\n## Observe\n\nA absorção depende do tipo de arroz. As porções são estimadas; sirva com um acompanhamento de sua escolha. Sal e temperos são opcionais e devem ser ajustados ao paladar.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 0
+    },
+    {
+      "title": "Receita 2 — Macarrão com molho de tomate simples",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 20–30 minutos.\n\n**Equipamento:** Duas panelas e escorredor.\n\n## Ingredientes\n\n- 160 g de macarrão seco\n- 300 g de tomate\n- 50 g de cebola\n- 1 dente de alho\n- 10 ml de azeite\n- 1500 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Lave e corte os tomates. Pique a cebola e o alho. Se usar molho pronto no lugar do tomate, confira a embalagem e ajuste o líquido.\n\n2. Refogue cebola e alho no azeite em fogo médio. Acrescente o tomate e cozinhe até amaciar, mexendo e adicionando pequenas quantidades de água se necessário.\n\n3. Cozinhe o macarrão em água fervente pelo tempo indicado na embalagem. Prove a textura com utensílio limpo, sem usar o mesmo utensílio já levado à boca.\n\n4. Escorra e misture ao molho quente. Se precisar, use um pouco da água de cozimento para ajustar a consistência. Sirva logo após o preparo.\n\n## Observe\n\nO tipo de macarrão muda o tempo de cocção. A receita pode conter trigo e ovos conforme o produto escolhido; confira os ingredientes da embalagem.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 1
+    },
+    {
+      "title": "Receita 3 — Omelete de abobrinha",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 15–25 minutos.\n\n**Equipamento:** Frigideira antiaderente com tampa.\n\n## Ingredientes\n\n- 4 unidade de ovos\n- 150 g de abobrinha\n- 40 g de cebola\n- 10 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Lave a abobrinha e corte em pedaços pequenos. Quebre cada ovo primeiro em um recipiente separado, confira e transfira para uma tigela limpa. Bata com um garfo.\n\n2. Refogue cebola e abobrinha no azeite até amaciarem. Distribua os vegetais pela frigideira e acrescente os ovos batidos.\n\n3. Cozinhe em fogo baixo com tampa, sem deixar a base queimar. Vire com cuidado somente se isso for seguro com sua frigideira e utensílios.\n\n4. O centro deve ficar completamente cozido. Para conferir com termômetro culinário, pratos com ovos devem alcançar 71 °C. Não use apenas a cor da base para decidir.\n\n## Observe\n\nContém ovos. Uma frigideira menor produz uma omelete mais alta e pode exigir mais tempo para cozinhar o centro.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 2
+    },
+    {
+      "title": "Receita 4 — Frango de panela com cenoura",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 30–45 minutos.\n\n**Equipamento:** Panela com tampa e termômetro culinário.\n\n## Ingredientes\n\n- 300 g de frango cru sem osso\n- 150 g de cenoura\n- 70 g de cebola\n- 150 g de tomate\n- 10 ml de azeite\n- 180 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Use tábua e utensílios separados para o frango cru. Não lave o frango cru: respingos podem espalhar contaminação. Corte os vegetais lavados antes de manipular a carne, ou higienize as superfícies entre etapas.\n\n2. Refogue a cebola no azeite e adicione o frango em pedaços. Mexa para aquecer as superfícies, sem considerar essa etapa suficiente para torná-lo seguro.\n\n3. Junte tomate, cenoura e água. Tampe e cozinhe em fogo moderado, mexendo e acrescentando líquido se necessário para não secar.\n\n4. Confira o maior pedaço com termômetro: frango deve alcançar pelo menos 74 °C no interior. Continue cozinhando se não alcançar. Use utensílio limpo para servir.\n\n## Observe\n\nA duração varia com o tamanho dos pedaços e a panela. Cor e ausência de líquido rosado não substituem a conferência de temperatura.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 3
+    },
+    {
+      "title": "Receita 5 — Lentilha com legumes",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 35–50 minutos.\n\n**Equipamento:** Panela com tampa.\n\n## Ingredientes\n\n- 160 g de lentilha seca\n- 120 g de cenoura\n- 60 g de cebola\n- 1 dente de alho\n- 10 ml de azeite\n- 650 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Escolha a lentilha, retire eventuais resíduos e lave conforme as orientações do fabricante. Confira se a embalagem pede demolho ou outro preparo.\n\n2. Refogue cebola e alho no azeite. Junte a cenoura em cubos, a lentilha e a água.\n\n3. Cozinhe em fervura moderada até a lentilha ficar macia e bem cozida. Mexa e observe o líquido; acrescente água quente se necessário.\n\n4. Ajuste a consistência ao final, deixando mais caldo ou cozinhando brevemente sem tampa. Sirva com um acompanhamento que combine com sua refeição.\n\n## Observe\n\nO tipo e a idade da lentilha alteram o tempo. Não use a duração sugerida como único critério de cocção.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 4
+    },
+    {
+      "title": "Receita 6 — Salada de grão-de-bico",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 15–20 minutos com grão já cozido.\n\n**Equipamento:** Tigela, faca e escorredor.\n\n## Ingredientes\n\n- 300 g de grão-de-bico cozido e escorrido\n- 180 g de tomate\n- 120 g de pepino\n- 30 g de cebola\n- 15 ml de azeite\n- 15 ml de suco de limão\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Use grão-de-bico já cozido corretamente e conservado sob refrigeração ou produto enlatado pronto para uso. Confira validade e integridade da embalagem.\n\n2. Lave os vegetais e faça a higienização adequada aos que serão consumidos crus, seguindo orientação sanitária e rótulo de produto próprio para alimentos quando utilizado.\n\n3. Corte os vegetais e misture ao grão-de-bico em tigela limpa. Acrescente azeite e limão e misture delicadamente.\n\n4. Sirva em seguida ou mantenha em recipiente fechado sob refrigeração. O limão dá sabor, mas não substitui higienização nem conservação refrigerada.\n\n## Observe\n\nA receita começa com grão cozido; o tempo não inclui demolho e cocção do grão seco. É uma preparação fria.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 5
+    },
+    {
+      "title": "Receita 7 — Sopa de abóbora e batata",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 30–45 minutos.\n\n**Equipamento:** Panela e amassador ou mixer apropriado.\n\n## Ingredientes\n\n- 450 g de abóbora descascada\n- 150 g de batata\n- 60 g de cebola\n- 10 ml de azeite\n- 650 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Corte abóbora e batata em cubos de tamanho semelhante. Se a casca da abóbora for difícil, escolha uma versão já preparada por fornecedor adequado em vez de forçar o corte.\n\n2. Refogue a cebola no azeite. Junte os legumes e a água e cozinhe até ficarem macios.\n\n3. Amasse na própria panela ou use equipamento apropriado seguindo as instruções para líquidos quentes. Não feche líquido muito quente em um liquidificador inadequado.\n\n4. Volte ao aquecimento se necessário e ajuste a consistência com água quente. Sirva em temperatura segura para quem vai consumir.\n\n## Observe\n\nO ponto pode ficar rústico, com pedaços, sem perder a proposta. Equipamentos e variedade de abóbora alteram a textura e o tempo.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 6
+    },
+    {
+      "title": "Receita 8 — Cuscuz de milho com ovo",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 25–35 minutos.\n\n**Equipamento:** Cuscuzeira ou equipamento indicado na embalagem e panela.\n\n## Ingredientes\n\n- 120 g de flocos de milho para cuscuz\n- 90 ml de água\n- 2 unidade de ovos\n- 5 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Hidrate os flocos com a água e deixe descansar pelo período indicado pelo fabricante. A proporção pode variar: siga a embalagem se ela indicar outra medida.\n\n2. Prepare a cuscuzeira sem deixar a água tocar a parte do cuscuz. Distribua os flocos sem compactar e cozinhe no vapor conforme as instruções do equipamento.\n\n3. Em outra panela, cozinhe os ovos até clara e gema ficarem firmes. Resfrie o suficiente para manipular e descasque com mãos e utensílios limpos.\n\n4. Solte o cuscuz, distribua o ovo e finalize com o azeite. Sirva logo após o preparo, cuidando do vapor ao abrir o equipamento.\n\n## Observe\n\nContém ovos. Não improvise uma montagem instável de panelas para produzir vapor; use equipamento apropriado.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 7
+    },
+    {
+      "title": "Receita 9 — Sanduíche de atum e pepino",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 10–15 minutos.\n\n**Equipamento:** Tigela e faca.\n\n## Ingredientes\n\n- 120 g de atum em conserva escorrido\n- 4 fatia de pão de forma\n- 100 g de pepino\n- 50 g de iogurte natural\n- 5 ml de suco de limão\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Confira o atum, abra a embalagem e escorra. Separe o que será usado com utensílio limpo; cuide do restante conforme a orientação da embalagem.\n\n2. Lave e higienize o pepino para consumo cru. Corte em fatias finas. Misture o atum ao iogurte e ao limão.\n\n3. Distribua a mistura em duas fatias de pão, acrescente o pepino e feche com as outras duas.\n\n4. Consuma em seguida ou mantenha refrigerado até servir. Para transportar, use condição adequada de refrigeração; não deixe o recheio perecível em uma bolsa comum por horas.\n\n## Observe\n\nContém peixe e leite; o pão pode conter trigo, soja e outros ingredientes. Confira rótulos em caso de alergia.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 8
+    },
+    {
+      "title": "Receita 10 — Panqueca de banana e aveia",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 15–25 minutos.\n\n**Equipamento:** Tigela e frigideira com tampa.\n\n## Ingredientes\n\n- 180 g de banana sem casca\n- 2 unidade de ovos\n- 50 g de aveia em flocos finos\n- 5 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Amasse a banana com um garfo. Quebre e confira os ovos em recipiente separado e misture à fruta.\n\n2. Junte a aveia e deixe a mistura repousar brevemente enquanto aquece a frigideira em fogo baixo com uma pequena quantidade de azeite.\n\n3. Faça panquecas pequenas e não muito espessas. Cozinhe dos dois lados, com cuidado ao virar, até o interior ficar cozido.\n\n4. Para conferir com termômetro, a preparação com ovos deve alcançar 71 °C. Não retire apenas porque a superfície dourou; reduza o fogo se o exterior estiver queimando antes do centro cozinhar.\n\n## Observe\n\nContém ovos. Aveia pode apresentar contaminação por cereais com glúten; quem precisa de restrição deve conferir certificação e orientação individual.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 9
+    },
+    {
+      "title": "Receita 11 — Aveia cremosa com banana",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 10–20 minutos.\n\n**Equipamento:** Panela pequena.\n\n## Ingredientes\n\n- 400 ml de leite\n- 60 g de aveia em flocos\n- 180 g de banana sem casca\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Coloque leite e aveia em uma panela com espaço para mexer. Aqueça em fogo baixo a médio, mexendo para não grudar.\n\n2. Cozinhe até a aveia ficar macia e o líquido engrossar. Se espessar demais antes de cozinhar, acrescente um pouco de leite ou água e continue mexendo.\n\n3. Amasse parte da banana e misture perto do final. Use o restante em pedaços sobre a porção servida.\n\n4. Deixe amornar o suficiente para consumir sem queimadura. Não deixe a panela sem atenção, pois o leite pode subir durante a fervura.\n\n## Observe\n\nContém leite. Bebida vegetal pode mudar textura, ingredientes e alergênicos; não é uma substituição nutricional equivalente por padrão.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 10
+    },
+    {
+      "title": "Receita 12 — Legumes assados do cotidiano",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 40–60 minutos.\n\n**Equipamento:** Assadeira e forno.\n\n## Ingredientes\n\n- 350 g de batata\n- 180 g de cenoura\n- 180 g de abobrinha\n- 20 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Preaqueça o forno a aproximadamente 200 °C. Lave os vegetais e corte batata e cenoura em pedaços menores que os da abobrinha, para aproximar os tempos.\n\n2. Misture com azeite e distribua na assadeira sem amontoar demais. Use temperos de sua preferência, se desejar.\n\n3. Asse, mexendo na metade do processo com utensílio adequado. Observe o forno: tempo, posição e quantidade na assadeira alteram o resultado.\n\n4. Retire quando os legumes estiverem cozidos e a batata puder ser perfurada com facilidade. Use proteção térmica e apoie a assadeira em superfície resistente ao calor.\n\n## Observe\n\nO tempo inclui uma estimativa de aquecimento e cocção. Uma assadeira muito cheia pode cozinhar no próprio vapor em vez de dourar.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 11
+    },
+    {
+      "title": "Receita 13 — Arroz de forno com legumes",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 30–45 minutos com arroz pronto.\n\n**Equipamento:** Tigela, refratário e forno.\n\n## Ingredientes\n\n- 300 g de arroz cozido\n- 100 g de cenoura ralada\n- 100 g de ervilha cozida ou congelada\n- 150 g de tomate\n- 60 g de queijo ralado\n- 50 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Use arroz preparado e refrigerado corretamente, preferencialmente do mesmo dia ou do anterior. Não reaproveite arroz que ficou fora da refrigeração por tempo inadequado ou cuja conservação é desconhecida.\n\n2. Misture o arroz com cenoura, ervilha e tomate em pedaços. Acrescente a água para evitar ressecamento e transfira para um refratário próprio para forno.\n\n3. Cubra com o queijo e aqueça em forno preaquecido a aproximadamente 180 °C. Proteja com tampa apropriada ou papel indicado para esse uso se estiver ressecando.\n\n4. Confira o centro: sobras reaquecidas devem alcançar 74 °C. O queijo derretido na superfície não comprova que o interior aqueceu o suficiente.\n\n## Observe\n\nContém leite. Reaquecimento não torna seguro um alimento que foi conservado de maneira inadequada.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 12
+    },
+    {
+      "title": "Receita 14 — Feijão com caldo e tomate",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 20–30 minutos com feijão pronto.\n\n**Equipamento:** Panela.\n\n## Ingredientes\n\n- 400 g de feijão cozido com caldo\n- 150 g de tomate\n- 50 g de cebola\n- 1 dente de alho\n- 10 ml de azeite\n- 150 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Comece com feijão corretamente cozido e conservado, ou produto pronto para uso. Esta receita não descreve o preparo de grãos crus.\n\n2. Refogue cebola e alho no azeite. Junte tomate picado e deixe amaciar.\n\n3. Acrescente o feijão e água conforme a consistência desejada. Amasse uma pequena parte dos grãos para engrossar, se quiser.\n\n4. Aqueça de maneira uniforme, mexendo. Quando usar feijão refrigerado como sobra, confira 74 °C no centro do preparo antes de servir. Não deixe a panela morna por longo período.\n\n## Observe\n\nA quantidade de água depende do caldo inicial. O tempo não inclui cocção do feijão seco; siga instruções seguras específicas para esse preparo.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 13
+    },
+    {
+      "title": "Receita 15 — Salada de batata, cenoura e ovo",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 30–45 minutos.\n\n**Equipamento:** Panela, escorredor e tigela.\n\n## Ingredientes\n\n- 300 g de batata\n- 100 g de cenoura\n- 2 unidade de ovos\n- 70 g de iogurte natural\n- 10 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Lave, descasque quando necessário e corte os vegetais. Cozinhe em água até ficarem macios, sem desmanchar. Escorra com cuidado.\n\n2. Cozinhe os ovos separadamente até clara e gema firmes. Resfrie para manipular e corte com utensílio limpo.\n\n3. Misture os ingredientes numa tigela limpa quando os vegetais tiverem perdido o excesso de calor. Acrescente iogurte e azeite.\n\n4. Refrigere prontamente em recipiente adequado se não for servir. Não espere uma grande quantidade esfriar por horas na bancada; divida em recipientes rasos e cuide da refrigeração.\n\n## Observe\n\nContém ovos e leite. Não é preparação para ficar exposta ao calor numa mesa por tempo prolongado.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 14
+    },
+    {
+      "title": "Receita 16 — Creme rústico de milho",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 20–30 minutos.\n\n**Equipamento:** Panela e garfo ou amassador.\n\n## Ingredientes\n\n- 250 g de milho cozido e escorrido\n- 300 ml de leite\n- 20 g de aveia em flocos finos\n- 40 g de cebola\n- 10 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Amasse parte do milho com um garfo, mantendo alguns grãos inteiros. Pique a cebola.\n\n2. Refogue a cebola no azeite e acrescente o milho. Junte o leite e a aveia aos poucos, mexendo para distribuir.\n\n3. Cozinhe em fogo baixo até a aveia amaciar e o creme engrossar. Mexa o fundo para evitar que grude.\n\n4. Ajuste com um pouco de líquido se necessário e sirva quente, em temperatura confortável para consumo. A textura desta versão é rústica, não completamente lisa.\n\n## Observe\n\nContém leite. O milho deve estar cozido ou pronto para consumo conforme a embalagem; não utilizar espiga crua sem adaptar a cocção.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 15
+    },
+    {
+      "title": "Receita 17 — Tofu com brócolis e cenoura",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 25–35 minutos.\n\n**Equipamento:** Frigideira ampla.\n\n## Ingredientes\n\n- 250 g de tofu firme\n- 200 g de brócolis\n- 100 g de cenoura\n- 15 ml de molho de soja\n- 10 ml de azeite\n- 50 ml de água\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Confira a conservação e as orientações da embalagem do tofu. Escorra e corte em cubos. Lave os vegetais e corte em pedaços pequenos para facilitar a cocção.\n\n2. Aqueça o azeite e doure o tofu com cuidado, sem mexer o tempo inteiro. Retire para um recipiente limpo se precisar de espaço.\n\n3. Acrescente cenoura, brócolis e água à frigideira. Tampe por alguns minutos, cuidando para não secar, até os vegetais ficarem cozidos no ponto desejado.\n\n4. Junte o tofu e o molho de soja e aqueça de maneira uniforme. Prove antes de acrescentar outro tempero salgado.\n\n## Observe\n\nContém soja; muitos molhos de soja também contêm trigo. Confira os rótulos e não trate esta preparação como garantia de dieta específica.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 16
+    },
+    {
+      "title": "Receita 18 — Peixe de forno com tomate",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 25–40 minutos.\n\n**Equipamento:** Refratário, forno e termômetro culinário.\n\n## Ingredientes\n\n- 300 g de filé de peixe cru\n- 180 g de tomate\n- 70 g de cebola\n- 15 ml de suco de limão\n- 10 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Mantenha o peixe refrigerado até o preparo. Se estiver congelado, descongele de forma segura, conforme embalagem e orientação sanitária, sem deixá-lo por horas na bancada.\n\n2. Disponha cebola e tomate cortados num refratário próprio para forno. Acrescente o peixe, limão e azeite. Confira e retire espinhas quando possível, sem prometer ausência total.\n\n3. Asse em forno preaquecido a aproximadamente 200 °C. Observe a espessura dos filés e evite que o fundo seque; adicione um pouco de água se necessário.\n\n4. Confira o ponto com termômetro: o interior do peixe deve atingir 63 °C. Retire com proteção térmica e sirva com cuidado para eventuais espinhas.\n\n## Observe\n\nContém peixe. O tempo muda bastante com espessura e temperatura inicial; limão não substitui cocção segura.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 17
+    },
+    {
+      "title": "Receita 19 — Iogurte com fruta e aveia",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 10–15 minutos.\n\n**Equipamento:** Tigela e faca.\n\n## Ingredientes\n\n- 300 g de iogurte natural\n- 180 g de banana sem casca\n- 40 g de aveia em flocos\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Confira validade e conservação do iogurte. Separe tigelas e utensílios limpos.\n\n2. Prepare a banana perto da hora de servir e corte ou amasse conforme preferência.\n\n3. Distribua o iogurte, a fruta e a aveia entre as duas porções. Se a aveia precisar de preparo específico indicado na embalagem, siga essa orientação.\n\n4. Consuma em seguida ou mantenha refrigerado. Para transportar, preserve a cadeia de frio e use recipiente apropriado.\n\n## Observe\n\nContém leite. Esta é uma combinação culinária, não uma recomendação nutricional personalizada nem promessa de controle de peso.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 18
+    },
+    {
+      "title": "Receita 20 — Farofa de cenoura",
+      "body": "**Porções estimadas:** 2. **Tempo estimado:** 15–25 minutos.\n\n**Equipamento:** Frigideira ou panela ampla.\n\n## Ingredientes\n\n- 100 g de farinha de mandioca pronta para uso\n- 140 g de cenoura\n- 60 g de cebola\n- 20 ml de azeite\n\nSal, ervas e outros temperos são opcionais, conforme seu paladar e as características dos produtos.\n\n## Preparo\n\n1. Lave e rale a cenoura. Pique a cebola. Use farinha de mandioca própria para uso culinário conforme o rótulo, não produto cru sem preparo indicado.\n\n2. Refogue a cebola no azeite em fogo médio. Acrescente a cenoura e mexa até amaciar parcialmente.\n\n3. Reduza o fogo e acrescente a farinha aos poucos, mexendo para distribuir o azeite e evitar que queime.\n\n4. Cozinhe brevemente até obter a textura desejada e sirva como acompanhamento. Se preferir uma farofa mais úmida, reduza a farinha em um próximo teste e registre o ajuste.\n\n## Observe\n\nAs porções são de acompanhamento, não de refeição completa. Observe as características da farinha escolhida, que alteram a absorção.",
+      "fields": [
+        "Data do preparo",
+        "Tempo e rendimento que observei",
+        "Ajuste que faria no próximo teste"
+      ],
+      "recipe_index": 19
+    },
+    {
+      "title": "Guarde, identifique e reaqueça com cuidado",
+      "body": "Distribua sobras em recipientes adequados e rasos para facilitar a refrigeração. Identifique a data e não confie só em cheiro ou aparência para decidir segurança. Sobras cozidas costumam ter referência de três a quatro dias sob refrigeração adequada, mas ingredientes, preparo e condições específicas podem exigir prazo menor. Consulte orientações oficiais e o rótulo; para este cardápio, prefira planejar pequenas quantidades.\n\nNão recupere um alimento mal conservado apenas aquecendo novamente. Reaquecimento não corrige todos os riscos criados antes. Aqueça sobras uniformemente até 74 °C e use utensílio limpo para servir. No micro-ondas, siga o fabricante, mexa ou redistribua quando indicado e confira diferentes pontos.\n\nDescongele perecíveis de maneira segura, por exemplo sob refrigeração, e siga a orientação específica do produto. Não deixe carnes ou peixes por horas na bancada para acelerar o processo. Congelar não apaga problemas de conservação que aconteceram antes.\n\nPara levar uma refeição, planeje como manter a temperatura adequada. Uma embalagem fechada por si só não conserva um preparo perecível durante um dia inteiro sem refrigeração.",
+      "fields": []
+    },
+    {
+      "title": "Seu caderno de testes culinários",
+      "body": "Faça uma receita por vez e registre o equipamento, o tamanho dos cortes, o tempo real e o rendimento que observou. Uma alteração no forno ou no tipo de ingrediente pode explicar uma diferença importante. Se a receita não funcionar, descreva onde surgiu a dificuldade antes de mudar vários pontos ao mesmo tempo.\n\nPara concluir a validação desta edição, preparar as vinte formulações e revisar clareza, quantidades, cocção, conservação e alergênicos. Ajustar o texto a partir dos resultados e usar imagens próprias do prato realizado quando a oferta prometer demonstração fotográfica.\n\nReferências de segurança consultadas: FoodSafety.gov, tabelas de temperaturas internas mínimas e de conservação refrigerada. As orientações gerais aqui registradas não substituem necessidades individuais, regras sanitárias locais ou instruções do fabricante.\n\nO conteúdo do complemento digital fica neste navegador. Exporte cardápio e registros antes de apagar os dados ou trocar de dispositivo. Não há compra automática, pedido de mercado ou acompanhamento nutricional.",
+      "fields": [
+        "Receita testada",
+        "O que observei",
+        "Alteração que recomendo registrar"
+      ]
+    },
+    {
+      "title": "Uma bancada pronta antes do fogo",
+      "body": "Leia a receita inteira e separe os ingredientes medidos, os utensílios e o recipiente de destino. Confira se haverá tempo para preparar e guardar os alimentos com segurança. Se faltar um item essencial, escolha outra receita em vez de improvisar no meio do preparo.\n\nAntes de cozinhar para outra pessoa, pergunte sobre alergias e restrições. Uma substituição pode alterar textura, tempo, segurança e presença de alérgenos. Este livro não garante preparos livres de alergênicos nem fornece dietas para condições clínicas. Utensílios e superfícies também podem transferir resíduos.\n\nSe houver crianças por perto, um adulto mantém controle de fogo, facas, líquidos quentes e eletrodomésticos. Cabos e recipientes quentes ficam protegidos de puxões e esbarrões. As preparações desta edição são destinadas à cozinha doméstica geral, sem adaptação para bebês ou crianças com dificuldades alimentares.\n\nOs vinte preparos são formulações originais a testar, com porções e tempos estimados. Nem a capa nem o texto documentam um teste em cozinha. Antes de vender como receita testada, registre ingredientes usados, equipamento, duração real, rendimento e ajustes. Mudar a quantidade pode exigir mudar o tamanho da panela e o tempo de cozimento.",
+      "fields": [
+        "Ingredientes e equipamento conferidos",
+        "Alergias ou restrições a verificar",
+        "O que falta antes de começar"
+      ]
+    },
+    {
+      "title": "Ficha de teste e aproveitamento seguro",
+      "body": "Teste uma receita por vez. Anote o tamanho da panela, a intensidade de fogo usada e os tempos observados. Descreva rendimento em uma medida que possa repetir, sem estimar calorias ou nutrientes pelo aspecto do prato. Se alguma etapa ficou ambígua, registre a dúvida antes de alterar a formulação.\n\nUse termômetro culinário quando necessário. As referências FoodSafety.gov indicam 74 °C para aves e reaquecimento de sobras, 71 °C para pratos com ovos e 63 °C para peixe. Esses parâmetros tratam de segurança e não substituem orientações específicas para situações de saúde ou produtos particulares.\n\nGuarde perecíveis em até duas horas; em calor acima de 32 °C, o limite é uma hora. Divida grandes volumes em recipientes menores e rasos e mantenha a geladeira a 4 °C ou menos. Consulte a tabela oficial para o tempo de conservação de cada alimento. Cheiro e aparência agradáveis não comprovam segurança.\n\nNo cardápio digital, selecionar a mesma receita duas vezes significa dois preparos e soma os ingredientes. Se pretende aproveitar uma sobra, deixe o segundo campo sem preparo e escreva sua intenção nas observações, considerando armazenamento e reaquecimento seguros. A lista não conhece seu estoque nem suas condições de refrigeração.",
+      "fields": [
+        "Receita e data do teste",
+        "Tempo e rendimento observados",
+        "Ajuste necessário e destino das sobras"
+      ]
+    },
+    {
+      "title": "Referências e revisão desta edição",
+      "body": "Estas referências foram consultadas na preparação editorial da coleção. Elas sustentam orientações gerais e a terminologia indicada, sem validar automaticamente cada atividade, receita ou molde. As páginas podem ser atualizadas; confira a fonte quando precisar de um detalhe específico.\n\n- [FoodSafety.gov — temperaturas mínimas](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)\n\n- [FoodSafety.gov — conservação refrigerada](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts)\n\n- [FoodSafety.gov — quatro passos de segurança alimentar](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)\n\nA edição 2.0 acrescenta exemplos de dificuldades, roteiros de uso e campos de registro. O texto foi conferido editorialmente, mas a execução prática e o teste com leitores continuam pendentes. Não foram realizados estudos de eficácia ou vendas nesta produção. Fontes estrangeiras foram resumidas em português, sem copiar seu conteúdo integral.",
+      "fields": []
+    }
+  ],
+  "edition": "2.0"
+}

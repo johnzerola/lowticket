@@ -1,0 +1,14 @@
+{
+  "repository": "blader/humanizer",
+  "commit": "8c307f367c91bd974002f10f2be2965d642c13df",
+  "archive_url": "https://codeload.github.com/blader/humanizer/tar.gz/8c307f367c91bd974002f10f2be2965d642c13df",
+  "source_path": ".data/vendor/blader--humanizer-8c307f367c91bd974002f10f2be2965d642c13df",
+  "archive_path": ".data/vendor/blader--humanizer-8c307f367c91bd974002f10f2be2965d642c13df.tar.gz",
+  "dependencies_installed": false,
+  "executed": false,
+  "archive_sha256": "6a5c336d52a41589a034ab76f6a3638453cca754a13f0680a6a75e41a0d5aba8",
+  "archive_bytes": 24659,
+  "file_count": 14,
+  "downloaded_at": "2026-10-21T23:01:22.897030+00:00",
+  "status": "downloaded"
+}

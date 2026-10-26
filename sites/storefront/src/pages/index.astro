@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {products} from '../data';
+---
+<Base><p class="eyebrow">Coleção editorial · primeiras edições</p><h1>Uma ideia útil.<br/>Um próximo passo possível.</h1><p class="lead">Cinco guias com atividades para aprender, organizar e colocar em prática. Conheça o conteúdo e o estado de revisão de cada edição.</p><div class="grid">{products.map(p=><article class="card"><img class="catalog-cover" src={p.cover} alt={`Capa de ${p.name}`} loading="lazy"/><span class="eyebrow">{p.tag}</span><h2>{p.name}</h2><p>{p.description}</p><a class="button" href={`/produto/${p.slug}/`}>Conhecer a edição</a></article>)}</div></Base>

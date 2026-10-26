@@ -1,0 +1,9 @@
+{
+  "server": "chrome-devtools-mcp@1.11.0",
+  "transport": "stdio",
+  "tools_count": 32,
+  "new_page_ok": true,
+  "evaluate_result": "Script ran on page and returned:\n```json\n{\"title\":\"Rotina Blindada — amostra editorial\",\"cover\":\"Rotina\\nBlindada\",\"fontLoaded\":true,\"sections\":8}\n```",
+  "screenshot_ok": true,
+  "source": "local editorial sample; no buyer data or personal browser profile"
+}
